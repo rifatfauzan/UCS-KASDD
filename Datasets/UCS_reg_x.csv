@@ -1,0 +1,1001 @@
+ID,Distributor Name,Location,Car Name,Manufacturer Name,Car Type,Color,Gearbox,Number of Seats,Number of Doors,Energy,Manufactured Year,Price-$,Mileage-KM,Engine Power-HP,Purchased Date,Car Sale Status,Sold Date,Sold Price-$,Sales Agent Name,Sales Rating,Sales Commission-$,Feedback
+007JTK,Cars24,Philadelphia,Thar,Mahindra,SUV,Gray,Manual,5,3,Electric,2020,9400,55470,130,2017-03-05,Un Sold,1970-01-01,0,Shailaja,3,0,1
+01FHX3,Marchi,Chicago,Yodha,Tata,Truck,Black,Automatic,3,2,Hybrid,2019,8500,14093,100,2020-07-31,Un Sold,1970-01-01,0,Sweta,3,0,1
+01PQHI,Olx,Florida,Fortuner,Toyota,SUV,Blue,Manual,8,5,Petrol,2021,7800,38450,200,2024-03-29,Un Sold,1970-01-01,0,Narayan,3,0,1
+02MD8J,APE,North Carolina,Plato,Prazo,Convertible,Gray,Manual,2,2,Petrol,2018,9100,12551,250,2018-02-13,Sold,2024-08-08,9238,Supriya,4,142,0
+03L5ID,Trivett,Utah,Dzire,Maruti,Sedan,Red,Automatic,5,5,Electric,2015,8900,64436,100,2016-11-06,Sold,2022-12-01,8356,Aarush,3,148,1
+05G2WX,Kamkar,Florida,Thar,Mahindra,SUV,Blue,Manual,5,3,Petrol,2022,7700,94342,130,2019-06-14,Un Sold,1970-01-01,0,Dhruv,5,0,1
+05MSSL,Motor,Texas,Thar,Mahindra,SUV,Black,Automatic,5,3,Diesel,2023,7700,42435,130,2023-12-24,Sold,2023-07-12,5492,Rithvik,1,0,0
+06X67G,Kamkar,Portland,i20,Hyundai,Hatchback,White,Automatic,4,5,Electric,2021,7800,1493,120,2016-05-24,Un Sold,1970-01-01,0,Pranav,2,0,1
+076Q2X,Carmix,New York,Dzire,Maruti,Sedan,Gray,Automatic,5,5,Diesel,2024,6600,12651,100,2016-03-24,Sold,2016-09-07,5287,Supriya,1,108,1
+07Q4AI,APE,Chicago,Swift,Maruti,Sedan,Gray,Automatic,5,4,Hybrid,2022,7700,58141,115,2015-07-22,Un Sold,1970-01-01,0,Bhavani,2,0,1
+081KPL,Oto,Utah,Yodha,Tata,Truck,Gray,Manual,3,2,Diesel,2019,7600,9789,100,2023-10-03,Un Sold,1970-01-01,0,Shiva,5,0,1
+0A3X3V,APE,Tucson,Yodha,Tata,Truck,Red,Automatic,3,2,Electric,2019,9000,22615,100,2018-09-14,Un Sold,1970-01-01,0,Arjuna,3,0,1
+0B8SK1,Carousell,Utah,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Electric,2024,7500,75984,120,2015-06-01,Sold,2024-09-23,6619,Preeti,1,9,1
+0BPPM0,Carsome,Denver,Hilux,Toyota,Truck,Black,Manual,4,2,Petrol,2022,7200,33263,200,2024-10-15,Un Sold,1970-01-01,0,Hariom,1,0,0
+0BQTMI,Oto,Denver,Etriga,Maruti,Hatchback,Blue,Manual,4,5,Electric,2020,7900,22940,103,2017-08-29,Un Sold,1970-01-01,0,Rithvik,3,0,1
+0EVWX5,Knox,Tennessee,Etriga,Maruti,Hatchback,Red,Manual,4,5,Electric,2023,7600,99943,103,2023-01-26,Sold,2023-04-14,6063,Krishna,5,0,1
+0EYKQU,Carro,Tucson,Hilux,Toyota,Truck,Black,Automatic,4,2,Hybrid,2023,8100,44717,200,2015-05-31,Un Sold,1970-01-01,0,Sai,3,0,1
+0H9CN1,Carousell,Oklahoma,Fortuner,Toyota,SUV,Blue,Manual,8,5,Hybrid,2017,9200,46497,200,2016-01-16,Un Sold,1970-01-01,0,Anushka,3,0,1
+0IGEP7,Marchi,San Jose,Kags,Renault,SUV,Black,Manual,7,5,Electric,2021,9300,1404,175,2023-07-23,Un Sold,1970-01-01,0,Sweta,4,0,1
+0IU7DC,Zupps,Oklahoma,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Hybrid,2019,7500,23773,150,2018-11-11,Un Sold,1970-01-01,0,Pavan,5,0,1
+0KBBS0,Oto,California,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Petrol,2020,6400,14735,150,2023-10-02,Un Sold,1970-01-01,0,Sweta,2,0,1
+0LIUM4,Kamkar,Columbus,Seltos,Kia,Hatchback,Gray,Manual,5,5,Petrol,2022,6200,23877,150,2024-11-11,Sold,2024-10-28,4887,Shruthi,4,80,1
+0QA9LA,Nufor,Detroit,Swift,Maruti,Sedan,White,Automatic,5,4,Petrol,2020,6900,32222,115,2019-01-17,Sold,2020-06-19,6485,Swathi,4,38,1
+0QO36Y,Olx,Texas,Plato,Prazo,Convertible,Black,Automatic,2,2,Petrol,2021,8800,10331,250,2016-07-29,Un Sold,1970-01-01,0,Shilpa,2,0,1
+0S4UNU,Knox,Detroit,Etriga,Maruti,Hatchback,Black,Automatic,4,5,Petrol,2018,6600,67625,103,2017-09-10,Un Sold,1970-01-01,0,Krishna,1,0,0
+0S67RM,Motor,Columbus,Seltos,Kia,Hatchback,Gray,Manual,5,5,Electric,2016,8300,75958,150,2017-03-24,Sold,2017-09-14,6173,Supriya,2,0,1
+0SMZPO,Marchi,North Carolina,Fortuner,Toyota,SUV,Black,Automatic,8,5,Diesel,2015,8500,20831,200,2023-08-22,Un Sold,1970-01-01,0,Swapna,2,0,1
+0UWNE9,Trivett,Oklahoma,Scorpio,Mahindra,SUV,White,Automatic,5,5,Hybrid,2017,9200,39361,120,2023-11-22,Un Sold,1970-01-01,0,Arjuna,2,0,1
+0VZPDR,Zupps,San Jose,Yodha,Tata,Truck,Red,Automatic,3,2,Diesel,2021,7400,36728,100,2019-09-28,Un Sold,1970-01-01,0,Shiva,5,0,1
+0W698Z,Carro,Chicago,Creta,Hyundai,Hatchback,Gray,Automatic,5,5,Petrol,2023,6100,80848,113,2022-06-02,Un Sold,1970-01-01,0,Sweta,2,0,1
+0WQHWA,Knox,Denver,Thar,Mahindra,SUV,Red,Manual,5,3,Electric,2019,9500,17526,130,2019-04-02,Un Sold,1970-01-01,0,Hariom,3,0,1
+0XSUCK,Nufor,Detroit,Thar,Mahindra,SUV,Blue,Manual,5,3,Electric,2024,9000,78152,130,2023-09-02,Un Sold,1970-01-01,0,Aditya,3,0,1
+0XXQ4Z,Ahg,Tennessee,Swift,Maruti,Sedan,Red,Manual,5,4,Diesel,2021,6900,20353,115,2016-02-15,Sold,2016-09-13,5541,Vishwajeet,5,102,1
+104E5G,Cars24,Columbus,Swift,Maruti,Sedan,Blue,Automatic,5,4,Diesel,2024,6600,5352,115,2018-01-13,Un Sold,1970-01-01,0,Vishwajeet,4,0,1
+10K823,Trivett,Tucson,Seltos,Kia,Hatchback,Blue,Manual,5,5,Petrol,2021,6300,51435,150,2017-12-29,Un Sold,1970-01-01,0,Pavan,3,0,1
+10SVDO,Carmudi,Detroit,Plato,Prazo,Convertible,Black,Automatic,2,2,Hybrid,2015,10400,12025,250,2020-10-22,Un Sold,1970-01-01,0,Karan,4,0,1
+1281MC,Olx,North Carolina,i20,Hyundai,Hatchback,Red,Manual,4,5,Petrol,2019,6500,26163,120,2024-02-11,Sold,2024-08-23,6033,Arjuna,2,299,1
+12KDO9,Trust,Madison,Creta,Hyundai,Hatchback,Gray,Automatic,5,5,Electric,2017,8200,28428,113,2021-12-03,Sold,2024-11-18,6467,Hariom,4,0,1
+12OO4A,Olx,Florida,Dzire,Maruti,Sedan,Red,Manual,5,5,Electric,2020,8400,52038,100,2020-11-22,Un Sold,1970-01-01,0,Narayan,3,0,1
+13KWWC,APE,Philadelphia,Swift,Maruti,Sedan,Black,Automatic,5,4,Petrol,2019,7000,35959,115,2017-04-18,Un Sold,1970-01-01,0,Shilpa,1,0,1
+1546U2,Carro,New York,Thar,Mahindra,SUV,Blue,Manual,5,3,Diesel,2020,8000,7051,130,2018-11-06,Un Sold,1970-01-01,0,Piyush,1,0,1
+159HCR,Trust,Tennessee,i20,Hyundai,Hatchback,Blue,Manual,4,5,Diesel,2019,6600,69996,120,2016-01-10,Sold,2018-12-24,5570,Anushka,3,164,1
+1774Z7,Zupps,Tennessee,Yodha,Tata,Truck,Gray,Automatic,3,2,Diesel,2018,7700,65708,100,2023-03-26,Un Sold,1970-01-01,0,Dhruv,3,0,1
+19AR0U,Trust,Portland,Swift,Maruti,Sedan,Red,Automatic,5,4,Petrol,2024,6500,89965,115,2023-11-09,Sold,2023-12-12,5675,Shruthi,1,169,1
+19G07L,Knox,Utah,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Diesel,2019,8100,57259,120,2021-10-14,Un Sold,1970-01-01,0,Ram,3,0,1
+1ERVBW,Oto,Madison,Dzire,Maruti,Sedan,White,Manual,5,5,Hybrid,2018,8100,42781,100,2015-03-12,Un Sold,1970-01-01,0,Pavan,4,0,1
+1EUY6H,APE,Detroit,Etriga,Maruti,Hatchback,Red,Manual,4,5,Hybrid,2023,7100,49288,103,2020-04-21,Un Sold,1970-01-01,0,Pranav,3,0,0
+1FWCWX,Motor,Denver,Fortuner,Toyota,SUV,Gray,Automatic,8,5,Petrol,2017,8200,45343,200,2021-02-28,Sold,2024-03-09,5886,Supriya,4,0,1
+1GE7J0,Ahg,New York,Etriga,Maruti,Hatchback,Red,Automatic,4,5,Diesel,2020,6500,72863,103,2015-12-16,Un Sold,1970-01-01,0,Anushka,4,0,1
+1LZTDY,Carsome,Philadelphia,Dzire,Maruti,Sedan,Black,Automatic,5,5,Electric,2021,8300,60208,100,2021-04-09,Un Sold,1970-01-01,0,Bhavani,1,0,1
+1O6IDJ,Knox,Madison,Creta,Hyundai,Hatchback,Black,Manual,5,5,Electric,2022,7700,74244,113,2015-05-31,Un Sold,1970-01-01,0,Shilpa,4,0,1
+1V7SMS,Automart,California,Plato,Prazo,Convertible,Gray,Automatic,2,2,Petrol,2016,9300,93166,250,2017-07-25,Un Sold,1970-01-01,0,Sweta,5,0,0
+1XDZ5H,Cars24,Denver,Swift,Maruti,Sedan,Blue,Manual,5,4,Hybrid,2023,7600,37093,115,2021-08-29,Un Sold,1970-01-01,0,Narayan,3,0,1
+1YAERR,Kamkar,North Carolina,Seltos,Kia,Hatchback,Blue,Manual,5,5,Diesel,2016,6900,68430,150,2017-08-26,Sold,2019-09-24,5673,Preeti,4,4,1
+222EEK,Ahg,New York,Thar,Mahindra,SUV,Black,Manual,5,3,Hybrid,2022,8700,76031,130,2023-04-16,Un Sold,1970-01-01,0,Ram,2,0,1
+22ESJ0,Motor,North Carolina,Plato,Prazo,Convertible,Black,Automatic,2,2,Diesel,2023,8700,14675,250,2018-06-22,Un Sold,1970-01-01,0,Dhruv,3,0,1
+22QQT6,Zupps,Texas,Hilux,Toyota,Truck,Black,Manual,4,2,Electric,2023,8600,44426,200,2018-09-04,Sold,2018-06-18,8226,Karan,1,146,1
+24BLAP,Carousell,Florida,Fortuner,Toyota,SUV,Blue,Automatic,8,5,Electric,2018,9600,26666,200,2021-02-08,Sold,2023-11-25,9411,Bhavani,2,176,1
+24O1O1,Kamkar,Denver,Dzire,Maruti,Sedan,Gray,Manual,5,5,Electric,2024,8000,71619,100,2021-04-05,Sold,2024-01-26,6385,Aditya,2,0,1
+24XHZJ,Kamkar,Texas,i20,Hyundai,Hatchback,Blue,Manual,4,5,Electric,2018,8100,92074,120,2021-12-06,Sold,2023-01-17,7431,Rithvik,1,42,0
+250WO2,Sobri,Tennessee,Plato,Prazo,Convertible,Red,Manual,2,2,Diesel,2020,9000,22459,250,2019-05-31,Sold,2022-08-27,8180,Vishwajeet,3,0,1
+272WZL,Kamkar,California,Thar,Mahindra,SUV,Gray,Manual,5,3,Diesel,2018,8200,59087,130,2022-09-05,Un Sold,1970-01-01,0,Shilpa,1,0,0
+2808KC,Nufor,California,Thar,Mahindra,SUV,Black,Automatic,5,3,Hybrid,2015,9400,66012,130,2016-09-07,Un Sold,1970-01-01,0,Pranav,3,0,1
+293MFK,Carsome,Texas,Plato,Prazo,Convertible,Black,Manual,2,2,Electric,2021,10300,44327,250,2017-12-11,Un Sold,1970-01-01,0,Dhruv,4,0,1
+29P4P0,Ahg,North Carolina,Yodha,Tata,Truck,Gray,Automatic,3,2,Diesel,2019,7600,38568,100,2023-10-03,Un Sold,1970-01-01,0,Krishna,3,0,1
+2DA28F,Automart,Denver,Thar,Mahindra,SUV,Black,Manual,5,3,Diesel,2021,7900,28881,130,2024-04-17,Sold,2024-06-28,6131,Shruthi,4,0,1
+2DICRK,Trivett,Columbus,Fortuner,Toyota,SUV,Gray,Manual,8,5,Diesel,2015,8500,58440,200,2017-09-16,Un Sold,1970-01-01,0,Bhavani,4,0,1
+2E4IH8,Trust,North Carolina,Seltos,Kia,Hatchback,Red,Automatic,5,5,Hybrid,2021,7300,81117,150,2017-09-20,Un Sold,1970-01-01,0,Shiva,1,0,1
+2FHYQN,Carmudi,Texas,Fortuner,Toyota,SUV,Gray,Manual,8,5,Hybrid,2024,8500,35232,200,2021-05-12,Un Sold,1970-01-01,0,Swathi,3,0,1
+2GEXTR,Zupps,San Jose,Seltos,Kia,Hatchback,Gray,Automatic,5,5,Hybrid,2017,7700,52423,150,2015-07-01,Sold,2018-11-20,6433,Vishwajeet,1,0,1
+2HYBV8,Motor,Columbus,Etriga,Maruti,Hatchback,Black,Automatic,4,5,Electric,2021,7800,82668,103,2021-12-11,Un Sold,1970-01-01,0,Arjuna,4,0,1
+2JBHS6,Kamkar,California,Scorpio,Mahindra,SUV,Black,Automatic,5,5,Hybrid,2015,9400,36073,120,2024-03-29,Sold,2024-09-02,8085,Krishna,2,0,1
+2L9653,Carmix,Philadelphia,Swift,Maruti,Sedan,Gray,Manual,5,4,Electric,2022,8200,57631,115,2019-08-01,Un Sold,1970-01-01,0,Shruthi,2,0,1
+2NJK4O,Nufor,Oklahoma,Yodha,Tata,Truck,Gray,Automatic,3,2,Diesel,2024,7100,39022,100,2017-11-15,Un Sold,1970-01-01,0,Supriya,2,0,1
+2OAN2F,Knox,New York,Scorpio,Mahindra,SUV,Gray,Automatic,5,5,Electric,2018,9600,51273,120,2020-12-15,Sold,2022-11-14,7833,Vishwajeet,5,0,1
+2OP3GJ,Olx,Utah,Etriga,Maruti,Hatchback,Blue,Automatic,4,5,Hybrid,2020,7400,95491,103,2017-01-16,Sold,2022-08-16,7437,Pavan,1,283,1
+2PAFZT,Kamkar,San Jose,Fortuner,Toyota,SUV,Blue,Manual,8,5,Electric,2021,9300,62675,200,2015-06-21,Un Sold,1970-01-01,0,Bhavani,2,0,1
+2Q2NUK,Zupps,North Carolina,Fortuner,Toyota,SUV,Red,Manual,8,5,Petrol,2020,7900,10807,200,2023-08-06,Un Sold,1970-01-01,0,Shiva,3,0,1
+2UEQTB,Carmix,Tucson,Kags,Renault,SUV,Gray,Automatic,7,5,Petrol,2022,7700,39801,175,2024-08-02,Un Sold,1970-01-01,0,Dhruv,4,0,1
+2VMQLK,Marchi,Columbus,Etriga,Maruti,Hatchback,Gray,Manual,4,5,Hybrid,2015,7900,27009,103,2023-11-19,Un Sold,1970-01-01,0,Arjuna,5,0,1
+2WBBAL,Motor,Madison,Thar,Mahindra,SUV,Blue,Manual,5,3,Petrol,2021,7800,89038,130,2019-12-29,Un Sold,1970-01-01,0,Supriya,3,0,1
+2XLVDK,Carmudi,Texas,Swift,Maruti,Sedan,Gray,Manual,5,4,Hybrid,2016,8300,43997,115,2024-10-01,Un Sold,1970-01-01,0,Piyush,3,0,1
+2YTOML,Carmix,Detroit,Fortuner,Toyota,SUV,Gray,Automatic,8,5,Diesel,2023,7700,52634,200,2024-03-09,Un Sold,1970-01-01,0,Arjuna,1,0,1
+30AR9S,Knox,North Carolina,Yodha,Tata,Truck,White,Automatic,3,2,Hybrid,2022,8200,68236,100,2020-02-17,Un Sold,1970-01-01,0,Rithvik,5,0,1
+30AZ5T,Carmix,Oklahoma,Kags,Renault,SUV,White,Manual,7,5,Hybrid,2020,8900,92797,175,2015-10-02,Un Sold,1970-01-01,0,Bhavani,1,0,1
+32BKYZ,Carro,Florida,Hilux,Toyota,Truck,Red,Manual,4,2,Petrol,2015,7900,97666,200,2018-12-20,Un Sold,1970-01-01,0,Pranav,2,0,1
+36I0BJ,Automart,California,Creta,Hyundai,Hatchback,Blue,Automatic,5,5,Diesel,2022,6300,63905,113,2023-01-04,Un Sold,1970-01-01,0,Krishna,5,0,1
+388UG8,Carro,New York,Seltos,Kia,Hatchback,Black,Automatic,5,5,Hybrid,2021,7300,60646,150,2022-06-16,Un Sold,1970-01-01,0,Vihaan,3,0,1
+39LRQF,Marchi,Utah,Dzire,Maruti,Sedan,Gray,Manual,5,5,Petrol,2022,6700,74301,100,2021-07-16,Un Sold,1970-01-01,0,Sweta,2,0,1
+39XW1U,Knox,Florida,Swift,Maruti,Sedan,Red,Manual,5,4,Petrol,2016,7300,15976,115,2018-12-09,Sold,2018-12-24,4814,Swathi,5,0,1
+3A0431,APE,Chicago,Dzire,Maruti,Sedan,Gray,Automatic,5,5,Petrol,2022,6700,63972,100,2021-05-24,Un Sold,1970-01-01,0,Krishna,2,0,0
+3CGDSS,Trivett,Tucson,Yodha,Tata,Truck,Gray,Manual,3,2,Diesel,2018,7700,1345,100,2016-03-16,Sold,2016-05-04,6339,Pavan,3,0,1
+3CO5G8,Trust,Oklahoma,Fortuner,Toyota,SUV,Gray,Manual,8,5,Hybrid,2023,8600,33947,200,2017-12-03,Un Sold,1970-01-01,0,Shailaja,2,0,1
+3EG5XB,Knox,Oklahoma,Plato,Prazo,Convertible,Blue,Manual,2,2,Petrol,2019,9000,65269,250,2018-12-29,Un Sold,1970-01-01,0,Karan,3,0,1
+3FKS2N,Kamkar,Tucson,Dzire,Maruti,Sedan,Red,Manual,5,5,Hybrid,2022,7700,3385,100,2022-06-26,Un Sold,1970-01-01,0,Supriya,5,0,1
+3KJI3U,Nufor,Utah,Plato,Prazo,Convertible,Red,Manual,2,2,Diesel,2020,9000,78136,250,2016-05-28,Un Sold,1970-01-01,0,Shruthi,2,0,1
+3M4YS9,Motor,Detroit,Thar,Mahindra,SUV,Black,Automatic,5,3,Diesel,2021,7900,63742,130,2023-09-16,Un Sold,1970-01-01,0,Pranav,4,0,1
+3N737O,Skipper,Florida,Thar,Mahindra,SUV,Black,Manual,5,3,Electric,2023,9100,27178,130,2020-02-13,Un Sold,1970-01-01,0,Dhruv,3,0,1
+3NIUA4,Trivett,Denver,Etriga,Maruti,Hatchback,Red,Manual,4,5,Hybrid,2022,7200,60078,103,2021-06-03,Sold,2021-10-16,6334,Pranav,1,131,1
+3PWEGJ,Automart,Columbus,Hilux,Toyota,Truck,Red,Automatic,4,2,Electric,2020,8900,57284,200,2016-09-15,Un Sold,1970-01-01,0,Hariom,2,0,1
+3QWLUQ,Motor,Chicago,Creta,Hyundai,Hatchback,White,Manual,5,5,Diesel,2020,6500,95050,113,2018-06-23,Un Sold,1970-01-01,0,Vishwajeet,1,0,1
+3QXFM1,Nufor,North Carolina,Yodha,Tata,Truck,Black,Manual,3,2,Petrol,2021,7300,44477,100,2021-01-18,Un Sold,1970-01-01,0,Dhruv,5,0,1
+3QZ86C,Ahg,North Carolina,Scorpio,Mahindra,SUV,Black,Manual,5,5,Hybrid,2015,9400,37631,120,2018-08-03,Un Sold,1970-01-01,0,Shailaja,2,0,1
+3SP2HJ,Carousell,Philadelphia,Etriga,Maruti,Hatchback,Black,Automatic,4,5,Petrol,2018,6600,86180,103,2024-05-17,Un Sold,1970-01-01,0,Vihaan,5,0,0
+3T60VU,Nufor,Columbus,Thar,Mahindra,SUV,White,Manual,5,3,Petrol,2019,8000,43021,130,2023-04-15,Sold,2024-09-03,5359,Supriya,1,0,1
+3UF0V2,Cars24,North Carolina,i20,Hyundai,Hatchback,Blue,Manual,4,5,Electric,2024,7500,8235,120,2023-09-02,Un Sold,1970-01-01,0,Pranav,3,0,1
+3WIT3B,Cars24,California,Swift,Maruti,Sedan,Blue,Automatic,5,4,Hybrid,2015,8400,86938,115,2019-08-11,Un Sold,1970-01-01,0,Sai,3,0,0
+3YI4FP,Trivett,North Carolina,Thar,Mahindra,SUV,White,Automatic,5,3,Diesel,2022,7800,27468,130,2024-06-19,Sold,2024-10-05,5741,Hariom,5,0,1
+42HR7K,Automart,Florida,Kags,Renault,SUV,Blue,Automatic,7,5,Diesel,2016,8400,72441,175,2022-04-09,Sold,2022-07-28,8035,Swathi,3,269,1
+42R72H,Cars24,Chicago,Plato,Prazo,Convertible,Black,Manual,2,2,Hybrid,2021,9800,43952,250,2023-02-19,Un Sold,1970-01-01,0,Hariom,2,0,1
+44J2S3,Carmix,Texas,Scorpio,Mahindra,SUV,Gray,Manual,5,5,Diesel,2018,8200,14799,120,2018-11-06,Un Sold,1970-01-01,0,Shailaja,4,0,1
+46Z3OU,Cars24,San Jose,Hilux,Toyota,Truck,Red,Automatic,4,2,Diesel,2020,7500,5088,200,2023-10-07,Un Sold,1970-01-01,0,Supriya,3,0,1
+47AYCL,Cars24,Tennessee,Dzire,Maruti,Sedan,Gray,Automatic,5,5,Diesel,2015,7500,70429,100,2021-09-04,Un Sold,1970-01-01,0,Piyush,5,0,0
+47JSWT,Carsome,San Jose,Plato,Prazo,Convertible,Blue,Automatic,2,2,Hybrid,2017,10200,58271,250,2018-05-25,Sold,2022-11-04,8883,Shailaja,4,98,1
+48WEY0,Cars24,Denver,Yodha,Tata,Truck,Black,Automatic,3,2,Diesel,2017,7800,16119,100,2021-02-23,Un Sold,1970-01-01,0,Piyush,2,0,1
+49PGGZ,Trivett,Tucson,Yodha,Tata,Truck,Blue,Manual,3,2,Hybrid,2017,8700,40031,100,2020-02-16,Un Sold,1970-01-01,0,Shilpa,2,0,1
+49QG0U,Carsome,North Carolina,Plato,Prazo,Convertible,White,Manual,2,2,Diesel,2021,8900,59867,250,2015-09-19,Sold,2016-10-28,7851,Krishna,3,65,1
+4A5A6E,Ahg,Oklahoma,Yodha,Tata,Truck,Gray,Manual,3,2,Hybrid,2017,8700,26400,100,2020-11-21,Un Sold,1970-01-01,0,Vishwajeet,4,0,1
+4AHW8K,Zupps,North Carolina,Kags,Renault,SUV,Blue,Manual,7,5,Diesel,2016,8400,77053,175,2022-12-30,Un Sold,1970-01-01,0,Swathi,2,0,1
+4G4G8K,Oto,Utah,Seltos,Kia,Hatchback,Black,Manual,5,5,Hybrid,2022,7200,2740,150,2024-07-12,Un Sold,1970-01-01,0,Shailaja,1,0,1
+4GYD3H,Carsome,Denver,Fortuner,Toyota,SUV,Blue,Automatic,8,5,Electric,2020,9400,78378,200,2015-09-17,Un Sold,1970-01-01,0,Piyush,4,0,1
+4H137J,Carro,San Jose,Swift,Maruti,Sedan,Blue,Manual,5,4,Petrol,2018,7100,91521,115,2015-04-10,Un Sold,1970-01-01,0,Hariom,1,0,1
+4JAE0P,Carousell,Tennessee,Dzire,Maruti,Sedan,Black,Manual,5,5,Petrol,2022,6700,33343,100,2023-05-14,Un Sold,1970-01-01,0,Piyush,5,0,1
+4KW869,Sobri,Columbus,Dzire,Maruti,Sedan,Blue,Manual,5,5,Electric,2023,8100,31888,100,2018-01-05,Un Sold,1970-01-01,0,Dhruv,3,0,1
+4N85VI,APE,California,Fortuner,Toyota,SUV,Red,Automatic,8,5,Electric,2021,9300,76958,200,2017-11-17,Un Sold,1970-01-01,0,Vihaan,2,0,0
+4NTYF8,Skipper,Chicago,Fortuner,Toyota,SUV,Blue,Manual,8,5,Diesel,2022,7800,18244,200,2021-04-22,Un Sold,1970-01-01,0,Dhruv,1,0,1
+4O3E29,Cars24,Tucson,Creta,Hyundai,Hatchback,Black,Automatic,5,5,Electric,2022,7700,82346,113,2020-11-09,Sold,2021-05-10,6902,Piyush,3,8,1
+4PT9TB,APE,New York,Hilux,Toyota,Truck,Black,Manual,4,2,Petrol,2019,7500,7371,200,2020-12-19,Un Sold,1970-01-01,0,Bhavani,5,0,1
+4RNA5G,Zupps,North Carolina,Dzire,Maruti,Sedan,Black,Automatic,5,5,Petrol,2022,6700,71366,100,2022-05-01,Un Sold,1970-01-01,0,Swathi,1,0,1
+4S7KP3,Carmix,Florida,Kags,Renault,SUV,Red,Automatic,7,5,Diesel,2016,8400,53112,175,2018-01-22,Un Sold,1970-01-01,0,Shailaja,1,0,1
+4SAHWP,Cars24,Chicago,Creta,Hyundai,Hatchback,Gray,Automatic,5,5,Hybrid,2023,7100,8136,113,2024-04-20,Un Sold,1970-01-01,0,Aditya,4,0,1
+4SYMGF,Kamkar,Denver,Hilux,Toyota,Truck,Black,Manual,4,2,Hybrid,2021,8300,68773,200,2023-11-10,Un Sold,1970-01-01,0,Shilpa,4,0,1
+4T26K1,Nufor,North Carolina,Fortuner,Toyota,SUV,Red,Automatic,8,5,Hybrid,2019,9000,78409,200,2023-05-09,Sold,2023-12-12,7399,Vishwajeet,5,29,1
+4U5UGT,Cars24,Chicago,Dzire,Maruti,Sedan,Red,Automatic,5,5,Hybrid,2017,8200,41360,100,2024-12-04,Un Sold,1970-01-01,0,Pranav,3,0,1
+4UWP6K,Skipper,Madison,Swift,Maruti,Sedan,Gray,Automatic,5,4,Electric,2016,8800,81255,115,2016-07-27,Un Sold,1970-01-01,0,Vishwajeet,2,0,1
+4VTS9P,Ahg,Detroit,Kags,Renault,SUV,White,Manual,7,5,Petrol,2018,8100,45712,175,2024-10-25,Un Sold,1970-01-01,0,Swathi,3,0,1
+4XBIGU,Zupps,Philadelphia,i20,Hyundai,Hatchback,Red,Manual,4,5,Electric,2016,8300,38758,120,2015-11-08,Un Sold,1970-01-01,0,Ram,4,0,1
+4XV50G,Skipper,Madison,Creta,Hyundai,Hatchback,Red,Manual,5,5,Hybrid,2019,7500,81146,113,2016-07-25,Un Sold,1970-01-01,0,Shruthi,3,0,1
+4XZA00,Olx,Texas,Creta,Hyundai,Hatchback,Blue,Automatic,5,5,Hybrid,2016,7800,9768,113,2023-03-16,Un Sold,1970-01-01,0,Shruthi,4,0,0
+4Z4S42,Carmix,California,Hilux,Toyota,Truck,Black,Automatic,4,2,Hybrid,2018,8600,4820,200,2016-01-10,Un Sold,1970-01-01,0,Supriya,2,0,1
+4ZR13B,Carmix,New York,Thar,Mahindra,SUV,Blue,Manual,5,3,Hybrid,2022,8700,74285,130,2016-12-19,Un Sold,1970-01-01,0,Preeti,3,0,1
+509EZN,Carousell,Portland,i20,Hyundai,Hatchback,Black,Manual,4,5,Hybrid,2017,7700,5214,120,2015-08-25,Sold,2024-09-12,5684,Hariom,3,0,1
+50H4SO,Oto,Florida,Kags,Renault,SUV,Gray,Manual,7,5,Electric,2021,9300,4450,175,2016-01-02,Sold,2023-11-05,8764,Hariom,1,120,1
+55I1CS,Automart,Utah,Seltos,Kia,Hatchback,White,Automatic,5,5,Petrol,2023,6100,6550,150,2023-08-24,Un Sold,1970-01-01,0,Krishna,2,0,1
+562M89,Skipper,Denver,Seltos,Kia,Hatchback,Black,Automatic,5,5,Diesel,2015,7000,71585,150,2023-03-27,Un Sold,1970-01-01,0,Rithvik,1,0,0
+58WKO7,Automart,Portland,Fortuner,Toyota,SUV,Red,Automatic,8,5,Diesel,2023,7700,41821,200,2019-02-24,Un Sold,1970-01-01,0,Sweta,3,0,0
+5916MB,Cars24,Florida,Etriga,Maruti,Hatchback,Black,Manual,4,5,Electric,2015,8400,96976,103,2022-03-16,Un Sold,1970-01-01,0,Swapna,4,0,1
+597E8F,Carmudi,California,Yodha,Tata,Truck,Black,Manual,3,2,Petrol,2019,7500,84032,100,2021-05-12,Un Sold,1970-01-01,0,Aditya,3,0,1
+59DPT6,Nufor,Florida,Etriga,Maruti,Hatchback,Red,Manual,4,5,Diesel,2021,6400,55513,103,2022-11-20,Un Sold,1970-01-01,0,Shailaja,5,0,1
+5ADUMD,Marchi,Detroit,Scorpio,Mahindra,SUV,Red,Manual,5,5,Electric,2018,9600,34738,120,2015-03-06,Un Sold,1970-01-01,0,Sweta,4,0,1
+5AR062,Motor,New York,Thar,Mahindra,SUV,Red,Manual,5,3,Hybrid,2023,8600,7221,130,2023-02-23,Un Sold,1970-01-01,0,Shiva,5,0,1
+5B0LQK,Ahg,Tucson,Yodha,Tata,Truck,Blue,Manual,3,2,Diesel,2017,7800,47916,100,2015-12-12,Sold,2021-01-13,6567,Shailaja,2,116,1
+5BKP1V,Oto,North Carolina,Thar,Mahindra,SUV,Blue,Manual,5,3,Petrol,2022,7700,85361,130,2016-11-16,Sold,2024-06-12,6997,Sweta,2,36,1
+5DUGRL,Oto,Tennessee,Yodha,Tata,Truck,Black,Automatic,3,2,Petrol,2015,7900,3398,100,2019-10-22,Sold,2019-10-28,8219,Karan,1,220,1
+5E2Z2D,Carmudi,Tucson,i20,Hyundai,Hatchback,White,Manual,4,5,Electric,2022,7700,80688,120,2021-05-19,Un Sold,1970-01-01,0,Pavan,3,0,1
+5IPHXR,Carro,Philadelphia,Etriga,Maruti,Hatchback,Black,Manual,4,5,Electric,2018,8100,25154,103,2015-09-25,Un Sold,1970-01-01,0,Pranav,4,0,1
+5IWGDG,Zupps,Chicago,Kags,Renault,SUV,Blue,Automatic,7,5,Petrol,2019,8000,74181,175,2016-05-08,Un Sold,1970-01-01,0,Anushka,2,0,1
+5KK3QN,Trivett,Detroit,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Diesel,2017,6800,52705,120,2018-01-01,Un Sold,1970-01-01,0,Pavan,3,0,1
+5L0BO1,Trivett,Utah,Seltos,Kia,Hatchback,Black,Automatic,5,5,Electric,2020,7900,26186,150,2022-07-24,Un Sold,1970-01-01,0,Sweta,1,0,1
+5M572W,Marchi,Oklahoma,Creta,Hyundai,Hatchback,White,Automatic,5,5,Electric,2021,7800,63224,113,2024-07-15,Sold,2024-10-21,5690,Swathi,3,0,1
+5NHRFN,Carro,Utah,Thar,Mahindra,SUV,Blue,Manual,5,3,Petrol,2018,8100,96930,130,2022-03-30,Un Sold,1970-01-01,0,Vishwajeet,3,0,1
+5PMS8F,Carousell,San Jose,Plato,Prazo,Convertible,White,Automatic,2,2,Hybrid,2022,9700,62959,250,2023-08-26,Un Sold,1970-01-01,0,Vishwajeet,5,0,1
+5PTSY4,Knox,Tennessee,Seltos,Kia,Hatchback,Black,Automatic,5,5,Electric,2017,8200,16392,150,2017-04-26,Un Sold,1970-01-01,0,Shiva,1,0,1
+5SS0FK,Trust,Philadelphia,Swift,Maruti,Sedan,Blue,Automatic,5,4,Diesel,2022,6800,16327,115,2022-06-24,Un Sold,1970-01-01,0,Pavan,2,0,1
+5TA484,Olx,Columbus,Seltos,Kia,Hatchback,White,Manual,5,5,Hybrid,2023,7100,2525,150,2022-09-04,Un Sold,1970-01-01,0,Sai,4,0,1
+5TF1SI,Carsome,North Carolina,Hilux,Toyota,Truck,Black,Manual,4,2,Diesel,2019,7600,65426,200,2016-09-21,Un Sold,1970-01-01,0,Shailaja,5,0,1
+5UE97P,Carousell,Tennessee,Dzire,Maruti,Sedan,White,Manual,5,5,Electric,2020,8400,81804,100,2021-12-22,Un Sold,1970-01-01,0,Sai,1,0,1
+5ULWJC,Carmudi,Texas,Creta,Hyundai,Hatchback,White,Automatic,5,5,Hybrid,2015,7900,51373,113,2015-03-01,Un Sold,1970-01-01,0,Hariom,2,0,1
+5WP6BD,APE,Tennessee,Creta,Hyundai,Hatchback,White,Automatic,5,5,Electric,2023,7600,65436,113,2015-05-22,Un Sold,1970-01-01,0,Pavan,4,0,1
+623EVB,Carousell,Utah,Fortuner,Toyota,SUV,Blue,Automatic,8,5,Diesel,2022,7800,24131,200,2015-03-22,Un Sold,1970-01-01,0,Krishna,4,0,1
+62MZXD,Cars24,Denver,i20,Hyundai,Hatchback,Blue,Manual,4,5,Hybrid,2016,7800,53671,120,2024-04-24,Un Sold,1970-01-01,0,Vihaan,1,0,1
+65LLDT,APE,New York,Kags,Renault,SUV,Black,Automatic,7,5,Diesel,2016,8400,74794,175,2015-08-12,Sold,2024-02-10,6777,Karan,3,0,1
+6644TG,Skipper,North Carolina,Scorpio,Mahindra,SUV,Black,Manual,5,5,Hybrid,2024,8500,61531,120,2023-06-24,Un Sold,1970-01-01,0,Shruthi,4,0,1
+68UDFV,Carsome,Philadelphia,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Electric,2019,8000,43275,150,2024-04-18,Un Sold,1970-01-01,0,Pranav,3,0,1
+69FQIO,Ahg,Madison,Fortuner,Toyota,SUV,White,Manual,8,5,Diesel,2015,8500,5564,200,2016-09-22,Un Sold,1970-01-01,0,Piyush,1,0,1
+6AD5PH,Automart,Florida,Swift,Maruti,Sedan,White,Manual,5,4,Electric,2021,8300,12606,115,2022-07-08,Un Sold,1970-01-01,0,Swathi,3,0,1
+6B49OT,Knox,Florida,Kags,Renault,SUV,Blue,Manual,7,5,Petrol,2021,7800,60759,175,2019-05-02,Un Sold,1970-01-01,0,Vihaan,4,0,1
+6CWP6H,Kamkar,North Carolina,Fortuner,Toyota,SUV,Gray,Manual,8,5,Hybrid,2020,8900,12165,200,2015-08-15,Un Sold,1970-01-01,0,Pavan,4,0,1
+6EK6FN,Zupps,Utah,Scorpio,Mahindra,SUV,White,Automatic,5,5,Petrol,2020,7900,35666,120,2023-08-28,Un Sold,1970-01-01,0,Krishna,1,0,1
+6F2RX5,Knox,Chicago,Fortuner,Toyota,SUV,Gray,Manual,8,5,Electric,2024,9000,30019,200,2023-07-14,Sold,2023-12-09,8548,Shailaja,3,28,1
+6GSD6I,Carmudi,Oklahoma,Dzire,Maruti,Sedan,Black,Automatic,5,5,Hybrid,2021,7800,99049,100,2018-04-18,Sold,2021-05-12,5233,Swathi,3,0,1
+6HKRWM,Nufor,New York,Etriga,Maruti,Hatchback,White,Manual,4,5,Hybrid,2024,7000,97758,103,2022-02-23,Un Sold,1970-01-01,0,Dhruv,4,0,1
+6JHGT5,Cars24,California,Plato,Prazo,Convertible,Red,Automatic,2,2,Hybrid,2019,10000,28074,250,2018-04-12,Un Sold,1970-01-01,0,Shilpa,1,0,1
+6KGDEP,Trivett,Portland,i20,Hyundai,Hatchback,Black,Automatic,4,5,Hybrid,2023,7100,98708,120,2015-02-16,Un Sold,1970-01-01,0,Preeti,3,0,1
+6KT4HP,APE,California,Swift,Maruti,Sedan,Red,Automatic,5,4,Diesel,2020,7000,70252,115,2024-02-02,Un Sold,1970-01-01,0,Karan,3,0,1
+6NLE45,Carmudi,Utah,Hilux,Toyota,Truck,White,Manual,4,2,Petrol,2024,7000,49721,200,2023-02-01,Un Sold,1970-01-01,0,Rithvik,4,0,1
+6NVFJP,Zupps,Tucson,Thar,Mahindra,SUV,Blue,Automatic,5,3,Petrol,2019,8000,51785,130,2024-04-26,Sold,2024-06-30,6081,Hariom,1,0,1
+6PN8PS,APE,North Carolina,Etriga,Maruti,Hatchback,Red,Manual,4,5,Hybrid,2023,7100,69970,103,2023-05-27,Un Sold,1970-01-01,0,Bhavani,4,0,1
+6PXHC3,Trust,Tennessee,i20,Hyundai,Hatchback,White,Manual,4,5,Electric,2021,7800,98954,120,2015-08-09,Un Sold,1970-01-01,0,Sweta,4,0,1
+6QMJ4I,Carro,Florida,Thar,Mahindra,SUV,Black,Automatic,5,3,Electric,2018,9600,60857,130,2021-06-21,Un Sold,1970-01-01,0,Swathi,5,0,1
+6RC453,Trust,New York,Creta,Hyundai,Hatchback,Red,Automatic,5,5,Hybrid,2015,7900,64772,113,2024-08-19,Un Sold,1970-01-01,0,Shiva,1,0,1
+6S874S,Motor,Philadelphia,Seltos,Kia,Hatchback,Blue,Manual,5,5,Electric,2023,7600,56755,150,2016-04-02,Un Sold,1970-01-01,0,Sweta,2,0,1
+6W9TA2,Skipper,North Carolina,Dzire,Maruti,Sedan,Blue,Manual,5,5,Diesel,2024,6600,4256,100,2020-12-04,Un Sold,1970-01-01,0,Piyush,4,0,1
+6XOJVR,Carro,Utah,Fortuner,Toyota,SUV,White,Automatic,8,5,Hybrid,2017,9200,7300,200,2022-10-28,Sold,2022-07-24,6557,Swapna,3,0,1
+6XTCW6,Knox,Columbus,Creta,Hyundai,Hatchback,Black,Manual,5,5,Diesel,2016,6900,73493,113,2024-04-29,Un Sold,1970-01-01,0,Pavan,1,0,1
+71FYYD,Carmudi,Tucson,Creta,Hyundai,Hatchback,White,Manual,5,5,Hybrid,2016,7800,63316,113,2016-06-09,Un Sold,1970-01-01,0,Krishna,5,0,1
+727B9O,Carmix,Tennessee,Hilux,Toyota,Truck,White,Automatic,4,2,Electric,2018,9100,28300,200,2015-03-29,Un Sold,1970-01-01,0,Sweta,1,0,1
+73F63C,APE,Portland,Seltos,Kia,Hatchback,White,Automatic,5,5,Petrol,2020,6400,72238,150,2024-10-22,Un Sold,1970-01-01,0,Arjuna,1,0,1
+7460F4,Ahg,Oklahoma,Plato,Prazo,Convertible,Blue,Automatic,2,2,Diesel,2016,9400,5997,250,2017-04-12,Un Sold,1970-01-01,0,Rithvik,1,0,1
+75G179,APE,Philadelphia,Dzire,Maruti,Sedan,Gray,Automatic,5,5,Electric,2021,8300,47587,100,2023-04-08,Sold,2024-04-17,7238,Karan,4,0,1
+76OTIC,APE,North Carolina,Hilux,Toyota,Truck,White,Manual,4,2,Diesel,2024,7100,37894,200,2022-11-12,Un Sold,1970-01-01,0,Swathi,1,0,1
+77JPHV,Automart,Detroit,Etriga,Maruti,Hatchback,Black,Automatic,4,5,Petrol,2023,6100,54408,103,2021-06-18,Un Sold,1970-01-01,0,Arjuna,5,0,1
+77PO18,Kamkar,Columbus,Kags,Renault,SUV,Gray,Automatic,7,5,Electric,2016,9800,21446,175,2024-08-23,Un Sold,1970-01-01,0,Vihaan,3,0,1
+7969GV,Nufor,New York,Dzire,Maruti,Sedan,White,Manual,5,5,Diesel,2021,6900,10817,100,2017-08-19,Un Sold,1970-01-01,0,Vihaan,5,0,1
+7ATVEN,Sobri,Chicago,Etriga,Maruti,Hatchback,Blue,Manual,4,5,Petrol,2023,6100,5394,103,2024-09-22,Un Sold,1970-01-01,0,Supriya,2,0,1
+7BKRVC,Motor,North Carolina,i20,Hyundai,Hatchback,Gray,Automatic,4,5,Electric,2016,8300,43045,120,2023-12-03,Un Sold,1970-01-01,0,Arjuna,1,0,1
+7BO19C,Skipper,Texas,Creta,Hyundai,Hatchback,Red,Manual,5,5,Electric,2017,8200,6809,113,2015-04-26,Sold,2023-02-21,6155,Sweta,3,0,1
+7BO2T3,Marchi,New York,Yodha,Tata,Truck,Blue,Automatic,3,2,Petrol,2016,7800,11774,100,2016-08-14,Un Sold,1970-01-01,0,Anushka,4,0,1
+7CKBMO,Oto,Madison,Thar,Mahindra,SUV,Gray,Manual,5,3,Petrol,2021,7800,67132,130,2023-04-19,Un Sold,1970-01-01,0,Arjuna,5,0,1
+7EOTJY,Zupps,Texas,Kags,Renault,SUV,Red,Automatic,7,5,Hybrid,2022,8700,10959,175,2022-12-25,Un Sold,1970-01-01,0,Dhruv,5,0,1
+7EVEEW,Skipper,Texas,Swift,Maruti,Sedan,Black,Manual,5,4,Diesel,2023,6700,24767,115,2023-07-03,Un Sold,1970-01-01,0,Krishna,5,0,1
+7FHONT,Oto,Tennessee,Thar,Mahindra,SUV,White,Manual,5,3,Petrol,2017,8200,62042,130,2024-02-09,Un Sold,1970-01-01,0,Piyush,2,0,1
+7HJ4EC,Olx,Denver,Plato,Prazo,Convertible,Blue,Automatic,2,2,Petrol,2024,8500,94019,250,2021-02-15,Un Sold,1970-01-01,0,Sweta,1,0,1
+7IXU3B,Automart,Chicago,Plato,Prazo,Convertible,Red,Manual,2,2,Electric,2024,10000,69267,250,2020-11-16,Un Sold,1970-01-01,0,Rithvik,1,0,1
+7IZZWR,Nufor,Tennessee,Etriga,Maruti,Hatchback,Gray,Automatic,4,5,Hybrid,2017,7700,42460,103,2023-04-17,Un Sold,1970-01-01,0,Sweta,2,0,1
+7J8JK5,Skipper,Tucson,Fortuner,Toyota,SUV,Blue,Manual,8,5,Diesel,2024,7600,30075,200,2019-05-30,Sold,2023-05-01,6934,Swapna,2,191,1
+7LUJQH,Carsome,Madison,Seltos,Kia,Hatchback,Black,Manual,5,5,Hybrid,2023,7100,97875,150,2023-10-01,Sold,2023-05-26,6186,Aditya,1,194,1
+7LXUW9,Trivett,Madison,Swift,Maruti,Sedan,White,Manual,5,4,Petrol,2022,6700,70617,115,2020-10-11,Un Sold,1970-01-01,0,Preeti,4,0,1
+7LZJXR,Cars24,San Jose,Etriga,Maruti,Hatchback,White,Manual,4,5,Electric,2024,7500,78371,103,2017-07-26,Sold,2020-09-17,6987,Narayan,1,80,1
+7M2O2Y,Carsome,Chicago,Etriga,Maruti,Hatchback,Gray,Manual,4,5,Diesel,2018,6700,96613,103,2020-09-12,Un Sold,1970-01-01,0,Dhruv,2,0,1
+7MV3EY,Automart,San Jose,Scorpio,Mahindra,SUV,White,Manual,5,5,Petrol,2020,7900,54899,120,2023-08-28,Un Sold,1970-01-01,0,Vihaan,4,0,1
+7MX4EZ,Carro,Columbus,Yodha,Tata,Truck,Gray,Automatic,3,2,Diesel,2020,7500,60637,100,2020-02-05,Sold,2024-10-30,6825,Swapna,5,214,1
+7TDT1D,Sobri,Tennessee,Scorpio,Mahindra,SUV,White,Manual,5,5,Petrol,2019,8000,65972,120,2015-05-18,Un Sold,1970-01-01,0,Piyush,3,0,1
+7UZ5JI,Knox,Portland,Creta,Hyundai,Hatchback,Red,Manual,5,5,Petrol,2022,6200,44056,113,2022-10-10,Un Sold,1970-01-01,0,Narayan,5,0,1
+7V385X,Carousell,Florida,Etriga,Maruti,Hatchback,Red,Manual,4,5,Diesel,2024,6100,54222,103,2021-07-09,Un Sold,1970-01-01,0,Vihaan,5,0,1
+7VQQQ9,Carmix,New York,Plato,Prazo,Convertible,Blue,Automatic,2,2,Petrol,2024,8500,16461,250,2023-10-19,Un Sold,1970-01-01,0,Karan,1,0,1
+7X42TL,Kamkar,Chicago,Seltos,Kia,Hatchback,Red,Manual,5,5,Electric,2022,7700,31154,150,2022-07-27,Un Sold,1970-01-01,0,Aditya,2,0,0
+7YRU4Z,Ahg,Denver,Fortuner,Toyota,SUV,Blue,Automatic,8,5,Diesel,2023,7700,68826,200,2018-12-24,Sold,2019-03-22,6967,Shruthi,4,162,0
+80CSKQ,Carsome,Florida,Swift,Maruti,Sedan,Gray,Manual,5,4,Electric,2017,8700,90209,115,2017-10-20,Un Sold,1970-01-01,0,Swapna,1,0,1
+80VWK3,APE,Tucson,Kags,Renault,SUV,Black,Automatic,7,5,Electric,2017,9700,12155,175,2015-12-14,Un Sold,1970-01-01,0,Swathi,4,0,1
+81ZNY3,Motor,Philadelphia,Yodha,Tata,Truck,Blue,Manual,3,2,Electric,2017,9200,77724,100,2022-11-14,Un Sold,1970-01-01,0,Arjuna,4,0,0
+824IS2,Olx,Tucson,i20,Hyundai,Hatchback,Red,Automatic,4,5,Hybrid,2022,7200,38868,120,2020-01-30,Un Sold,1970-01-01,0,Shilpa,5,0,1
+849WYP,Trust,San Jose,Yodha,Tata,Truck,Gray,Manual,3,2,Hybrid,2022,8200,39107,100,2018-02-19,Un Sold,1970-01-01,0,Vihaan,2,0,1
+84B7KI,Automart,Tennessee,Yodha,Tata,Truck,Blue,Manual,3,2,Electric,2024,8500,68673,100,2020-03-02,Sold,2023-11-09,8314,Aarush,1,180,1
+84O8NO,Automart,Florida,Hilux,Toyota,Truck,Blue,Manual,4,2,Hybrid,2024,8000,11245,200,2018-03-26,Un Sold,1970-01-01,0,Karan,4,0,1
+84RX2B,Trust,Oklahoma,Yodha,Tata,Truck,Red,Manual,3,2,Hybrid,2020,8400,62447,100,2019-12-22,Sold,2020-10-03,8210,Shilpa,2,121,1
+85GSOI,Carro,Tennessee,Swift,Maruti,Sedan,Blue,Automatic,5,4,Electric,2022,8200,83818,115,2018-01-11,Un Sold,1970-01-01,0,Shailaja,3,0,1
+88CSWK,Automart,North Carolina,Hilux,Toyota,Truck,Black,Manual,4,2,Petrol,2021,7300,22496,200,2020-11-04,Sold,2024-03-20,4701,Pranav,3,0,1
+89F228,Carmudi,Portland,Fortuner,Toyota,SUV,White,Manual,8,5,Electric,2016,9800,72263,200,2020-03-21,Un Sold,1970-01-01,0,Sweta,1,0,1
+89WPI8,Skipper,Madison,i20,Hyundai,Hatchback,Red,Manual,4,5,Hybrid,2015,7900,45987,120,2021-03-13,Un Sold,1970-01-01,0,Vishwajeet,1,0,1
+8CKY9K,Kamkar,Philadelphia,Creta,Hyundai,Hatchback,White,Manual,5,5,Electric,2020,7900,98361,113,2024-04-30,Un Sold,1970-01-01,0,Vishwajeet,2,0,1
+8EI9WR,Olx,New York,Hilux,Toyota,Truck,Red,Automatic,4,2,Petrol,2017,7700,18693,200,2021-01-22,Sold,2022-07-25,6154,Karan,4,0,1
+8ETAG4,Knox,California,Thar,Mahindra,SUV,White,Automatic,5,3,Petrol,2023,7600,7858,130,2015-10-22,Un Sold,1970-01-01,0,Vihaan,1,0,1
+8GGKHN,Carmudi,Tennessee,Hilux,Toyota,Truck,Black,Manual,4,2,Petrol,2019,7500,28304,200,2016-06-13,Un Sold,1970-01-01,0,Vihaan,1,0,1
+8IF0CO,Knox,San Jose,Thar,Mahindra,SUV,Black,Automatic,5,3,Petrol,2022,7700,60860,130,2024-11-30,Un Sold,1970-01-01,0,Krishna,2,0,1
+8IGPSI,Trust,Philadelphia,Kags,Renault,SUV,Blue,Manual,7,5,Electric,2015,9900,27867,175,2018-09-22,Sold,2021-10-02,10511,Piyush,4,233,1
+8K5KYB,Olx,Tucson,Plato,Prazo,Convertible,Blue,Manual,2,2,Hybrid,2015,10400,29362,250,2023-07-18,Un Sold,1970-01-01,0,Bhavani,2,0,1
+8LGU69,Carro,Utah,Scorpio,Mahindra,SUV,Black,Manual,5,5,Diesel,2019,8100,69339,120,2023-03-29,Un Sold,1970-01-01,0,Anushka,1,0,0
+8NUTWZ,Cars24,Texas,Creta,Hyundai,Hatchback,Red,Manual,5,5,Petrol,2017,6700,82069,113,2023-05-10,Un Sold,1970-01-01,0,Karan,4,0,0
+8O01ZB,Zupps,California,Yodha,Tata,Truck,Red,Manual,3,2,Petrol,2018,7600,75209,100,2018-10-18,Un Sold,1970-01-01,0,Hariom,1,0,1
+8SG68A,Carmix,Texas,i20,Hyundai,Hatchback,Black,Manual,4,5,Petrol,2021,6300,93675,120,2021-11-11,Un Sold,1970-01-01,0,Vishwajeet,5,0,1
+8TJAO3,Trivett,Tennessee,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Diesel,2015,7000,24151,120,2020-12-30,Un Sold,1970-01-01,0,Narayan,1,0,1
+8UIIR2,Carsome,New York,i20,Hyundai,Hatchback,Gray,Manual,4,5,Electric,2021,7800,48613,120,2024-07-26,Sold,2024-06-22,5916,Vishwajeet,5,0,1
+8VERJU,Motor,Madison,Kags,Renault,SUV,Red,Automatic,7,5,Hybrid,2019,9000,70999,175,2021-10-03,Sold,2024-08-07,6666,Piyush,3,0,1
+8VK61Y,Oto,Utah,Creta,Hyundai,Hatchback,Black,Automatic,5,5,Hybrid,2016,7800,7143,113,2022-01-22,Un Sold,1970-01-01,0,Sweta,4,0,1
+8X61AG,Automart,Tucson,Thar,Mahindra,SUV,Gray,Automatic,5,3,Electric,2022,9200,7900,130,2017-03-29,Sold,2024-07-05,7224,Pranav,4,0,1
+8X77I2,Motor,California,Etriga,Maruti,Hatchback,Black,Automatic,4,5,Electric,2015,8400,71966,103,2019-11-14,Sold,2022-08-19,9115,Bhavani,2,252,1
+8YGEXB,Marchi,Tucson,Hilux,Toyota,Truck,Red,Manual,4,2,Electric,2017,9200,7147,200,2018-07-23,Un Sold,1970-01-01,0,Aditya,3,0,1
+8Z3H5H,Kamkar,Tucson,Kags,Renault,SUV,Blue,Automatic,7,5,Petrol,2021,7800,64006,175,2016-08-31,Sold,2024-03-17,5617,Pavan,2,0,1
+90RFLI,Nufor,Madison,Thar,Mahindra,SUV,Gray,Automatic,5,3,Hybrid,2018,9100,15706,130,2017-07-05,Un Sold,1970-01-01,0,Rithvik,2,0,1
+942FFP,Sobri,Columbus,Hilux,Toyota,Truck,Black,Automatic,4,2,Diesel,2024,7100,21462,200,2016-07-19,Un Sold,1970-01-01,0,Anushka,2,0,1
+94AI2U,Trivett,North Carolina,Dzire,Maruti,Sedan,Gray,Manual,5,5,Petrol,2023,6600,40505,100,2021-07-11,Un Sold,1970-01-01,0,Preeti,3,0,1
+94GTRH,Kamkar,Detroit,Swift,Maruti,Sedan,Gray,Manual,5,4,Petrol,2024,6500,53940,115,2023-06-13,Un Sold,1970-01-01,0,Preeti,1,0,0
+95KVPW,Carmudi,Tucson,Thar,Mahindra,SUV,Red,Automatic,5,3,Petrol,2015,8400,49932,130,2021-10-25,Un Sold,1970-01-01,0,Shilpa,1,0,0
+98M7P9,APE,Florida,Hilux,Toyota,Truck,Blue,Manual,4,2,Diesel,2015,8000,26253,200,2020-04-23,Un Sold,1970-01-01,0,Shruthi,2,0,1
+99379B,Trivett,Texas,Creta,Hyundai,Hatchback,White,Automatic,5,5,Electric,2022,7700,35700,113,2023-06-14,Un Sold,1970-01-01,0,Ram,4,0,1
+9BVMWA,Oto,Utah,Seltos,Kia,Hatchback,Red,Automatic,5,5,Diesel,2015,7000,49285,150,2023-08-16,Un Sold,1970-01-01,0,Vishwajeet,1,0,1
+9CV8N8,Skipper,Tennessee,Thar,Mahindra,SUV,Blue,Automatic,5,3,Hybrid,2018,9100,34605,130,2019-06-08,Sold,2021-04-17,7230,Piyush,3,0,1
+9D4JHZ,Oto,Madison,Dzire,Maruti,Sedan,Gray,Manual,5,5,Electric,2015,8900,73051,100,2024-10-29,Sold,2024-11-06,8600,Ram,4,143,1
+9EQZLA,Automart,Florida,i20,Hyundai,Hatchback,Blue,Manual,4,5,Petrol,2019,6500,47988,120,2018-08-17,Un Sold,1970-01-01,0,Aditya,4,0,1
+9F5YD0,Trust,Chicago,Dzire,Maruti,Sedan,Red,Manual,5,5,Hybrid,2019,8000,61415,100,2017-07-10,Un Sold,1970-01-01,0,Anushka,4,0,1
+9FA09A,Oto,North Carolina,Kags,Renault,SUV,Red,Automatic,7,5,Petrol,2018,8100,2557,175,2017-09-29,Un Sold,1970-01-01,0,Pavan,3,0,1
+9GM9QR,Skipper,North Carolina,Fortuner,Toyota,SUV,Blue,Manual,8,5,Hybrid,2018,9100,11647,200,2024-03-22,Un Sold,1970-01-01,0,Narayan,5,0,1
+9HRJKE,Knox,Oklahoma,Yodha,Tata,Truck,Red,Automatic,3,2,Petrol,2022,7200,52348,100,2020-08-26,Un Sold,1970-01-01,0,Aarush,1,0,0
+9JXCYK,Carousell,Columbus,Swift,Maruti,Sedan,Red,Manual,5,4,Petrol,2017,7200,56076,115,2017-07-20,Un Sold,1970-01-01,0,Preeti,2,0,1
+9KJ7Z2,Nufor,North Carolina,Fortuner,Toyota,SUV,Red,Automatic,8,5,Hybrid,2015,9400,55655,200,2021-12-11,Un Sold,1970-01-01,0,Preeti,4,0,1
+9KN9YZ,Trivett,Oklahoma,Fortuner,Toyota,SUV,Gray,Automatic,8,5,Diesel,2021,7900,92282,200,2017-06-04,Un Sold,1970-01-01,0,Aditya,1,0,1
+9LORQH,Olx,California,Thar,Mahindra,SUV,Gray,Manual,5,3,Diesel,2023,7700,72661,130,2020-01-29,Un Sold,1970-01-01,0,Rithvik,4,0,1
+9OKQ53,Carmix,San Jose,i20,Hyundai,Hatchback,White,Automatic,4,5,Diesel,2020,6500,15881,120,2016-09-21,Un Sold,1970-01-01,0,Pavan,5,0,1
+9P56NA,Skipper,Detroit,Yodha,Tata,Truck,Blue,Automatic,3,2,Hybrid,2023,8100,21314,100,2023-08-20,Un Sold,1970-01-01,0,Hariom,3,0,1
+9QD9YU,Trivett,North Carolina,Dzire,Maruti,Sedan,Gray,Manual,5,5,Hybrid,2018,8100,70787,100,2020-06-13,Sold,2022-11-17,7394,Aarush,1,240,1
+9SRJ66,Nufor,Oklahoma,Fortuner,Toyota,SUV,Blue,Manual,8,5,Electric,2021,9300,45121,200,2019-10-25,Un Sold,1970-01-01,0,Shailaja,2,0,1
+9SSKM7,Carro,Oklahoma,i20,Hyundai,Hatchback,Black,Manual,4,5,Electric,2019,8000,99299,120,2020-01-06,Sold,2022-09-12,7169,Supriya,2,226,1
+9SY1N3,Nufor,Utah,Thar,Mahindra,SUV,Black,Manual,5,3,Electric,2024,9000,65225,130,2015-12-07,Un Sold,1970-01-01,0,Ram,3,0,1
+9TOSPM,Olx,Detroit,Seltos,Kia,Hatchback,Red,Automatic,5,5,Diesel,2022,6300,68467,150,2020-12-14,Un Sold,1970-01-01,0,Arjuna,4,0,0
+9UJYYQ,Sobri,Florida,Plato,Prazo,Convertible,Gray,Manual,2,2,Electric,2016,10800,97585,250,2023-03-11,Sold,2023-11-23,8762,Anushka,5,0,1
+9UUYLS,Oto,California,Kags,Renault,SUV,Blue,Manual,7,5,Electric,2020,9400,80406,175,2023-02-26,Un Sold,1970-01-01,0,Shiva,1,0,1
+9WUFXT,Knox,Chicago,Plato,Prazo,Convertible,Blue,Manual,2,2,Hybrid,2021,9800,4026,250,2017-06-03,Sold,2019-05-27,8540,Swapna,5,0,1
+9WZM7Z,Carousell,North Carolina,i20,Hyundai,Hatchback,Gray,Automatic,4,5,Electric,2023,7600,28164,120,2019-01-06,Un Sold,1970-01-01,0,Vishwajeet,2,0,1
+9ZANOP,Sobri,Columbus,Fortuner,Toyota,SUV,Blue,Manual,8,5,Hybrid,2017,9200,29106,200,2022-03-03,Sold,2023-01-26,8178,Shruthi,5,42,1
+A0A671,Ahg,Detroit,i20,Hyundai,Hatchback,Red,Automatic,4,5,Electric,2019,8000,74684,120,2015-05-06,Un Sold,1970-01-01,0,Shilpa,4,0,1
+A3F5JZ,Carmix,North Carolina,Scorpio,Mahindra,SUV,Black,Manual,5,5,Electric,2024,9000,88561,120,2022-08-19,Un Sold,1970-01-01,0,Sweta,5,0,1
+A3JXU5,Nufor,Philadelphia,Creta,Hyundai,Hatchback,Black,Automatic,5,5,Hybrid,2018,7600,35834,113,2022-10-21,Un Sold,1970-01-01,0,Arjuna,1,0,1
+A4MLC6,Trust,San Jose,Fortuner,Toyota,SUV,Red,Manual,8,5,Petrol,2015,8400,94476,200,2020-01-28,Sold,2021-05-18,6768,Swathi,3,0,1
+A4QPZ0,Skipper,Tucson,Hilux,Toyota,Truck,White,Automatic,4,2,Electric,2019,9000,59004,200,2016-02-29,Un Sold,1970-01-01,0,Ram,1,0,0
+A570RC,Ahg,North Carolina,Dzire,Maruti,Sedan,Blue,Manual,5,5,Electric,2016,8800,41837,100,2020-09-20,Sold,2024-06-07,8536,Swapna,2,159,1
+A69U2M,APE,Detroit,Kags,Renault,SUV,Gray,Manual,7,5,Diesel,2021,7900,16493,175,2015-07-23,Un Sold,1970-01-01,0,Dhruv,3,0,1
+A6FIX8,Trust,Oklahoma,Creta,Hyundai,Hatchback,Blue,Automatic,5,5,Diesel,2022,6300,50957,113,2020-07-01,Un Sold,1970-01-01,0,Supriya,4,0,1
+A6JYS2,Carmudi,Oklahoma,Scorpio,Mahindra,SUV,Red,Manual,5,5,Diesel,2024,7600,93871,120,2020-01-08,Un Sold,1970-01-01,0,Pavan,2,0,1
+A6NISP,Cars24,Florida,Plato,Prazo,Convertible,Red,Automatic,2,2,Hybrid,2020,9900,38853,250,2021-05-24,Sold,2021-09-21,9152,Hariom,2,62,1
+A790I3,Marchi,Columbus,i20,Hyundai,Hatchback,White,Automatic,4,5,Electric,2021,7800,36464,120,2023-02-11,Un Sold,1970-01-01,0,Dhruv,1,0,1
+A7BKSU,Motor,Oklahoma,Dzire,Maruti,Sedan,Blue,Manual,5,5,Electric,2018,8600,27256,100,2017-12-10,Un Sold,1970-01-01,0,Piyush,4,0,1
+A7J5Q7,Skipper,North Carolina,Plato,Prazo,Convertible,Red,Manual,2,2,Electric,2015,10900,5345,250,2019-04-23,Un Sold,1970-01-01,0,Sai,4,0,1
+A7KYIA,Sobri,New York,Dzire,Maruti,Sedan,White,Manual,5,5,Hybrid,2022,7700,20555,100,2022-03-09,Un Sold,1970-01-01,0,Shiva,1,0,1
+A8H7SK,Kamkar,Oklahoma,Creta,Hyundai,Hatchback,White,Manual,5,5,Electric,2019,8000,64354,113,2020-10-14,Un Sold,1970-01-01,0,Sweta,5,0,1
+AA5DFU,Automart,Tennessee,i20,Hyundai,Hatchback,Black,Automatic,4,5,Electric,2023,7600,1658,120,2016-03-27,Un Sold,1970-01-01,0,Aditya,3,0,1
+AC18WM,Nufor,California,i20,Hyundai,Hatchback,Black,Manual,4,5,Hybrid,2022,7200,62019,120,2022-12-04,Un Sold,1970-01-01,0,Shruthi,4,0,1
+ADHAUI,Olx,Oklahoma,Etriga,Maruti,Hatchback,Black,Manual,4,5,Petrol,2018,6600,25030,103,2022-06-03,Sold,2022-08-27,5476,Narayan,3,142,1
+AH7P2G,Skipper,North Carolina,i20,Hyundai,Hatchback,White,Manual,4,5,Diesel,2015,7000,65700,120,2016-01-02,Un Sold,1970-01-01,0,Krishna,5,0,1
+AJESQZ,Marchi,North Carolina,Kags,Renault,SUV,Blue,Automatic,7,5,Hybrid,2024,8500,31928,175,2020-03-10,Un Sold,1970-01-01,0,Pavan,4,0,1
+AK5X4V,Marchi,Tennessee,Creta,Hyundai,Hatchback,Blue,Manual,5,5,Electric,2018,8100,5245,113,2021-07-28,Un Sold,1970-01-01,0,Shruthi,2,0,1
+AL8PIK,Cars24,Portland,Hilux,Toyota,Truck,Red,Manual,4,2,Diesel,2018,7700,88586,200,2016-10-07,Un Sold,1970-01-01,0,Karan,4,0,1
+AM3P9U,Marchi,Philadelphia,Scorpio,Mahindra,SUV,White,Automatic,5,5,Diesel,2018,8200,13761,120,2015-10-03,Un Sold,1970-01-01,0,Narayan,2,0,1
+AMETLY,Ahg,Texas,Yodha,Tata,Truck,Black,Manual,3,2,Diesel,2016,7900,44593,100,2016-11-27,Un Sold,1970-01-01,0,Karan,2,0,1
+ANTME9,Zupps,Portland,Scorpio,Mahindra,SUV,Red,Automatic,5,5,Hybrid,2019,9000,51027,120,2023-02-19,Un Sold,1970-01-01,0,Anushka,2,0,1
+AODZ4K,Ahg,Tennessee,Dzire,Maruti,Sedan,White,Automatic,5,5,Diesel,2023,6700,73314,100,2021-08-18,Un Sold,1970-01-01,0,Aarush,2,0,1
+AP3RSK,Ahg,Oklahoma,Plato,Prazo,Convertible,Blue,Automatic,2,2,Electric,2019,10500,10740,250,2022-10-19,Sold,2022-03-19,9908,Vihaan,1,165,0
+APYYNF,Carsome,Tennessee,Thar,Mahindra,SUV,Black,Manual,5,3,Hybrid,2018,9100,48697,130,2021-08-01,Un Sold,1970-01-01,0,Pranav,5,0,1
+ATFO7W,Cars24,Utah,Dzire,Maruti,Sedan,White,Manual,5,5,Hybrid,2023,7600,65877,100,2020-03-16,Un Sold,1970-01-01,0,Swathi,5,0,1
+AU1U77,Marchi,Tennessee,Fortuner,Toyota,SUV,Gray,Manual,8,5,Hybrid,2020,8900,7552,200,2019-05-17,Sold,2022-06-21,7938,Shiva,5,0,1
+AVWLY4,Carro,California,Thar,Mahindra,SUV,Blue,Automatic,5,3,Diesel,2024,7600,88240,130,2016-09-25,Un Sold,1970-01-01,0,Vishwajeet,5,0,1
+AXKCP6,Carro,Utah,Yodha,Tata,Truck,Blue,Automatic,3,2,Petrol,2015,7900,6067,100,2024-05-08,Un Sold,1970-01-01,0,Hariom,4,0,1
+AXSSXG,Carousell,Tennessee,Swift,Maruti,Sedan,White,Manual,5,4,Diesel,2022,6800,48599,115,2016-08-02,Un Sold,1970-01-01,0,Bhavani,3,0,1
+AYBHLK,Zupps,California,Thar,Mahindra,SUV,White,Manual,5,3,Hybrid,2017,9200,54244,130,2015-03-29,Sold,2019-07-22,7333,Preeti,2,0,1
+AYLO07,APE,Philadelphia,Yodha,Tata,Truck,Red,Manual,3,2,Hybrid,2021,8300,55421,100,2021-08-25,Sold,2021-07-26,7062,Dhruv,1,113,1
+B00Q9D,Automart,Florida,Dzire,Maruti,Sedan,Red,Manual,5,5,Diesel,2015,7500,25132,100,2023-07-04,Un Sold,1970-01-01,0,Preeti,4,0,1
+B2E5LU,Skipper,New York,Seltos,Kia,Hatchback,Blue,Manual,5,5,Petrol,2019,6500,63179,150,2022-02-23,Un Sold,1970-01-01,0,Piyush,2,0,1
+B3DVKF,Carousell,Detroit,Plato,Prazo,Convertible,White,Automatic,2,2,Diesel,2016,9400,61810,250,2017-03-31,Un Sold,1970-01-01,0,Shailaja,1,0,1
+B3VVOW,Skipper,North Carolina,Thar,Mahindra,SUV,Blue,Automatic,5,3,Diesel,2015,8500,38435,130,2015-01-20,Un Sold,1970-01-01,0,Shilpa,4,0,1
+B4CDC3,Skipper,North Carolina,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Diesel,2021,7900,50633,120,2020-08-05,Un Sold,1970-01-01,0,Rithvik,1,0,1
+B9036C,Carousell,Oklahoma,Fortuner,Toyota,SUV,White,Manual,8,5,Petrol,2016,8300,47105,200,2021-01-07,Un Sold,1970-01-01,0,Swathi,2,0,0
+BAZP3H,Trivett,Florida,i20,Hyundai,Hatchback,Black,Manual,4,5,Diesel,2017,6800,11245,120,2022-03-23,Un Sold,1970-01-01,0,Sai,2,0,0
+BC9XIL,Ahg,New York,Fortuner,Toyota,SUV,Blue,Manual,8,5,Hybrid,2022,8700,93143,200,2022-08-01,Un Sold,1970-01-01,0,Piyush,1,0,1
+BETI1U,Carmix,North Carolina,Hilux,Toyota,Truck,Red,Manual,4,2,Petrol,2024,7000,39392,200,2020-11-16,Un Sold,1970-01-01,0,Narayan,1,0,1
+BEXH7J,Marchi,North Carolina,i20,Hyundai,Hatchback,White,Manual,4,5,Diesel,2018,6700,52354,120,2019-09-16,Un Sold,1970-01-01,0,Swapna,5,0,1
+BIDQ07,Marchi,Utah,Kags,Renault,SUV,Blue,Automatic,7,5,Electric,2023,9100,21838,175,2020-07-15,Un Sold,1970-01-01,0,Anushka,5,0,1
+BJTYZZ,Automart,Detroit,Dzire,Maruti,Sedan,Red,Automatic,5,5,Hybrid,2019,8000,93769,100,2015-04-22,Sold,2022-05-08,7994,Aditya,3,171,0
+BKODAP,Trust,Oklahoma,Thar,Mahindra,SUV,Black,Automatic,5,3,Hybrid,2021,8800,50325,130,2019-08-29,Un Sold,1970-01-01,0,Piyush,4,0,1
+BNL34H,Olx,California,Swift,Maruti,Sedan,Gray,Automatic,5,4,Electric,2015,8900,2551,115,2022-02-23,Un Sold,1970-01-01,0,Karan,3,0,1
+BOCHPR,Knox,Chicago,Fortuner,Toyota,SUV,Blue,Automatic,8,5,Hybrid,2024,8500,96661,200,2016-09-24,Un Sold,1970-01-01,0,Bhavani,5,0,1
+BQF2W3,Motor,Oklahoma,Yodha,Tata,Truck,Red,Automatic,3,2,Hybrid,2020,8400,87232,100,2022-10-30,Un Sold,1970-01-01,0,Swathi,1,0,1
+BTL9N0,Carro,Madison,Scorpio,Mahindra,SUV,Red,Manual,5,5,Electric,2024,9000,46684,120,2016-11-25,Un Sold,1970-01-01,0,Shilpa,4,0,1
+BUCWIG,Motor,Texas,Thar,Mahindra,SUV,White,Automatic,5,3,Diesel,2020,8000,35721,130,2016-08-30,Un Sold,1970-01-01,0,Arjuna,3,0,0
+BV3XQ2,Zupps,Denver,Seltos,Kia,Hatchback,Red,Automatic,5,5,Diesel,2019,6600,95710,150,2018-03-25,Un Sold,1970-01-01,0,Shailaja,1,0,1
+BVZXXF,Nufor,Philadelphia,Seltos,Kia,Hatchback,Gray,Manual,5,5,Electric,2020,7900,59638,150,2022-06-20,Un Sold,1970-01-01,0,Aditya,5,0,1
+BY1L1T,APE,North Carolina,Creta,Hyundai,Hatchback,Blue,Manual,5,5,Diesel,2020,6500,41805,113,2024-12-19,Un Sold,1970-01-01,0,Narayan,4,0,1
+BYL51R,Trivett,Texas,Swift,Maruti,Sedan,Red,Manual,5,4,Petrol,2015,7400,64167,115,2023-11-12,Un Sold,1970-01-01,0,Hariom,4,0,1
+BZQ0AT,Carmix,Utah,Swift,Maruti,Sedan,Black,Automatic,5,4,Petrol,2016,7300,39156,115,2016-10-21,Un Sold,1970-01-01,0,Swapna,1,0,1
+C7RWBU,Cars24,North Carolina,Creta,Hyundai,Hatchback,Red,Automatic,5,5,Petrol,2023,6100,38104,113,2015-01-07,Sold,2019-12-09,4448,Supriya,3,0,1
+CA7Z2Z,Sobri,North Carolina,Fortuner,Toyota,SUV,Gray,Automatic,8,5,Electric,2021,9300,3663,200,2023-06-16,Un Sold,1970-01-01,0,Sweta,2,0,1
+CBHJJI,Motor,Florida,Scorpio,Mahindra,SUV,Black,Manual,5,5,Electric,2021,9300,46925,120,2016-12-25,Un Sold,1970-01-01,0,Pavan,5,0,1
+CBND6G,Cars24,North Carolina,Dzire,Maruti,Sedan,Gray,Automatic,5,5,Petrol,2021,6800,22912,100,2022-04-04,Sold,2023-08-12,5609,Preeti,1,123,1
+CBXGTC,Carro,San Jose,Kags,Renault,SUV,Blue,Automatic,7,5,Diesel,2020,8000,81213,175,2017-08-17,Un Sold,1970-01-01,0,Dhruv,4,0,1
+CCJOB4,Nufor,Texas,Etriga,Maruti,Hatchback,White,Manual,4,5,Hybrid,2022,7200,14754,103,2018-01-13,Un Sold,1970-01-01,0,Swapna,3,0,1
+CDE0YJ,Trust,Columbus,i20,Hyundai,Hatchback,Red,Automatic,4,5,Hybrid,2024,7000,87756,120,2020-09-10,Un Sold,1970-01-01,0,Aarush,2,0,1
+CEI00Z,Ahg,New York,Kags,Renault,SUV,Black,Manual,7,5,Electric,2017,9700,62892,175,2019-07-06,Sold,2020-07-07,8862,Vishwajeet,5,0,1
+CF5J8G,Cars24,Oklahoma,Seltos,Kia,Hatchback,Red,Automatic,5,5,Diesel,2023,6200,85117,150,2018-02-20,Un Sold,1970-01-01,0,Bhavani,2,0,1
+CH7FMO,Zupps,Utah,Thar,Mahindra,SUV,Gray,Manual,5,3,Electric,2017,9700,62025,130,2022-07-11,Un Sold,1970-01-01,0,Shruthi,2,0,0
+CI8YIV,Sobri,Texas,Dzire,Maruti,Sedan,White,Automatic,5,5,Hybrid,2022,7700,55152,100,2015-12-26,Un Sold,1970-01-01,0,Krishna,5,0,1
+CJOB8I,Carmudi,Columbus,Seltos,Kia,Hatchback,Red,Automatic,5,5,Electric,2019,8000,35472,150,2018-07-09,Un Sold,1970-01-01,0,Pranav,5,0,1
+CLQVHQ,APE,California,Seltos,Kia,Hatchback,Black,Automatic,5,5,Hybrid,2024,7000,61037,150,2017-10-18,Sold,2019-04-09,6228,Narayan,5,54,1
+CNI2L8,Kamkar,Columbus,i20,Hyundai,Hatchback,Black,Manual,4,5,Hybrid,2024,7000,44470,120,2015-09-10,Un Sold,1970-01-01,0,Pavan,3,0,1
+CNQ6S3,Skipper,Tucson,Plato,Prazo,Convertible,Blue,Manual,2,2,Electric,2023,10100,54171,250,2024-07-10,Sold,2024-10-05,7560,Sweta,4,0,1
+CPL6VK,Sobri,Tennessee,i20,Hyundai,Hatchback,Black,Manual,4,5,Petrol,2015,6900,27504,120,2020-01-26,Un Sold,1970-01-01,0,Shruthi,4,0,1
+CQ9F2M,Ahg,San Jose,Thar,Mahindra,SUV,White,Automatic,5,3,Hybrid,2021,8800,43035,130,2022-04-20,Sold,2023-03-18,8463,Preeti,5,108,1
+CQM62O,Carsome,Tennessee,Swift,Maruti,Sedan,White,Manual,5,4,Hybrid,2022,7700,71646,115,2021-10-13,Un Sold,1970-01-01,0,Arjuna,5,0,1
+CSOALO,Skipper,Philadelphia,Hilux,Toyota,Truck,Gray,Automatic,4,2,Hybrid,2021,8300,45930,200,2020-08-27,Un Sold,1970-01-01,0,Aditya,5,0,1
+CUVS7T,Cars24,California,Thar,Mahindra,SUV,White,Manual,5,3,Hybrid,2024,8500,70904,130,2021-02-07,Un Sold,1970-01-01,0,Swapna,4,0,1
+CVRAW1,Carro,North Carolina,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Petrol,2016,6800,15861,120,2017-09-07,Un Sold,1970-01-01,0,Vihaan,5,0,1
+CW3O8N,Zupps,Tennessee,Plato,Prazo,Convertible,White,Manual,2,2,Diesel,2022,8800,58407,250,2023-10-11,Un Sold,1970-01-01,0,Aarush,2,0,1
+CX4J59,Carmudi,San Jose,Yodha,Tata,Truck,White,Manual,3,2,Hybrid,2017,8700,73029,100,2018-06-25,Un Sold,1970-01-01,0,Piyush,2,0,1
+CYCA7L,Zupps,New York,Hilux,Toyota,Truck,Red,Automatic,4,2,Hybrid,2018,8600,5606,200,2020-06-10,Un Sold,1970-01-01,0,Anushka,5,0,1
+CZB75J,Zupps,California,Thar,Mahindra,SUV,Blue,Manual,5,3,Electric,2020,9400,26191,130,2023-04-28,Un Sold,1970-01-01,0,Aarush,2,0,1
+D40M0D,Zupps,San Jose,Plato,Prazo,Convertible,Black,Manual,2,2,Hybrid,2020,9900,47621,250,2023-01-30,Un Sold,1970-01-01,0,Aditya,1,0,1
+D52GMA,Sobri,California,Thar,Mahindra,SUV,White,Manual,5,3,Diesel,2024,7600,36462,130,2015-09-18,Sold,2024-01-05,5480,Preeti,5,0,1
+D62WBF,Oto,California,Plato,Prazo,Convertible,Gray,Automatic,2,2,Hybrid,2019,10000,41960,250,2021-10-09,Un Sold,1970-01-01,0,Pavan,3,0,1
+D6OOT9,Nufor,Columbus,Yodha,Tata,Truck,White,Manual,3,2,Hybrid,2020,8400,59275,100,2017-07-19,Un Sold,1970-01-01,0,Swathi,5,0,1
+D6P18I,Oto,Texas,Fortuner,Toyota,SUV,Gray,Manual,8,5,Electric,2015,9900,56223,200,2019-08-02,Sold,2019-12-09,9536,Sai,3,242,1
+D6Q3FJ,Kamkar,Oklahoma,i20,Hyundai,Hatchback,Black,Automatic,4,5,Diesel,2020,6500,96639,120,2023-08-19,Un Sold,1970-01-01,0,Shailaja,1,0,1
+D8PJOI,Carsome,Portland,i20,Hyundai,Hatchback,White,Manual,4,5,Petrol,2023,6100,51995,120,2018-03-16,Un Sold,1970-01-01,0,Arjuna,4,0,1
+D93E7T,Carousell,Madison,Swift,Maruti,Sedan,Blue,Automatic,5,4,Electric,2024,8000,95294,115,2019-03-04,Un Sold,1970-01-01,0,Sai,5,0,1
+D9L0JD,Carmix,Madison,Swift,Maruti,Sedan,Red,Manual,5,4,Petrol,2020,6900,53980,115,2019-01-24,Un Sold,1970-01-01,0,Shilpa,5,0,1
+DAOKLU,Carmix,San Jose,Dzire,Maruti,Sedan,Red,Automatic,5,5,Diesel,2017,7300,68170,100,2019-07-12,Un Sold,1970-01-01,0,Rithvik,2,0,1
+DDK501,Carsome,Florida,Thar,Mahindra,SUV,White,Automatic,5,3,Diesel,2016,8400,20826,130,2024-03-11,Un Sold,1970-01-01,0,Vihaan,1,0,1
+DEM3BF,Cars24,Columbus,Etriga,Maruti,Hatchback,Red,Manual,4,5,Hybrid,2015,7900,74414,103,2021-12-31,Un Sold,1970-01-01,0,Shruthi,1,0,1
+DFWHPU,Carsome,Denver,Etriga,Maruti,Hatchback,Blue,Manual,4,5,Diesel,2021,6400,31588,103,2024-03-03,Un Sold,1970-01-01,0,Swapna,4,0,1
+DGSNQW,Zupps,Tucson,Scorpio,Mahindra,SUV,Gray,Automatic,5,5,Diesel,2018,8200,48596,120,2019-10-25,Un Sold,1970-01-01,0,Shruthi,5,0,0
+DH7AWS,Carousell,Philadelphia,Fortuner,Toyota,SUV,White,Manual,8,5,Hybrid,2022,8700,46825,200,2022-12-06,Un Sold,1970-01-01,0,Pranav,2,0,1
+DHFEY4,Cars24,New York,Hilux,Toyota,Truck,Gray,Manual,4,2,Hybrid,2017,8700,3083,200,2018-08-02,Un Sold,1970-01-01,0,Swapna,1,0,1
+DJJ2FA,Trivett,New York,Creta,Hyundai,Hatchback,Red,Automatic,5,5,Electric,2016,8300,95887,113,2024-09-09,Un Sold,1970-01-01,0,Aarush,2,0,1
+DK6KEU,Kamkar,Chicago,Swift,Maruti,Sedan,White,Automatic,5,4,Hybrid,2021,7800,5063,115,2018-04-01,Un Sold,1970-01-01,0,Bhavani,3,0,1
+DKIAG4,Trivett,Florida,Etriga,Maruti,Hatchback,Blue,Manual,4,5,Petrol,2019,6500,67227,103,2022-03-01,Sold,2023-08-09,4535,Sweta,2,0,1
+DKJP3P,Motor,North Carolina,Seltos,Kia,Hatchback,Gray,Manual,5,5,Electric,2021,7800,63441,150,2024-02-24,Sold,2024-06-17,6726,Pavan,3,38,1
+DKWNU2,Marchi,California,Thar,Mahindra,SUV,Blue,Automatic,5,3,Electric,2021,9300,13120,130,2015-08-23,Un Sold,1970-01-01,0,Preeti,3,0,1
+DLGH6S,Carsome,Detroit,Creta,Hyundai,Hatchback,Red,Automatic,5,5,Hybrid,2015,7900,62048,113,2019-06-24,Un Sold,1970-01-01,0,Swapna,3,0,1
+DM8QT3,Automart,Chicago,Etriga,Maruti,Hatchback,Gray,Automatic,4,5,Diesel,2022,6300,18689,103,2018-02-25,Un Sold,1970-01-01,0,Ram,4,0,1
+DOM4H8,Oto,Texas,Etriga,Maruti,Hatchback,White,Manual,4,5,Electric,2023,7600,6595,103,2019-05-06,Un Sold,1970-01-01,0,Preeti,2,0,1
+DQOGI5,Carsome,Detroit,Kags,Renault,SUV,Black,Manual,7,5,Petrol,2015,8400,4776,175,2017-06-15,Sold,2020-09-11,6606,Shruthi,2,0,1
+DQT1JS,Olx,Oklahoma,Seltos,Kia,Hatchback,Black,Manual,5,5,Diesel,2018,6700,11393,150,2023-03-10,Sold,2023-05-31,6519,Shailaja,1,285,1
+DSGT3D,Kamkar,California,Kags,Renault,SUV,Gray,Automatic,7,5,Diesel,2015,8500,71811,175,2024-12-29,Un Sold,1970-01-01,0,Krishna,4,0,1
+DU1WP4,Skipper,Oklahoma,Thar,Mahindra,SUV,Gray,Automatic,5,3,Electric,2016,9800,28160,130,2021-05-26,Un Sold,1970-01-01,0,Aditya,2,0,1
+DVNSRP,Ahg,Utah,Seltos,Kia,Hatchback,Black,Automatic,5,5,Petrol,2017,6700,41751,150,2024-06-12,Un Sold,1970-01-01,0,Aarush,3,0,1
+E17FHR,Zupps,New York,Creta,Hyundai,Hatchback,Black,Automatic,5,5,Electric,2022,7700,95974,113,2024-08-27,Sold,2024-07-03,6514,Ram,3,155,1
+E1J3RO,Automart,Oklahoma,Seltos,Kia,Hatchback,Red,Manual,5,5,Petrol,2023,6100,34734,150,2021-05-30,Un Sold,1970-01-01,0,Karan,5,0,1
+E2C64C,Knox,Denver,Swift,Maruti,Sedan,White,Manual,5,4,Petrol,2023,6600,86244,115,2015-03-12,Un Sold,1970-01-01,0,Rithvik,5,0,1
+E3RWPY,Zupps,California,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Diesel,2019,6600,48090,150,2020-11-03,Un Sold,1970-01-01,0,Sai,3,0,1
+E3VWA2,Carousell,California,Seltos,Kia,Hatchback,Red,Automatic,5,5,Petrol,2018,6600,17371,150,2015-09-26,Un Sold,1970-01-01,0,Shilpa,4,0,1
+E4JC2G,Ahg,San Jose,Yodha,Tata,Truck,Blue,Manual,3,2,Diesel,2017,7800,46138,100,2015-08-26,Sold,2015-07-29,6104,Aarush,1,5,0
+E5C0D0,Trust,Philadelphia,Dzire,Maruti,Sedan,Blue,Automatic,5,5,Diesel,2017,7300,17819,100,2019-12-19,Un Sold,1970-01-01,0,Karan,1,0,0
+E74ZMZ,Carousell,California,Kags,Renault,SUV,Red,Manual,7,5,Electric,2024,9000,7191,175,2021-01-03,Un Sold,1970-01-01,0,Arjuna,4,0,1
+E98X7T,Cars24,Columbus,Creta,Hyundai,Hatchback,Blue,Automatic,5,5,Hybrid,2019,7500,65149,113,2016-04-06,Un Sold,1970-01-01,0,Anushka,3,0,1
+EAKTBM,Carmudi,Tucson,Dzire,Maruti,Sedan,Black,Manual,5,5,Electric,2023,8100,40729,100,2023-07-18,Un Sold,1970-01-01,0,Supriya,5,0,1
+EB7736,Olx,North Carolina,Fortuner,Toyota,SUV,Gray,Automatic,8,5,Diesel,2016,8400,67242,200,2019-11-23,Un Sold,1970-01-01,0,Pranav,2,0,1
+EEHVV2,Carsome,Detroit,Swift,Maruti,Sedan,Red,Manual,5,4,Diesel,2024,6600,46574,115,2019-01-04,Sold,2022-07-11,4626,Dhruv,3,0,1
+EGOVGU,Trivett,Texas,Yodha,Tata,Truck,Blue,Automatic,3,2,Diesel,2019,7600,60253,100,2017-03-19,Sold,2020-08-26,6166,Pavan,2,0,1
+EKVAG2,Marchi,Oklahoma,i20,Hyundai,Hatchback,White,Manual,4,5,Hybrid,2020,7400,55290,120,2016-06-15,Un Sold,1970-01-01,0,Sai,1,0,1
+EKXB6Z,Zupps,Tucson,Scorpio,Mahindra,SUV,Gray,Automatic,5,5,Electric,2024,9000,84633,120,2023-07-18,Sold,2024-09-05,8311,Supriya,5,163,1
+ELYDZ0,Zupps,Philadelphia,Hilux,Toyota,Truck,Blue,Manual,4,2,Diesel,2023,7200,31972,200,2022-12-20,Un Sold,1970-01-01,0,Shruthi,4,0,1
+EN83O1,Motor,Philadelphia,i20,Hyundai,Hatchback,Gray,Automatic,4,5,Petrol,2015,6900,78625,120,2020-06-01,Un Sold,1970-01-01,0,Narayan,2,0,1
+EPA7FD,Automart,Chicago,Dzire,Maruti,Sedan,White,Manual,5,5,Petrol,2024,6500,29238,100,2018-01-07,Un Sold,1970-01-01,0,Supriya,5,0,1
+EPK09T,Sobri,Florida,Thar,Mahindra,SUV,Black,Automatic,5,3,Petrol,2018,8100,14738,130,2020-02-03,Un Sold,1970-01-01,0,Narayan,3,0,1
+EVG2X4,Marchi,Oklahoma,Fortuner,Toyota,SUV,Gray,Automatic,8,5,Diesel,2020,8000,7988,200,2020-01-17,Un Sold,1970-01-01,0,Pavan,1,0,1
+EW1G7V,Trivett,Tennessee,Plato,Prazo,Convertible,White,Manual,2,2,Petrol,2019,9000,22114,250,2018-09-20,Un Sold,1970-01-01,0,Pavan,5,0,1
+EXDP3N,Ahg,North Carolina,Etriga,Maruti,Hatchback,White,Automatic,4,5,Hybrid,2020,7400,32500,103,2022-03-03,Un Sold,1970-01-01,0,Arjuna,1,0,1
+EXM6X9,Cars24,Tennessee,Scorpio,Mahindra,SUV,Red,Manual,5,5,Hybrid,2018,9100,69145,120,2019-02-11,Un Sold,1970-01-01,0,Narayan,1,0,1
+EY3OZ1,APE,California,Etriga,Maruti,Hatchback,Gray,Manual,4,5,Petrol,2020,6400,68035,103,2020-05-04,Un Sold,1970-01-01,0,Sweta,5,0,1
+EYKEIT,APE,Texas,Swift,Maruti,Sedan,Blue,Manual,5,4,Electric,2017,8700,4872,115,2023-02-28,Un Sold,1970-01-01,0,Bhavani,2,0,1
+EZ9HJ9,Ahg,Oklahoma,Seltos,Kia,Hatchback,Red,Manual,5,5,Petrol,2017,6700,16258,150,2023-12-27,Un Sold,1970-01-01,0,Dhruv,1,0,1
+F06UWS,Skipper,Texas,Scorpio,Mahindra,SUV,Red,Automatic,5,5,Diesel,2018,8200,2137,120,2021-06-08,Un Sold,1970-01-01,0,Sai,1,0,1
+F0PV0L,Automart,Tennessee,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Electric,2015,9900,13152,120,2024-07-17,Sold,2024-08-22,8034,Preeti,3,0,1
+F4GF0A,Knox,Philadelphia,Swift,Maruti,Sedan,Gray,Manual,5,4,Petrol,2015,7400,19427,115,2018-07-27,Un Sold,1970-01-01,0,Aarush,4,0,1
+F5H0KL,Zupps,Texas,Thar,Mahindra,SUV,Red,Automatic,5,3,Petrol,2019,8000,43317,130,2016-06-24,Un Sold,1970-01-01,0,Bhavani,4,0,1
+F670XM,Marchi,Utah,Hilux,Toyota,Truck,Gray,Automatic,4,2,Hybrid,2019,8500,74465,200,2015-08-16,Sold,2024-06-08,6204,Shilpa,3,0,0
+F6AUH8,Cars24,Tennessee,Plato,Prazo,Convertible,Gray,Automatic,2,2,Petrol,2020,8900,98377,250,2019-12-21,Un Sold,1970-01-01,0,Shruthi,1,0,1
+F71DR4,Trivett,New York,Seltos,Kia,Hatchback,Black,Manual,5,5,Electric,2024,7500,38047,150,2024-05-18,Un Sold,1970-01-01,0,Karan,4,0,1
+F9QWE7,Olx,Portland,Seltos,Kia,Hatchback,Red,Manual,5,5,Diesel,2015,7000,70189,150,2024-02-23,Un Sold,1970-01-01,0,Shiva,3,0,1
+FAPG5X,Motor,Denver,Thar,Mahindra,SUV,Gray,Manual,5,3,Diesel,2017,8300,65631,130,2018-09-11,Un Sold,1970-01-01,0,Piyush,1,0,1
+FCJR16,Marchi,North Carolina,Scorpio,Mahindra,SUV,Gray,Automatic,5,5,Hybrid,2020,8900,54016,120,2019-07-25,Un Sold,1970-01-01,0,Vihaan,2,0,1
+FDTE06,Automart,Denver,Kags,Renault,SUV,Blue,Manual,7,5,Petrol,2018,8100,68917,175,2020-11-15,Un Sold,1970-01-01,0,Sweta,3,0,1
+FETZM0,Zupps,Oklahoma,Scorpio,Mahindra,SUV,Gray,Manual,5,5,Electric,2019,9500,47080,120,2024-03-27,Un Sold,1970-01-01,0,Arjuna,4,0,1
+FJSS54,Cars24,Florida,Hilux,Toyota,Truck,Black,Automatic,4,2,Petrol,2024,7000,59350,200,2020-05-09,Un Sold,1970-01-01,0,Sweta,3,0,1
+FK4030,Trivett,Philadelphia,Seltos,Kia,Hatchback,Red,Automatic,5,5,Electric,2021,7800,79869,150,2019-07-22,Sold,2023-02-12,6178,Shruthi,2,0,0
+FMJ46Y,Carsome,San Jose,Scorpio,Mahindra,SUV,White,Manual,5,5,Diesel,2024,7600,58364,120,2024-06-26,Un Sold,1970-01-01,0,Karan,1,0,1
+FOR1EQ,Trivett,Chicago,Swift,Maruti,Sedan,Black,Automatic,5,4,Diesel,2024,6600,55947,115,2020-09-14,Un Sold,1970-01-01,0,Preeti,3,0,1
+FOT615,Ahg,North Carolina,Hilux,Toyota,Truck,Black,Manual,4,2,Electric,2016,9300,56002,200,2015-12-21,Un Sold,1970-01-01,0,Swapna,4,0,1
+FRUNJT,APE,Portland,Hilux,Toyota,Truck,Red,Manual,4,2,Hybrid,2016,8800,78667,200,2023-08-21,Un Sold,1970-01-01,0,Vishwajeet,4,0,0
+FRWPHT,Olx,North Carolina,Fortuner,Toyota,SUV,Red,Automatic,8,5,Hybrid,2024,8500,27152,200,2020-10-10,Un Sold,1970-01-01,0,Aditya,1,0,1
+FSBKH4,Oto,San Jose,Seltos,Kia,Hatchback,Gray,Automatic,5,5,Diesel,2017,6800,25596,150,2021-01-20,Sold,2023-01-14,5828,Sweta,4,103,1
+FSUMYZ,Trust,North Carolina,Seltos,Kia,Hatchback,Gray,Automatic,5,5,Diesel,2017,6800,50388,150,2016-04-03,Un Sold,1970-01-01,0,Hariom,1,0,1
+FU9FUC,Ahg,Portland,Kags,Renault,SUV,Gray,Automatic,7,5,Diesel,2021,7900,69749,175,2022-02-07,Un Sold,1970-01-01,0,Vishwajeet,1,0,1
+FUCLKT,Motor,Utah,Thar,Mahindra,SUV,Black,Automatic,5,3,Petrol,2020,7900,18607,130,2015-11-05,Un Sold,1970-01-01,0,Vihaan,1,0,1
+FYL8IC,Carmudi,Tennessee,Yodha,Tata,Truck,Blue,Automatic,3,2,Diesel,2019,7600,62138,100,2020-02-15,Sold,2024-05-28,8510,Shailaja,3,303,1
+FZR9Y9,Zupps,New York,i20,Hyundai,Hatchback,Gray,Manual,4,5,Diesel,2019,6600,52464,120,2019-05-29,Un Sold,1970-01-01,0,Shailaja,4,0,1
+G05UPH,Ahg,Detroit,Dzire,Maruti,Sedan,Gray,Manual,5,5,Diesel,2022,6800,69563,100,2022-09-06,Un Sold,1970-01-01,0,Krishna,2,0,1
+G1MRPF,Carsome,Utah,Creta,Hyundai,Hatchback,Blue,Manual,5,5,Hybrid,2015,7900,8416,113,2020-11-09,Un Sold,1970-01-01,0,Aarush,3,0,1
+G25YGH,Kamkar,San Jose,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Diesel,2024,7600,88565,120,2024-11-03,Un Sold,1970-01-01,0,Supriya,4,0,1
+G2J2IG,Carmix,Oklahoma,Yodha,Tata,Truck,Red,Automatic,3,2,Electric,2021,8800,45738,100,2017-08-28,Un Sold,1970-01-01,0,Aarush,3,0,1
+G2S5OZ,Olx,Tucson,Creta,Hyundai,Hatchback,Black,Manual,5,5,Diesel,2016,6900,35463,113,2016-02-29,Un Sold,1970-01-01,0,Preeti,5,0,1
+G4LQPR,Marchi,North Carolina,Creta,Hyundai,Hatchback,White,Automatic,5,5,Hybrid,2016,7800,77147,113,2024-11-09,Sold,2024-05-23,7888,Ram,4,156,1
+G55045,Oto,Columbus,Seltos,Kia,Hatchback,Black,Manual,5,5,Diesel,2018,6700,21372,150,2018-06-04,Un Sold,1970-01-01,0,Arjuna,5,0,1
+G5VVVO,Trust,Chicago,Swift,Maruti,Sedan,Black,Manual,5,4,Electric,2023,8100,54264,115,2022-09-19,Un Sold,1970-01-01,0,Hariom,1,0,1
+G7G99E,Skipper,Madison,Hilux,Toyota,Truck,Red,Manual,4,2,Petrol,2020,7400,90649,200,2024-11-08,Un Sold,1970-01-01,0,Rithvik,3,0,1
+G98J8R,Marchi,Oklahoma,Yodha,Tata,Truck,Blue,Automatic,3,2,Petrol,2021,7300,63474,100,2017-09-08,Sold,2024-08-08,7205,Vishwajeet,5,129,1
+GABTD8,Cars24,North Carolina,Dzire,Maruti,Sedan,White,Manual,5,5,Electric,2016,8800,13893,100,2016-08-20,Un Sold,1970-01-01,0,Rithvik,4,0,1
+GACCDY,Skipper,San Jose,Seltos,Kia,Hatchback,Black,Manual,5,5,Petrol,2019,6500,50922,150,2015-07-02,Un Sold,1970-01-01,0,Shruthi,2,0,0
+GCC3MN,Automart,North Carolina,Thar,Mahindra,SUV,Gray,Manual,5,3,Petrol,2021,7800,3707,130,2020-10-02,Un Sold,1970-01-01,0,Ram,2,0,1
+GD40F9,Carro,Utah,Dzire,Maruti,Sedan,White,Manual,5,5,Diesel,2022,6800,96455,100,2018-04-20,Un Sold,1970-01-01,0,Arjuna,1,0,0
+GD51D7,Trivett,Madison,Etriga,Maruti,Hatchback,Blue,Manual,4,5,Electric,2018,8100,30960,103,2016-01-09,Un Sold,1970-01-01,0,Narayan,1,0,1
+GH7YAD,Ahg,Portland,Etriga,Maruti,Hatchback,Red,Manual,4,5,Hybrid,2024,7000,81387,103,2020-07-23,Un Sold,1970-01-01,0,Pranav,5,0,1
+GI1MTR,Zupps,Tennessee,Creta,Hyundai,Hatchback,Gray,Automatic,5,5,Hybrid,2017,7700,45551,113,2021-11-14,Un Sold,1970-01-01,0,Pranav,2,0,1
+GICIVT,Carmix,San Jose,Kags,Renault,SUV,White,Automatic,7,5,Diesel,2019,8100,60738,175,2015-04-14,Un Sold,1970-01-01,0,Sai,1,0,1
+GJVC3M,Trivett,San Jose,Seltos,Kia,Hatchback,Black,Manual,5,5,Petrol,2017,6700,22533,150,2020-07-14,Un Sold,1970-01-01,0,Vishwajeet,1,0,1
+GKPZ3E,Zupps,Chicago,Dzire,Maruti,Sedan,White,Manual,5,5,Hybrid,2015,8400,96734,100,2015-08-15,Un Sold,1970-01-01,0,Shilpa,3,0,1
+GL2MKK,Carmix,Oklahoma,Fortuner,Toyota,SUV,Black,Automatic,8,5,Diesel,2019,8100,43975,200,2019-06-06,Sold,2021-08-21,8641,Swapna,4,288,1
+GMB3RS,APE,Portland,i20,Hyundai,Hatchback,Red,Automatic,4,5,Hybrid,2022,7200,45736,120,2023-09-16,Sold,2024-02-02,6202,Narayan,2,70,1
+GNYA6I,Oto,Florida,i20,Hyundai,Hatchback,Red,Manual,4,5,Petrol,2016,6800,7602,120,2019-02-14,Un Sold,1970-01-01,0,Hariom,3,0,1
+GOCQPL,Carsome,Philadelphia,Fortuner,Toyota,SUV,Blue,Manual,8,5,Petrol,2021,7800,27423,200,2019-06-08,Un Sold,1970-01-01,0,Dhruv,3,0,1
+GREIU1,Automart,Tucson,Hilux,Toyota,Truck,White,Automatic,4,2,Hybrid,2018,8600,69677,200,2015-09-06,Sold,2016-08-01,7021,Shiva,4,0,1
+GSEIHH,Knox,New York,i20,Hyundai,Hatchback,Gray,Automatic,4,5,Petrol,2022,6200,67721,120,2020-11-29,Un Sold,1970-01-01,0,Aditya,4,0,1
+GTPICZ,Cars24,New York,Hilux,Toyota,Truck,Gray,Automatic,4,2,Hybrid,2018,8600,13853,200,2016-10-16,Un Sold,1970-01-01,0,Narayan,1,0,1
+GYQK5M,Cars24,Columbus,Fortuner,Toyota,SUV,Black,Manual,8,5,Diesel,2020,8000,12859,200,2016-07-20,Un Sold,1970-01-01,0,Supriya,4,0,1
+GZ0PPD,Marchi,Chicago,Creta,Hyundai,Hatchback,Red,Manual,5,5,Electric,2024,7500,56884,113,2021-05-30,Un Sold,1970-01-01,0,Vihaan,3,0,0
+H3WLCD,Carmix,Denver,Plato,Prazo,Convertible,Red,Manual,2,2,Electric,2018,10600,14602,250,2024-02-15,Un Sold,1970-01-01,0,Shailaja,2,0,1
+H43RRM,Skipper,Oklahoma,Swift,Maruti,Sedan,Black,Manual,5,4,Hybrid,2015,8400,29221,115,2022-05-23,Un Sold,1970-01-01,0,Pavan,3,0,1
+H65NA3,Carmudi,Tucson,Fortuner,Toyota,SUV,Blue,Manual,8,5,Electric,2022,9200,50839,200,2023-04-02,Un Sold,1970-01-01,0,Shruthi,3,0,1
+H6LKX3,Automart,California,Seltos,Kia,Hatchback,Red,Manual,5,5,Petrol,2021,6300,77871,150,2015-03-27,Un Sold,1970-01-01,0,Shiva,1,0,1
+H7A9CC,Kamkar,San Jose,Dzire,Maruti,Sedan,Red,Automatic,5,5,Electric,2018,8600,6761,100,2017-10-26,Un Sold,1970-01-01,0,Piyush,1,0,1
+HATNRL,Zupps,New York,Thar,Mahindra,SUV,Red,Manual,5,3,Electric,2021,9300,43269,130,2018-12-13,Un Sold,1970-01-01,0,Supriya,5,0,1
+HBUBM9,Carmix,Florida,Thar,Mahindra,SUV,Blue,Automatic,5,3,Petrol,2023,7600,2022,130,2016-12-15,Un Sold,1970-01-01,0,Preeti,1,0,1
+HDV4AZ,Carmix,Portland,Thar,Mahindra,SUV,Gray,Automatic,5,3,Electric,2019,9500,53198,130,2016-04-25,Un Sold,1970-01-01,0,Supriya,4,0,0
+HHBCTL,Skipper,Tennessee,Yodha,Tata,Truck,Blue,Manual,3,2,Electric,2017,9200,2610,100,2016-03-24,Un Sold,1970-01-01,0,Shilpa,2,0,1
+HIA4TR,Nufor,Tucson,Kags,Renault,SUV,Red,Manual,7,5,Hybrid,2023,8600,46041,175,2021-12-03,Un Sold,1970-01-01,0,Karan,1,0,1
+HIE6HV,Sobri,Philadelphia,Scorpio,Mahindra,SUV,Gray,Automatic,5,5,Hybrid,2016,9300,53356,120,2022-05-15,Un Sold,1970-01-01,0,Sweta,2,0,1
+HL67JM,Carro,Portland,Plato,Prazo,Convertible,Red,Automatic,2,2,Hybrid,2020,9900,9753,250,2015-08-16,Un Sold,1970-01-01,0,Dhruv,3,0,0
+HL7F8N,Carousell,Tucson,Plato,Prazo,Convertible,Red,Manual,2,2,Electric,2017,10700,13600,250,2021-03-25,Un Sold,1970-01-01,0,Arjuna,5,0,1
+HLG6L3,Trust,Detroit,Seltos,Kia,Hatchback,Black,Manual,5,5,Electric,2019,8000,14540,150,2021-07-14,Un Sold,1970-01-01,0,Shiva,3,0,1
+HM4ZAC,Carousell,Texas,Kags,Renault,SUV,Blue,Automatic,7,5,Diesel,2017,8300,98685,175,2018-09-07,Un Sold,1970-01-01,0,Sai,4,0,1
+HNVK7W,Kamkar,Tucson,Thar,Mahindra,SUV,White,Automatic,5,3,Petrol,2015,8400,56936,130,2023-10-19,Un Sold,1970-01-01,0,Sai,4,0,1
+HP7PP6,Carmix,Philadelphia,Seltos,Kia,Hatchback,Black,Automatic,5,5,Electric,2024,7500,10844,150,2016-02-14,Un Sold,1970-01-01,0,Karan,3,0,1
+HP9YMG,Carmudi,Madison,Dzire,Maruti,Sedan,Blue,Manual,5,5,Diesel,2015,7500,56056,100,2015-11-21,Un Sold,1970-01-01,0,Hariom,2,0,1
+HQYGFE,Carsome,Madison,Fortuner,Toyota,SUV,Red,Manual,8,5,Petrol,2022,7700,81746,200,2021-04-26,Un Sold,1970-01-01,0,Vihaan,3,0,1
+HRGYLB,Carro,Portland,Thar,Mahindra,SUV,Blue,Manual,5,3,Diesel,2024,7600,13157,130,2022-11-27,Un Sold,1970-01-01,0,Dhruv,1,0,1
+HSLYNA,Automart,Denver,i20,Hyundai,Hatchback,Gray,Automatic,4,5,Electric,2017,8200,46133,120,2020-02-20,Sold,2022-06-16,6457,Shilpa,5,0,1
+HT0SGT,Knox,California,Seltos,Kia,Hatchback,Blue,Manual,5,5,Hybrid,2022,7200,35132,150,2018-02-15,Un Sold,1970-01-01,0,Anushka,3,0,1
+HVAPLS,Oto,Tennessee,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Hybrid,2021,8800,6406,120,2017-07-20,Un Sold,1970-01-01,0,Shilpa,3,0,0
+HX7Y1G,Carsome,North Carolina,Swift,Maruti,Sedan,Red,Manual,5,4,Hybrid,2022,7700,20417,115,2017-10-16,Un Sold,1970-01-01,0,Pavan,5,0,1
+HXKK7X,Marchi,Florida,Hilux,Toyota,Truck,Blue,Automatic,4,2,Electric,2016,9300,81298,200,2017-06-23,Sold,2023-06-28,9392,Supriya,3,307,1
+HYNS01,Carmudi,New York,Plato,Prazo,Convertible,Black,Manual,2,2,Electric,2017,10700,16394,250,2022-10-08,Un Sold,1970-01-01,0,Shilpa,2,0,1
+HYPU8I,Skipper,Texas,Thar,Mahindra,SUV,Black,Manual,5,3,Petrol,2022,7700,30647,130,2019-01-12,Un Sold,1970-01-01,0,Vihaan,4,0,1
+I2IDY6,Marchi,Tennessee,Plato,Prazo,Convertible,Blue,Automatic,2,2,Petrol,2017,9200,50724,250,2017-02-08,Sold,2017-05-12,9037,Krishna,3,129,1
+I2V9Z0,Carousell,Tennessee,Fortuner,Toyota,SUV,Black,Manual,8,5,Petrol,2020,7900,44022,200,2022-06-25,Sold,2024-06-02,6476,Swathi,3,52,1
+I48JE7,Marchi,Chicago,Kags,Renault,SUV,Red,Manual,7,5,Petrol,2023,7600,38347,175,2016-09-14,Un Sold,1970-01-01,0,Bhavani,4,0,1
+I4EJ4P,Carousell,Philadelphia,Creta,Hyundai,Hatchback,White,Manual,5,5,Hybrid,2015,7900,60683,113,2023-11-10,Un Sold,1970-01-01,0,Ram,3,0,1
+I56J3G,Carro,Florida,Kags,Renault,SUV,Black,Automatic,7,5,Petrol,2018,8100,56863,175,2018-10-07,Un Sold,1970-01-01,0,Aditya,5,0,1
+I682DJ,Olx,Florida,i20,Hyundai,Hatchback,Black,Automatic,4,5,Hybrid,2023,7100,19976,120,2016-02-14,Un Sold,1970-01-01,0,Hariom,4,0,1
+IC6YHJ,Nufor,North Carolina,Swift,Maruti,Sedan,Black,Manual,5,4,Electric,2021,8300,22992,115,2018-11-04,Un Sold,1970-01-01,0,Shiva,1,0,1
+ICMTG6,Olx,California,Creta,Hyundai,Hatchback,Red,Manual,5,5,Electric,2018,8100,87082,113,2022-12-12,Un Sold,1970-01-01,0,Vihaan,4,0,1
+IG0RZ3,Motor,Portland,i20,Hyundai,Hatchback,White,Manual,4,5,Diesel,2022,6300,41675,120,2015-03-09,Un Sold,1970-01-01,0,Aditya,1,0,1
+IL5CDA,Carousell,California,Thar,Mahindra,SUV,Gray,Manual,5,3,Diesel,2019,8100,91350,130,2018-03-18,Un Sold,1970-01-01,0,Pranav,5,0,1
+ILX0Y9,Sobri,San Jose,Scorpio,Mahindra,SUV,Red,Manual,5,5,Petrol,2016,8300,32708,120,2021-07-23,Un Sold,1970-01-01,0,Anushka,5,0,1
+INM52M,Carmix,Tucson,Etriga,Maruti,Hatchback,Blue,Manual,4,5,Diesel,2022,6300,63723,103,2024-08-06,Un Sold,1970-01-01,0,Krishna,1,0,1
+IQ0YZT,Carmix,New York,Kags,Renault,SUV,Blue,Automatic,7,5,Electric,2015,9900,19999,175,2023-10-26,Un Sold,1970-01-01,0,Pavan,5,0,0
+IQSY9W,Olx,Columbus,Thar,Mahindra,SUV,Gray,Manual,5,3,Electric,2021,9300,13283,130,2015-02-27,Sold,2018-09-04,7674,Shiva,2,0,1
+ITZLLJ,Cars24,Denver,Fortuner,Toyota,SUV,White,Manual,8,5,Hybrid,2024,8500,26553,200,2017-11-12,Sold,2024-07-13,5999,Arjuna,2,0,0
+IU0CJT,Carousell,Oklahoma,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Hybrid,2020,7400,12684,120,2022-12-30,Un Sold,1970-01-01,0,Vihaan,2,0,1
+IVQ2TZ,Olx,New York,Fortuner,Toyota,SUV,Black,Automatic,8,5,Hybrid,2021,8800,95851,200,2022-06-28,Un Sold,1970-01-01,0,Hariom,1,0,1
+IYXAAR,Skipper,Madison,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Electric,2021,7800,68055,150,2024-07-10,Un Sold,1970-01-01,0,Pranav,1,0,1
+IZBQSK,APE,Detroit,Seltos,Kia,Hatchback,Blue,Manual,5,5,Electric,2024,7500,24536,150,2021-01-25,Un Sold,1970-01-01,0,Piyush,1,0,1
+IZVADK,Motor,Texas,Kags,Renault,SUV,Black,Automatic,7,5,Petrol,2020,7900,5852,175,2019-01-16,Un Sold,1970-01-01,0,Swathi,1,0,1
+J2110X,Automart,Denver,Hilux,Toyota,Truck,Red,Automatic,4,2,Electric,2018,9100,43522,200,2023-09-14,Sold,2024-05-14,9024,Rithvik,3,160,1
+J2CPVT,Automart,North Carolina,Dzire,Maruti,Sedan,Red,Automatic,5,5,Petrol,2021,6800,68075,100,2016-03-16,Un Sold,1970-01-01,0,Sai,1,0,1
+J36P19,Oto,New York,Fortuner,Toyota,SUV,Red,Manual,8,5,Diesel,2017,8300,13406,200,2018-11-21,Un Sold,1970-01-01,0,Shailaja,4,0,1
+J3LZLO,Trust,Portland,Swift,Maruti,Sedan,Gray,Automatic,5,4,Hybrid,2016,8300,29321,115,2018-08-12,Un Sold,1970-01-01,0,Aditya,2,0,1
+J451LQ,Carmudi,North Carolina,Etriga,Maruti,Hatchback,Gray,Automatic,4,5,Petrol,2017,6700,92126,103,2017-12-22,Sold,2019-07-05,4881,Arjuna,2,0,1
+J4LFPH,Marchi,Portland,Thar,Mahindra,SUV,Gray,Manual,5,3,Petrol,2015,8400,98130,130,2018-08-05,Un Sold,1970-01-01,0,Anushka,2,0,1
+JBZY1J,Knox,California,Creta,Hyundai,Hatchback,Blue,Automatic,5,5,Hybrid,2023,7100,28560,113,2023-09-19,Un Sold,1970-01-01,0,Ram,3,0,1
+JDRZOS,Nufor,Denver,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Diesel,2017,8300,81247,120,2020-07-10,Un Sold,1970-01-01,0,Sai,2,0,1
+JEJMGS,Ahg,Oklahoma,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Diesel,2021,7900,17831,120,2018-05-22,Un Sold,1970-01-01,0,Sweta,2,0,0
+JHS9SE,Motor,Florida,Kags,Renault,SUV,Blue,Automatic,7,5,Petrol,2018,8100,17422,175,2019-10-20,Un Sold,1970-01-01,0,Ram,4,0,0
+JHXLK1,Zupps,Utah,Fortuner,Toyota,SUV,White,Manual,8,5,Hybrid,2015,9400,62999,200,2022-06-10,Un Sold,1970-01-01,0,Swathi,5,0,1
+JI36AS,Carmix,California,Swift,Maruti,Sedan,Red,Manual,5,4,Diesel,2020,7000,80596,115,2020-11-02,Sold,2020-04-05,6520,Narayan,2,125,1
+JJ84AM,Trust,Texas,i20,Hyundai,Hatchback,Blue,Manual,4,5,Diesel,2015,7000,33360,120,2017-09-21,Un Sold,1970-01-01,0,Anushka,2,0,1
+JJK2MQ,Cars24,Chicago,Yodha,Tata,Truck,Red,Automatic,3,2,Electric,2017,9200,43061,100,2024-04-10,Un Sold,1970-01-01,0,Aarush,1,0,1
+JLHISN,APE,Florida,Yodha,Tata,Truck,Blue,Automatic,3,2,Diesel,2016,7900,67175,100,2024-01-18,Sold,2024-11-25,7633,Vihaan,5,127,1
+JLX78R,Carousell,Philadelphia,Plato,Prazo,Convertible,Black,Manual,2,2,Electric,2021,10300,56620,250,2020-07-07,Un Sold,1970-01-01,0,Krishna,4,0,1
+JN32BW,Sobri,Utah,Thar,Mahindra,SUV,Gray,Manual,5,3,Hybrid,2018,9100,41402,130,2015-12-15,Un Sold,1970-01-01,0,Pranav,4,0,1
+JSCLL3,Carmudi,Portland,Yodha,Tata,Truck,Black,Manual,3,2,Petrol,2018,7600,3733,100,2015-11-29,Sold,2016-02-17,6193,Narayan,5,0,1
+JUM0XR,Carmudi,Detroit,i20,Hyundai,Hatchback,Red,Manual,4,5,Diesel,2021,6400,37194,120,2017-11-03,Un Sold,1970-01-01,0,Supriya,2,0,1
+JURD1Y,Carmix,Madison,Kags,Renault,SUV,Blue,Automatic,7,5,Hybrid,2022,8700,95071,175,2016-08-09,Un Sold,1970-01-01,0,Supriya,1,0,1
+JUT8VG,Marchi,Tennessee,Scorpio,Mahindra,SUV,Red,Manual,5,5,Electric,2020,9400,35553,120,2020-02-01,Un Sold,1970-01-01,0,Preeti,4,0,1
+JVFUKA,Marchi,North Carolina,i20,Hyundai,Hatchback,Gray,Manual,4,5,Hybrid,2020,7400,99399,120,2019-04-04,Un Sold,1970-01-01,0,Aarush,3,0,1
+JWIARI,Ahg,Florida,Hilux,Toyota,Truck,Gray,Manual,4,2,Electric,2024,8500,98170,200,2020-07-09,Sold,2024-07-09,6193,Dhruv,4,0,1
+JXLRKE,Cars24,California,Hilux,Toyota,Truck,Black,Manual,4,2,Petrol,2015,7900,56297,200,2020-06-20,Sold,2024-09-01,5808,Vihaan,5,0,1
+JYJF75,Cars24,Chicago,Yodha,Tata,Truck,Gray,Manual,3,2,Hybrid,2020,8400,88579,100,2016-01-19,Un Sold,1970-01-01,0,Narayan,3,0,1
+JZXLPV,Oto,Denver,Creta,Hyundai,Hatchback,Blue,Automatic,5,5,Electric,2016,8300,60096,113,2017-05-18,Un Sold,1970-01-01,0,Supriya,1,0,0
+K53UU9,Knox,Detroit,Dzire,Maruti,Sedan,Blue,Automatic,5,5,Petrol,2016,7300,4466,100,2024-09-14,Un Sold,1970-01-01,0,Rithvik,3,0,1
+K9WOJI,Zupps,Tennessee,Seltos,Kia,Hatchback,Blue,Manual,5,5,Electric,2023,7600,32804,150,2020-08-12,Un Sold,1970-01-01,0,Pranav,2,0,1
+KARH9K,Skipper,San Jose,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Diesel,2015,7000,74575,150,2022-09-11,Sold,2022-11-18,7534,Narayan,1,208,1
+KAWSS7,Carmudi,Columbus,Creta,Hyundai,Hatchback,Gray,Automatic,5,5,Hybrid,2015,7900,46708,113,2018-12-10,Un Sold,1970-01-01,0,Supriya,4,0,1
+KCFE0X,Olx,North Carolina,Etriga,Maruti,Hatchback,Gray,Automatic,4,5,Hybrid,2015,7900,71611,103,2018-04-05,Un Sold,1970-01-01,0,Pranav,1,0,1
+KDAJTH,Ahg,Denver,Swift,Maruti,Sedan,Blue,Manual,5,4,Petrol,2018,7100,7807,115,2020-03-30,Un Sold,1970-01-01,0,Swathi,1,0,1
+KEF4A6,APE,New York,Thar,Mahindra,SUV,White,Automatic,5,3,Hybrid,2021,8800,76720,130,2016-01-12,Un Sold,1970-01-01,0,Shiva,5,0,1
+KF3GBG,Kamkar,Denver,Plato,Prazo,Convertible,Red,Manual,2,2,Petrol,2022,8700,27946,250,2015-03-29,Un Sold,1970-01-01,0,Bhavani,4,0,1
+KFVZ4X,Marchi,Philadelphia,Fortuner,Toyota,SUV,Blue,Manual,8,5,Diesel,2022,7800,65810,200,2022-07-18,Un Sold,1970-01-01,0,Shruthi,5,0,1
+KGRHL1,Carmudi,Oklahoma,Plato,Prazo,Convertible,Gray,Automatic,2,2,Petrol,2018,9100,54549,250,2024-03-04,Un Sold,1970-01-01,0,Preeti,4,0,1
+KGUSWV,Carmudi,Oklahoma,Creta,Hyundai,Hatchback,White,Automatic,5,5,Petrol,2015,6900,20610,113,2019-06-05,Sold,2019-11-07,5161,Swapna,4,5,1
+KHLPYN,Carsome,Tucson,Kags,Renault,SUV,Red,Manual,7,5,Electric,2022,9200,21208,175,2023-03-11,Un Sold,1970-01-01,0,Shilpa,4,0,1
+KIDFAP,Nufor,Tennessee,Swift,Maruti,Sedan,Black,Automatic,5,4,Hybrid,2016,8300,44926,115,2018-02-14,Un Sold,1970-01-01,0,Shiva,4,0,1
+KJECOO,Nufor,North Carolina,Dzire,Maruti,Sedan,Blue,Automatic,5,5,Petrol,2024,6500,13247,100,2021-05-17,Un Sold,1970-01-01,0,Supriya,2,0,1
+KJISIU,Carmudi,New York,Kags,Renault,SUV,White,Manual,7,5,Electric,2022,9200,35602,175,2019-10-01,Sold,2023-08-01,8693,Shiva,5,94,1
+KKZHF7,Knox,Oklahoma,Seltos,Kia,Hatchback,White,Automatic,5,5,Diesel,2023,6200,28169,150,2022-03-30,Sold,2024-08-29,5902,Karan,4,42,1
+KMUG7Y,Trivett,San Jose,Swift,Maruti,Sedan,Gray,Manual,5,4,Diesel,2017,7300,83286,115,2019-02-21,Un Sold,1970-01-01,0,Shruthi,5,0,1
+KN6830,Marchi,North Carolina,Fortuner,Toyota,SUV,Red,Automatic,8,5,Petrol,2019,8000,38089,200,2023-12-17,Sold,2023-08-24,6255,Piyush,2,43,1
+KP3SHC,Olx,Texas,Kags,Renault,SUV,Blue,Manual,7,5,Petrol,2015,8400,28028,175,2023-11-30,Un Sold,1970-01-01,0,Hariom,4,0,1
+KRJ79J,Motor,Tucson,Yodha,Tata,Truck,Red,Automatic,3,2,Diesel,2016,7900,4334,100,2022-03-06,Sold,2024-01-16,7690,Pavan,4,307,0
+KRKS1V,Automart,New York,Seltos,Kia,Hatchback,Black,Automatic,5,5,Hybrid,2022,7200,87729,150,2019-04-29,Un Sold,1970-01-01,0,Pranav,2,0,1
+KS67J8,APE,Philadelphia,Dzire,Maruti,Sedan,Red,Manual,5,5,Electric,2023,8100,13903,100,2017-07-13,Un Sold,1970-01-01,0,Shiva,4,0,1
+KSDDU3,Carro,Chicago,Kags,Renault,SUV,Red,Manual,7,5,Electric,2017,9700,63425,175,2017-08-26,Un Sold,1970-01-01,0,Shiva,3,0,1
+KVU5OM,Sobri,Texas,Thar,Mahindra,SUV,Black,Automatic,5,3,Petrol,2015,8400,16688,130,2024-08-16,Un Sold,1970-01-01,0,Shiva,4,0,1
+KWNHOA,Marchi,Texas,Fortuner,Toyota,SUV,Red,Manual,8,5,Electric,2018,9600,80062,200,2022-06-25,Sold,2024-11-08,6844,Karan,2,0,1
+KXP8YB,Carsome,Utah,Yodha,Tata,Truck,Blue,Manual,3,2,Hybrid,2024,8000,57877,100,2020-11-23,Un Sold,1970-01-01,0,Pranav,2,0,1
+KXZOGR,Carmix,Tennessee,Plato,Prazo,Convertible,Black,Automatic,2,2,Electric,2021,10300,94830,250,2018-01-02,Un Sold,1970-01-01,0,Aarush,4,0,1
+KYTS2Y,Sobri,North Carolina,Yodha,Tata,Truck,Black,Manual,3,2,Diesel,2022,7300,58450,100,2024-11-03,Un Sold,1970-01-01,0,Narayan,1,0,1
+L0IGS3,Nufor,Oklahoma,Hilux,Toyota,Truck,Red,Manual,4,2,Hybrid,2021,8300,74724,200,2021-11-07,Un Sold,1970-01-01,0,Hariom,4,0,1
+L4D6EC,Sobri,Tucson,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Electric,2024,9000,15839,120,2015-08-23,Un Sold,1970-01-01,0,Piyush,2,0,0
+L4UG1B,Trivett,Tennessee,Thar,Mahindra,SUV,White,Automatic,5,3,Electric,2017,9700,75087,130,2017-10-20,Un Sold,1970-01-01,0,Karan,1,0,1
+L5MBEV,Ahg,Denver,Hilux,Toyota,Truck,Gray,Manual,4,2,Hybrid,2015,8900,75752,200,2022-04-24,Un Sold,1970-01-01,0,Vihaan,5,0,1
+L9ECWN,Knox,Portland,Fortuner,Toyota,SUV,Black,Automatic,8,5,Electric,2015,9900,28949,200,2019-11-14,Un Sold,1970-01-01,0,Dhruv,5,0,1
+LCUOYH,Oto,North Carolina,i20,Hyundai,Hatchback,Red,Manual,4,5,Petrol,2019,6500,7423,120,2015-02-28,Un Sold,1970-01-01,0,Sweta,3,0,1
+LEAA9L,Motor,San Jose,Hilux,Toyota,Truck,Black,Manual,4,2,Electric,2022,8700,60297,200,2017-06-29,Sold,2020-10-10,8194,Anushka,4,0,0
+LGV6Q4,Skipper,Texas,Fortuner,Toyota,SUV,Blue,Manual,8,5,Hybrid,2015,9400,43239,200,2018-02-15,Un Sold,1970-01-01,0,Shilpa,2,0,1
+LITY6B,Carousell,Denver,Scorpio,Mahindra,SUV,White,Manual,5,5,Hybrid,2023,8600,4734,120,2019-08-08,Un Sold,1970-01-01,0,Pavan,2,0,1
+LJS65J,Carro,Oklahoma,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Petrol,2018,8100,28942,120,2023-08-16,Un Sold,1970-01-01,0,Aarush,1,0,1
+LKC9DB,Carsome,New York,Thar,Mahindra,SUV,Black,Automatic,5,3,Hybrid,2023,8600,14692,130,2021-08-08,Sold,2022-01-04,7473,Sai,2,139,1
+LMJR4Y,Marchi,Denver,Hilux,Toyota,Truck,Black,Manual,4,2,Electric,2023,8600,77057,200,2016-11-19,Un Sold,1970-01-01,0,Krishna,5,0,1
+LN5I2V,Carousell,Oklahoma,Hilux,Toyota,Truck,Black,Automatic,4,2,Electric,2017,9200,42366,200,2015-01-31,Un Sold,1970-01-01,0,Sai,3,0,1
+LQEJ93,Cars24,Denver,Scorpio,Mahindra,SUV,Black,Manual,5,5,Diesel,2018,8200,8056,120,2020-05-18,Sold,2024-07-07,6454,Anushka,2,0,1
+LRPCWD,Knox,Denver,Hilux,Toyota,Truck,Red,Manual,4,2,Petrol,2024,7000,19637,200,2019-03-06,Sold,2020-08-17,4532,Aarush,2,0,1
+LRY9B1,Olx,Florida,Swift,Maruti,Sedan,Red,Automatic,5,4,Hybrid,2017,8200,74749,115,2019-02-06,Un Sold,1970-01-01,0,Preeti,2,0,1
+LV4SDN,Olx,Philadelphia,Creta,Hyundai,Hatchback,Gray,Manual,5,5,Hybrid,2024,7000,67912,113,2020-11-05,Sold,2022-07-04,6662,Krishna,1,188,1
+LY2DGF,Carsome,Texas,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Petrol,2018,8100,36074,120,2017-12-27,Un Sold,1970-01-01,0,Krishna,4,0,1
+LYWEQM,Cars24,Madison,i20,Hyundai,Hatchback,Blue,Manual,4,5,Hybrid,2024,7000,5318,120,2015-03-03,Un Sold,1970-01-01,0,Bhavani,4,0,1
+M1DUT0,Zupps,Columbus,Creta,Hyundai,Hatchback,Black,Manual,5,5,Diesel,2022,6300,94718,113,2022-08-27,Sold,2023-11-14,4645,Sweta,3,0,1
+M1ZIB2,Kamkar,Florida,Fortuner,Toyota,SUV,Gray,Automatic,8,5,Petrol,2020,7900,35124,200,2019-12-07,Un Sold,1970-01-01,0,Sai,2,0,0
+M24WIX,Kamkar,New York,Swift,Maruti,Sedan,Red,Manual,5,4,Hybrid,2015,8400,52756,115,2024-06-05,Un Sold,1970-01-01,0,Preeti,3,0,1
+M2BJFH,Marchi,New York,Etriga,Maruti,Hatchback,White,Automatic,4,5,Diesel,2019,6600,47611,103,2020-08-05,Un Sold,1970-01-01,0,Preeti,2,0,1
+M2ECXT,Carsome,Detroit,Swift,Maruti,Sedan,Black,Automatic,5,4,Diesel,2016,7400,52105,115,2018-05-03,Un Sold,1970-01-01,0,Swathi,2,0,1
+M2JTHS,Carmudi,California,Plato,Prazo,Convertible,Gray,Manual,2,2,Diesel,2023,8700,14633,250,2019-04-26,Sold,2022-10-10,6991,Sai,5,0,1
+M2KJ0Z,Marchi,Madison,Swift,Maruti,Sedan,Gray,Automatic,5,4,Petrol,2023,6600,10877,115,2023-12-30,Un Sold,1970-01-01,0,Shiva,1,0,1
+M3D59O,Marchi,Madison,Etriga,Maruti,Hatchback,Black,Manual,4,5,Hybrid,2022,7200,11175,103,2020-08-26,Sold,2023-07-13,5292,Swapna,5,0,1
+M4QB4Z,Carsome,North Carolina,Seltos,Kia,Hatchback,Blue,Manual,5,5,Electric,2021,7800,9404,150,2016-09-12,Sold,2017-05-09,6378,Shruthi,3,0,1
+M5CDEP,Zupps,Texas,Thar,Mahindra,SUV,Blue,Automatic,5,3,Electric,2020,9400,55730,130,2015-02-10,Sold,2017-05-06,6561,Piyush,3,0,1
+M6809R,APE,Portland,Seltos,Kia,Hatchback,White,Automatic,5,5,Electric,2024,7500,83645,150,2020-02-23,Un Sold,1970-01-01,0,Pranav,5,0,1
+M75HAF,Nufor,Portland,Thar,Mahindra,SUV,Black,Manual,5,3,Hybrid,2016,9300,86502,130,2022-11-11,Un Sold,1970-01-01,0,Bhavani,5,0,1
+M7RWWF,APE,North Carolina,Scorpio,Mahindra,SUV,Black,Manual,5,5,Petrol,2015,8400,59546,120,2024-12-21,Un Sold,1970-01-01,0,Shilpa,3,0,1
+M7ZYFX,Olx,Florida,Fortuner,Toyota,SUV,Gray,Manual,8,5,Diesel,2019,8100,44034,200,2022-02-07,Un Sold,1970-01-01,0,Preeti,2,0,0
+M8FLGS,Nufor,North Carolina,Swift,Maruti,Sedan,Black,Manual,5,4,Electric,2024,8000,95289,115,2017-01-20,Un Sold,1970-01-01,0,Anushka,2,0,1
+M9NS0C,Carmix,Detroit,Kags,Renault,SUV,Blue,Automatic,7,5,Electric,2018,9600,62128,175,2015-01-18,Un Sold,1970-01-01,0,Swathi,3,0,1
+MA378G,Ahg,North Carolina,Thar,Mahindra,SUV,Red,Automatic,5,3,Diesel,2024,7600,76427,130,2016-06-06,Un Sold,1970-01-01,0,Aarush,3,0,1
+MA48T7,Marchi,New York,Creta,Hyundai,Hatchback,Red,Automatic,5,5,Hybrid,2015,7900,44405,113,2023-10-27,Un Sold,1970-01-01,0,Preeti,2,0,0
+MBMWZE,Oto,Tucson,Thar,Mahindra,SUV,Red,Automatic,5,3,Hybrid,2019,9000,41604,130,2017-02-05,Un Sold,1970-01-01,0,Swathi,2,0,1
+MCWZFI,Nufor,Tucson,i20,Hyundai,Hatchback,Blue,Manual,4,5,Petrol,2018,6600,85141,120,2019-10-29,Un Sold,1970-01-01,0,Arjuna,5,0,0
+MDXVYT,Olx,California,Scorpio,Mahindra,SUV,White,Manual,5,5,Petrol,2017,8200,90829,120,2015-11-25,Un Sold,1970-01-01,0,Supriya,3,0,1
+ME61LB,Carro,Detroit,Dzire,Maruti,Sedan,Black,Automatic,5,5,Petrol,2021,6800,48225,100,2024-09-06,Un Sold,1970-01-01,0,Shiva,5,0,1
+MFBH8F,Oto,Detroit,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Petrol,2019,8000,27836,120,2024-06-23,Un Sold,1970-01-01,0,Pranav,3,0,1
+MH8TXH,Ahg,Tucson,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Electric,2019,8000,67677,120,2015-11-26,Un Sold,1970-01-01,0,Aarush,2,0,1
+MHN5BI,Knox,Florida,Hilux,Toyota,Truck,White,Automatic,4,2,Hybrid,2024,8000,67708,200,2018-01-11,Un Sold,1970-01-01,0,Arjuna,3,0,1
+MJS925,Sobri,North Carolina,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Electric,2021,9300,32462,120,2023-08-07,Un Sold,1970-01-01,0,Swathi,2,0,1
+MKMWLA,Skipper,Madison,i20,Hyundai,Hatchback,Blue,Manual,4,5,Diesel,2022,6300,11589,120,2019-03-23,Un Sold,1970-01-01,0,Piyush,1,0,1
+MKOMSU,Oto,Oklahoma,Fortuner,Toyota,SUV,Blue,Manual,8,5,Hybrid,2020,8900,58296,200,2015-05-04,Un Sold,1970-01-01,0,Dhruv,3,0,1
+MLJMPK,Motor,Detroit,Hilux,Toyota,Truck,Red,Manual,4,2,Electric,2020,8900,65882,200,2019-07-31,Sold,2024-01-07,7511,Rithvik,5,0,1
+MLQ1J6,Sobri,Philadelphia,Kags,Renault,SUV,White,Manual,7,5,Diesel,2024,7600,23963,175,2019-07-24,Un Sold,1970-01-01,0,Piyush,3,0,1
+MMBP7C,Marchi,Tennessee,Seltos,Kia,Hatchback,Red,Manual,5,5,Petrol,2018,6600,11035,150,2017-03-12,Sold,2021-01-17,4301,Piyush,3,0,1
+MN2L7D,Knox,San Jose,Scorpio,Mahindra,SUV,Red,Manual,5,5,Hybrid,2016,9300,47118,120,2022-09-10,Un Sold,1970-01-01,0,Rithvik,2,0,1
+MPQH4W,Carsome,Portland,Fortuner,Toyota,SUV,Blue,Automatic,8,5,Diesel,2024,7600,48479,200,2016-02-04,Un Sold,1970-01-01,0,Supriya,5,0,1
+MPTN72,APE,Texas,Fortuner,Toyota,SUV,White,Automatic,8,5,Petrol,2016,8300,58004,200,2022-04-15,Un Sold,1970-01-01,0,Shailaja,5,0,1
+MRLKTT,Motor,Tennessee,Yodha,Tata,Truck,Black,Automatic,3,2,Diesel,2024,7100,46133,100,2019-05-09,Un Sold,1970-01-01,0,Shruthi,5,0,1
+MSJ0U3,Motor,Philadelphia,Etriga,Maruti,Hatchback,Red,Automatic,4,5,Hybrid,2015,7900,94820,103,2021-10-24,Un Sold,1970-01-01,0,Ram,4,0,0
+MSMVPL,Olx,Florida,Fortuner,Toyota,SUV,Black,Automatic,8,5,Petrol,2022,7700,15539,200,2016-02-06,Sold,2021-07-14,7693,Shruthi,2,188,1
+MTYLW6,Ahg,Portland,Yodha,Tata,Truck,White,Automatic,3,2,Electric,2016,9300,23196,100,2020-08-30,Un Sold,1970-01-01,0,Aarush,4,0,1
+MUC6XP,Carmix,New York,Hilux,Toyota,Truck,Red,Automatic,4,2,Diesel,2022,7300,45574,200,2022-06-09,Un Sold,1970-01-01,0,Supriya,2,0,1
+MW59V7,Zupps,Denver,Yodha,Tata,Truck,Black,Manual,3,2,Hybrid,2018,8600,2240,100,2020-02-03,Un Sold,1970-01-01,0,Preeti,3,0,1
+MWHH6F,Oto,North Carolina,Etriga,Maruti,Hatchback,Black,Automatic,4,5,Diesel,2015,7000,38996,103,2022-10-23,Un Sold,1970-01-01,0,Vishwajeet,3,0,1
+MY62NS,Cars24,Denver,Creta,Hyundai,Hatchback,Blue,Automatic,5,5,Electric,2018,8100,33022,113,2021-08-06,Un Sold,1970-01-01,0,Shruthi,2,0,1
+MYSR64,Zupps,Texas,Plato,Prazo,Convertible,Black,Automatic,2,2,Electric,2023,10100,55792,250,2021-10-25,Un Sold,1970-01-01,0,Swapna,5,0,1
+N0QL7E,Trust,Utah,Yodha,Tata,Truck,Red,Manual,3,2,Petrol,2023,7100,57571,100,2020-09-26,Un Sold,1970-01-01,0,Anushka,1,0,1
+N2SE80,Sobri,Utah,Plato,Prazo,Convertible,Black,Automatic,2,2,Hybrid,2018,10100,83130,250,2016-04-26,Un Sold,1970-01-01,0,Preeti,3,0,1
+N2T17R,Automart,Columbus,Swift,Maruti,Sedan,Gray,Automatic,5,4,Diesel,2018,7200,8225,115,2023-07-26,Sold,2023-04-26,4511,Narayan,5,0,1
+N3WFV6,Olx,North Carolina,Plato,Prazo,Convertible,White,Manual,2,2,Diesel,2018,9200,44515,250,2015-09-15,Sold,2016-01-13,9697,Krishna,5,281,1
+N4CR6D,Olx,Florida,Dzire,Maruti,Sedan,Gray,Automatic,5,5,Diesel,2020,7000,56474,100,2024-11-26,Sold,2024-11-29,4910,Shruthi,5,0,1
+N4EGLW,Nufor,North Carolina,Fortuner,Toyota,SUV,Red,Manual,8,5,Diesel,2017,8300,94786,200,2020-10-22,Un Sold,1970-01-01,0,Sweta,1,0,1
+N7CAH0,Trust,Philadelphia,Kags,Renault,SUV,Black,Manual,7,5,Diesel,2023,7700,31401,175,2021-05-04,Sold,2021-11-10,8007,Arjuna,3,167,1
+NA56X1,Ahg,Portland,Etriga,Maruti,Hatchback,Red,Manual,4,5,Hybrid,2020,7400,41330,103,2015-11-09,Un Sold,1970-01-01,0,Shailaja,3,0,1
+NAOJZC,Carmudi,Columbus,Kags,Renault,SUV,Blue,Manual,7,5,Diesel,2017,8300,83859,175,2021-03-26,Un Sold,1970-01-01,0,Preeti,1,0,1
+NBK1G0,Zupps,North Carolina,Swift,Maruti,Sedan,White,Manual,5,4,Diesel,2021,6900,62368,115,2023-10-14,Un Sold,1970-01-01,0,Sai,4,0,1
+NC8956,Skipper,Tucson,Swift,Maruti,Sedan,Gray,Automatic,5,4,Hybrid,2018,8100,30312,115,2020-04-01,Un Sold,1970-01-01,0,Dhruv,3,0,1
+NC8T72,Oto,Utah,Kags,Renault,SUV,Black,Automatic,7,5,Petrol,2024,7500,15138,175,2021-11-19,Un Sold,1970-01-01,0,Krishna,4,0,1
+NDCJ6O,Skipper,Columbus,Creta,Hyundai,Hatchback,White,Automatic,5,5,Petrol,2015,6900,5056,113,2017-11-11,Un Sold,1970-01-01,0,Aarush,5,0,1
+NEAU2L,Motor,Madison,i20,Hyundai,Hatchback,Gray,Automatic,4,5,Diesel,2015,7000,70753,120,2015-07-05,Un Sold,1970-01-01,0,Shailaja,4,0,1
+NEKFFN,Automart,Columbus,Scorpio,Mahindra,SUV,Gray,Manual,5,5,Diesel,2017,8300,36501,120,2023-09-12,Un Sold,1970-01-01,0,Supriya,2,0,1
+NFEUEG,Knox,Texas,Fortuner,Toyota,SUV,Red,Automatic,8,5,Petrol,2024,7500,39837,200,2020-06-21,Un Sold,1970-01-01,0,Aditya,4,0,0
+NFT2HX,Carmix,North Carolina,Scorpio,Mahindra,SUV,Red,Manual,5,5,Electric,2020,9400,49104,120,2020-11-24,Un Sold,1970-01-01,0,Narayan,1,0,1
+NJCQ18,Nufor,Columbus,Thar,Mahindra,SUV,Black,Automatic,5,3,Hybrid,2022,8700,61160,130,2015-06-02,Un Sold,1970-01-01,0,Anushka,4,0,1
+NMACMA,Cars24,Chicago,i20,Hyundai,Hatchback,Black,Manual,4,5,Electric,2020,7900,9581,120,2022-03-31,Sold,2022-07-17,8047,Rithvik,3,260,1
+NP2N92,Trivett,New York,Swift,Maruti,Sedan,Black,Manual,5,4,Petrol,2020,6900,66099,115,2016-12-13,Sold,2018-02-05,5713,Pavan,3,35,1
+NPDXRA,Zupps,Texas,Dzire,Maruti,Sedan,White,Automatic,5,5,Petrol,2023,6600,53257,100,2021-09-29,Un Sold,1970-01-01,0,Preeti,5,0,1
+NQHEZP,Kamkar,New York,Scorpio,Mahindra,SUV,Gray,Manual,5,5,Diesel,2023,7700,52556,120,2016-07-27,Un Sold,1970-01-01,0,Aditya,1,0,1
+NRE3Z3,Kamkar,North Carolina,Hilux,Toyota,Truck,Red,Automatic,4,2,Hybrid,2019,8500,41431,200,2016-06-12,Sold,2023-03-31,7769,Shilpa,2,5,1
+NRN7KW,Oto,San Jose,Plato,Prazo,Convertible,Blue,Manual,2,2,Diesel,2024,8600,24599,250,2015-12-24,Un Sold,1970-01-01,0,Hariom,4,0,1
+NW3DZQ,Sobri,San Jose,Seltos,Kia,Hatchback,Blue,Manual,5,5,Petrol,2016,6800,55236,150,2022-10-07,Un Sold,1970-01-01,0,Narayan,4,0,0
+NX59UZ,Marchi,Texas,Creta,Hyundai,Hatchback,Gray,Manual,5,5,Petrol,2015,6900,74978,113,2021-04-03,Un Sold,1970-01-01,0,Vihaan,1,0,0
+NXSQ39,Ahg,Tennessee,Yodha,Tata,Truck,Gray,Manual,3,2,Diesel,2022,7300,87447,100,2016-03-07,Sold,2020-12-14,6825,Dhruv,5,228,1
+NZ3OAQ,APE,North Carolina,Seltos,Kia,Hatchback,Red,Automatic,5,5,Hybrid,2021,7300,1899,150,2019-06-26,Un Sold,1970-01-01,0,Ram,4,0,1
+NZN2JT,Ahg,Chicago,Yodha,Tata,Truck,Black,Automatic,3,2,Electric,2022,8700,1211,100,2016-10-14,Un Sold,1970-01-01,0,Pavan,3,0,1
+O08FCR,Carro,Oklahoma,Kags,Renault,SUV,Blue,Automatic,7,5,Diesel,2019,8100,59142,175,2018-12-14,Sold,2022-08-20,6241,Aditya,2,20,1
+O1AHYP,Carsome,Tucson,Creta,Hyundai,Hatchback,Gray,Manual,5,5,Petrol,2022,6200,43581,113,2019-03-25,Un Sold,1970-01-01,0,Shiva,2,0,1
+O1QOPU,Automart,Philadelphia,Dzire,Maruti,Sedan,White,Automatic,5,5,Petrol,2020,6900,66877,100,2024-05-08,Un Sold,1970-01-01,0,Shruthi,3,0,1
+O21ZJZ,Trust,Portland,Scorpio,Mahindra,SUV,Red,Automatic,5,5,Petrol,2024,7500,61439,120,2019-11-16,Un Sold,1970-01-01,0,Shruthi,3,0,1
+O74ZEE,Automart,Tennessee,i20,Hyundai,Hatchback,Black,Manual,4,5,Hybrid,2022,7200,55066,120,2021-03-05,Un Sold,1970-01-01,0,Sai,4,0,1
+OHRHO1,Kamkar,Florida,Hilux,Toyota,Truck,Black,Automatic,4,2,Hybrid,2017,8700,96231,200,2023-10-07,Sold,2024-10-21,7530,Preeti,4,112,1
+OKR7D3,Carro,Denver,Fortuner,Toyota,SUV,Black,Automatic,8,5,Electric,2015,9900,58135,200,2018-08-20,Un Sold,1970-01-01,0,Hariom,3,0,1
+OLYFPZ,Automart,Florida,Scorpio,Mahindra,SUV,White,Automatic,5,5,Electric,2021,9300,17916,120,2020-02-29,Un Sold,1970-01-01,0,Piyush,1,0,1
+OMHN76,Nufor,Chicago,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Electric,2021,7800,29820,120,2015-08-15,Un Sold,1970-01-01,0,Pranav,1,0,1
+ONIRQ6,Zupps,Oklahoma,Thar,Mahindra,SUV,Gray,Automatic,5,3,Hybrid,2018,9100,45482,130,2023-10-07,Un Sold,1970-01-01,0,Aditya,5,0,1
+OODQTE,Carsome,California,Etriga,Maruti,Hatchback,Blue,Automatic,4,5,Diesel,2016,6900,74770,103,2022-11-24,Un Sold,1970-01-01,0,Hariom,3,0,1
+OPT8E8,Sobri,Portland,Seltos,Kia,Hatchback,Red,Manual,5,5,Diesel,2019,6600,27098,150,2019-12-15,Un Sold,1970-01-01,0,Karan,2,0,0
+OPXAQ5,Marchi,Oklahoma,Thar,Mahindra,SUV,Red,Automatic,5,3,Electric,2024,9000,47726,130,2018-06-23,Un Sold,1970-01-01,0,Sai,3,0,0
+OT0XL3,Olx,Madison,Kags,Renault,SUV,White,Manual,7,5,Diesel,2023,7700,7976,175,2020-10-21,Un Sold,1970-01-01,0,Pranav,4,0,1
+OT3EOW,Trivett,North Carolina,Swift,Maruti,Sedan,White,Automatic,5,4,Diesel,2016,7400,74992,115,2016-08-17,Un Sold,1970-01-01,0,Karan,1,0,1
+OT49IX,Ahg,Oklahoma,Thar,Mahindra,SUV,Black,Automatic,5,3,Petrol,2017,8200,30411,130,2020-03-05,Un Sold,1970-01-01,0,Bhavani,5,0,1
+OTSWUB,Motor,Florida,Dzire,Maruti,Sedan,Blue,Manual,5,5,Electric,2015,8900,43742,100,2019-07-22,Un Sold,1970-01-01,0,Krishna,5,0,1
+OU474E,Skipper,Detroit,Creta,Hyundai,Hatchback,Red,Manual,5,5,Hybrid,2024,7000,59870,113,2024-07-18,Sold,2024-05-12,6564,Ram,5,54,1
+OVCXVD,Kamkar,Columbus,Etriga,Maruti,Hatchback,Gray,Automatic,4,5,Petrol,2024,6000,33374,103,2017-03-02,Un Sold,1970-01-01,0,Shailaja,3,0,1
+OWPIHA,Carmudi,North Carolina,i20,Hyundai,Hatchback,Black,Automatic,4,5,Petrol,2022,6200,52081,120,2023-12-15,Un Sold,1970-01-01,0,Bhavani,3,0,1
+OYUZXV,Kamkar,Tennessee,Thar,Mahindra,SUV,Gray,Automatic,5,3,Petrol,2024,7500,47126,130,2024-03-12,Un Sold,1970-01-01,0,Rithvik,1,0,1
+OYYWMA,Sobri,Utah,Scorpio,Mahindra,SUV,Black,Automatic,5,5,Diesel,2019,8100,95383,120,2021-03-20,Un Sold,1970-01-01,0,Arjuna,2,0,1
+OZ68GJ,Trivett,Detroit,Plato,Prazo,Convertible,Black,Automatic,2,2,Diesel,2018,9200,60349,250,2015-02-15,Sold,2024-04-19,8171,Narayan,4,15,1
+P1FFJ2,Carousell,North Carolina,Thar,Mahindra,SUV,Black,Manual,5,3,Petrol,2020,7900,5827,130,2015-04-03,Un Sold,1970-01-01,0,Arjuna,5,0,0
+P1PWLM,Carmix,Madison,Dzire,Maruti,Sedan,Red,Manual,5,5,Electric,2018,8600,74324,100,2020-04-16,Un Sold,1970-01-01,0,Ram,3,0,1
+P2N1IB,Carousell,California,Thar,Mahindra,SUV,Blue,Manual,5,3,Electric,2023,9100,42501,130,2024-01-04,Un Sold,1970-01-01,0,Pranav,4,0,1
+P2TGU3,Automart,Detroit,Kags,Renault,SUV,Blue,Automatic,7,5,Petrol,2015,8400,6872,175,2017-06-04,Sold,2022-04-09,6309,Karan,1,0,1
+P65V0K,Carsome,Oklahoma,Yodha,Tata,Truck,White,Manual,3,2,Diesel,2024,7100,12247,100,2019-12-11,Un Sold,1970-01-01,0,Bhavani,4,0,0
+P81W9I,Cars24,New York,Creta,Hyundai,Hatchback,Red,Automatic,5,5,Petrol,2018,6600,16672,113,2021-05-21,Un Sold,1970-01-01,0,Arjuna,5,0,1
+P9LJIP,Nufor,Tucson,Scorpio,Mahindra,SUV,Black,Automatic,5,5,Electric,2024,9000,53101,120,2018-11-10,Un Sold,1970-01-01,0,Krishna,1,0,1
+P9VGBR,Zupps,Chicago,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Electric,2017,9700,92103,120,2015-06-18,Un Sold,1970-01-01,0,Swathi,3,0,1
+PBZ4LJ,Cars24,Tennessee,Hilux,Toyota,Truck,Black,Manual,4,2,Electric,2020,8900,7803,200,2024-01-24,Un Sold,1970-01-01,0,Hariom,1,0,1
+PCOGLR,APE,Madison,Yodha,Tata,Truck,White,Automatic,3,2,Hybrid,2021,8300,35406,100,2021-07-30,Un Sold,1970-01-01,0,Preeti,2,0,1
+PEH597,Sobri,Texas,Swift,Maruti,Sedan,White,Automatic,5,4,Electric,2023,8100,17627,115,2018-03-30,Un Sold,1970-01-01,0,Shruthi,4,0,1
+PGMNO3,Carro,New York,Kags,Renault,SUV,Blue,Automatic,7,5,Diesel,2022,7800,1984,175,2017-01-27,Un Sold,1970-01-01,0,Anushka,5,0,1
+PHLLMY,Olx,Portland,Fortuner,Toyota,SUV,Red,Manual,8,5,Electric,2022,9200,8567,200,2019-10-21,Un Sold,1970-01-01,0,Rithvik,5,0,1
+PIVZ7Y,Skipper,Tennessee,Creta,Hyundai,Hatchback,Gray,Automatic,5,5,Electric,2020,7900,45376,113,2018-02-26,Un Sold,1970-01-01,0,Swapna,5,0,1
+PJAA9O,Skipper,New York,Thar,Mahindra,SUV,Red,Manual,5,3,Petrol,2024,7500,23343,130,2016-09-20,Sold,2016-05-04,6527,Aditya,2,0,0
+PJM7FN,Carmix,Chicago,Plato,Prazo,Convertible,Blue,Automatic,2,2,Hybrid,2020,9900,92485,250,2015-01-27,Un Sold,1970-01-01,0,Rithvik,2,0,1
+PJP66G,Zupps,Florida,Creta,Hyundai,Hatchback,White,Automatic,5,5,Petrol,2020,6400,15583,113,2023-03-25,Sold,2024-06-03,5532,Vishwajeet,3,74,1
+PMUTLC,Cars24,Denver,i20,Hyundai,Hatchback,Red,Manual,4,5,Petrol,2016,6800,12482,120,2019-10-19,Un Sold,1970-01-01,0,Sweta,5,0,1
+PO0F5N,Trust,Chicago,i20,Hyundai,Hatchback,White,Manual,4,5,Diesel,2019,6600,67092,120,2024-02-09,Un Sold,1970-01-01,0,Supriya,3,0,1
+PR2FCG,Cars24,Florida,Creta,Hyundai,Hatchback,Gray,Manual,5,5,Diesel,2022,6300,18276,113,2020-09-13,Un Sold,1970-01-01,0,Sai,5,0,1
+PRUGZG,Zupps,Detroit,Dzire,Maruti,Sedan,White,Manual,5,5,Diesel,2017,7300,35500,100,2018-03-07,Un Sold,1970-01-01,0,Swathi,3,0,1
+PX34DI,Marchi,Oklahoma,Dzire,Maruti,Sedan,Blue,Automatic,5,5,Hybrid,2019,8000,18014,100,2020-09-20,Un Sold,1970-01-01,0,Hariom,4,0,1
+PXWVML,Motor,Florida,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Petrol,2021,6300,31064,120,2018-11-15,Un Sold,1970-01-01,0,Aarush,2,0,1
+PXXW0C,Carousell,New York,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Petrol,2020,6400,71194,150,2022-07-14,Un Sold,1970-01-01,0,Arjuna,4,0,1
+PY08WR,Marchi,Madison,Seltos,Kia,Hatchback,Gray,Automatic,5,5,Hybrid,2020,7400,73975,150,2022-10-01,Un Sold,1970-01-01,0,Vihaan,5,0,1
+PZ7ZIX,Kamkar,Madison,Etriga,Maruti,Hatchback,Red,Manual,4,5,Hybrid,2022,7200,49454,103,2019-02-13,Un Sold,1970-01-01,0,Arjuna,5,0,0
+Q065NX,Carousell,Chicago,Dzire,Maruti,Sedan,Red,Automatic,5,5,Diesel,2015,7500,32801,100,2022-05-17,Un Sold,1970-01-01,0,Narayan,5,0,1
+Q0VYMA,Carousell,New York,Scorpio,Mahindra,SUV,Black,Automatic,5,5,Petrol,2023,7600,58758,120,2016-07-26,Un Sold,1970-01-01,0,Preeti,4,0,1
+Q1UEKO,APE,Detroit,Scorpio,Mahindra,SUV,Black,Manual,5,5,Electric,2017,9700,29634,120,2021-11-17,Un Sold,1970-01-01,0,Ram,3,0,1
+Q7IA15,APE,Chicago,Etriga,Maruti,Hatchback,Gray,Manual,4,5,Diesel,2024,6100,96934,103,2022-04-05,Sold,2024-09-05,5202,Rithvik,4,0,1
+Q88U3T,Zupps,Madison,Hilux,Toyota,Truck,Red,Manual,4,2,Diesel,2018,7700,25056,200,2015-03-04,Un Sold,1970-01-01,0,Supriya,5,0,1
+Q8CA7T,Nufor,Florida,i20,Hyundai,Hatchback,Black,Manual,4,5,Diesel,2020,6500,1621,120,2015-03-19,Un Sold,1970-01-01,0,Shruthi,4,0,1
+Q9VGAA,APE,Chicago,Seltos,Kia,Hatchback,Blue,Manual,5,5,Diesel,2021,6400,19255,150,2019-12-09,Un Sold,1970-01-01,0,Sai,5,0,1
+QAWB4S,Marchi,Denver,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Hybrid,2018,7600,99576,150,2019-04-21,Un Sold,1970-01-01,0,Krishna,5,0,1
+QDDVNH,Carousell,Detroit,Dzire,Maruti,Sedan,Black,Manual,5,5,Diesel,2019,7100,85660,100,2021-07-08,Un Sold,1970-01-01,0,Krishna,5,0,1
+QEVHAP,APE,Detroit,Seltos,Kia,Hatchback,Blue,Manual,5,5,Petrol,2020,6400,72833,150,2018-10-28,Un Sold,1970-01-01,0,Aarush,3,0,0
+QH0R2J,Marchi,California,Thar,Mahindra,SUV,Gray,Manual,5,3,Electric,2016,9800,74234,130,2020-08-23,Un Sold,1970-01-01,0,Swapna,1,0,1
+QH7U72,Ahg,Philadelphia,Swift,Maruti,Sedan,Gray,Automatic,5,4,Petrol,2018,7100,57246,115,2015-05-27,Un Sold,1970-01-01,0,Shilpa,4,0,1
+QHOHVG,Trivett,Florida,Yodha,Tata,Truck,Gray,Manual,3,2,Hybrid,2017,8700,71652,100,2022-12-05,Un Sold,1970-01-01,0,Shruthi,4,0,1
+QHP4I1,Trust,North Carolina,Fortuner,Toyota,SUV,White,Manual,8,5,Diesel,2021,7900,30231,200,2015-03-13,Un Sold,1970-01-01,0,Ram,3,0,1
+QHQPD6,Carsome,Madison,Thar,Mahindra,SUV,Black,Automatic,5,3,Petrol,2016,8300,64286,130,2022-10-14,Sold,2022-09-30,6504,Aditya,1,0,0
+QJ5C1S,Knox,Utah,Fortuner,Toyota,SUV,Black,Automatic,8,5,Electric,2016,9800,90920,200,2016-10-27,Un Sold,1970-01-01,0,Hariom,3,0,0
+QJCR5O,Carro,North Carolina,Hilux,Toyota,Truck,Black,Automatic,4,2,Petrol,2018,7600,52528,200,2015-04-18,Un Sold,1970-01-01,0,Preeti,3,0,1
+QKMJAC,APE,Portland,i20,Hyundai,Hatchback,Red,Automatic,4,5,Petrol,2020,6400,14729,120,2022-02-09,Un Sold,1970-01-01,0,Supriya,3,0,1
+QKWJUF,Trivett,Texas,Seltos,Kia,Hatchback,White,Automatic,5,5,Petrol,2018,6600,32090,150,2016-08-07,Un Sold,1970-01-01,0,Vihaan,2,0,1
+QLBWR2,Zupps,San Jose,Seltos,Kia,Hatchback,Black,Manual,5,5,Hybrid,2024,7000,23929,150,2019-02-03,Sold,2019-11-04,5243,Vihaan,3,0,1
+QLZWIP,Cars24,Florida,Plato,Prazo,Convertible,Blue,Automatic,2,2,Electric,2022,10200,53727,250,2015-04-16,Un Sold,1970-01-01,0,Shruthi,5,0,1
+QMJC1S,Marchi,Texas,Creta,Hyundai,Hatchback,Blue,Manual,5,5,Hybrid,2021,7300,36567,113,2020-02-06,Un Sold,1970-01-01,0,Arjuna,2,0,1
+QMLK9F,Skipper,North Carolina,i20,Hyundai,Hatchback,Gray,Manual,4,5,Petrol,2019,6500,47775,120,2015-07-06,Un Sold,1970-01-01,0,Piyush,4,0,1
+QMQ4XF,Skipper,San Jose,Plato,Prazo,Convertible,Blue,Manual,2,2,Hybrid,2016,10300,39620,250,2024-03-18,Un Sold,1970-01-01,0,Anushka,5,0,1
+QTSQL0,Olx,Texas,Kags,Renault,SUV,White,Automatic,7,5,Diesel,2023,7700,96806,175,2018-06-17,Sold,2018-11-07,7140,Ram,5,176,1
+QU5FWQ,Trivett,Florida,Plato,Prazo,Convertible,Gray,Automatic,2,2,Diesel,2020,9000,6913,250,2024-12-15,Un Sold,1970-01-01,0,Karan,1,0,1
+QWVAVO,Knox,Detroit,Swift,Maruti,Sedan,Gray,Automatic,5,4,Hybrid,2022,7700,55634,115,2022-11-01,Un Sold,1970-01-01,0,Shruthi,2,0,1
+R007DE,Skipper,Florida,Yodha,Tata,Truck,Red,Manual,3,2,Hybrid,2024,8000,28774,100,2022-11-21,Un Sold,1970-01-01,0,Pavan,5,0,1
+R00JNB,Olx,Portland,Creta,Hyundai,Hatchback,White,Manual,5,5,Hybrid,2023,7100,34959,113,2018-05-31,Sold,2018-12-31,5649,Dhruv,4,0,0
+R0CW0S,Sobri,New York,Hilux,Toyota,Truck,Blue,Automatic,4,2,Electric,2022,8700,3280,200,2016-07-27,Un Sold,1970-01-01,0,Pavan,4,0,1
+R18SJO,APE,Chicago,Seltos,Kia,Hatchback,Red,Manual,5,5,Hybrid,2017,7700,2849,150,2023-03-07,Un Sold,1970-01-01,0,Bhavani,2,0,1
+R25I7H,Olx,Portland,Fortuner,Toyota,SUV,White,Manual,8,5,Petrol,2018,8100,71930,200,2024-01-12,Un Sold,1970-01-01,0,Supriya,4,0,1
+R2V7AO,Carousell,Tennessee,Kags,Renault,SUV,Gray,Manual,7,5,Electric,2019,9500,47181,175,2022-09-25,Un Sold,1970-01-01,0,Dhruv,1,0,1
+R3FBYK,Trivett,San Jose,Seltos,Kia,Hatchback,Blue,Manual,5,5,Hybrid,2017,7700,56883,150,2017-07-10,Un Sold,1970-01-01,0,Sweta,4,0,1
+R3ZCB3,Carsome,Tucson,Dzire,Maruti,Sedan,White,Automatic,5,5,Petrol,2020,6900,87863,100,2021-11-20,Un Sold,1970-01-01,0,Swapna,2,0,1
+R7FJ1Z,Trivett,Madison,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Hybrid,2024,8500,64624,120,2015-11-05,Un Sold,1970-01-01,0,Narayan,1,0,1
+R7LT7Z,Motor,Columbus,Thar,Mahindra,SUV,Red,Automatic,5,3,Electric,2021,9300,80345,130,2022-06-30,Un Sold,1970-01-01,0,Supriya,3,0,1
+RBPTDV,Carro,San Jose,Plato,Prazo,Convertible,White,Automatic,2,2,Hybrid,2016,10300,3083,250,2019-07-14,Un Sold,1970-01-01,0,Swapna,5,0,1
+RBSV7N,APE,North Carolina,Hilux,Toyota,Truck,Black,Automatic,4,2,Hybrid,2019,8500,54367,200,2015-08-05,Un Sold,1970-01-01,0,Piyush,2,0,1
+RBV64T,Marchi,Denver,Thar,Mahindra,SUV,Red,Automatic,5,3,Petrol,2024,7500,6252,130,2016-05-14,Sold,2018-11-27,7155,Karan,5,114,0
+REPCMZ,Trivett,North Carolina,Kags,Renault,SUV,Red,Automatic,7,5,Diesel,2023,7700,12331,175,2019-06-29,Sold,2023-10-03,7343,Pavan,4,242,1
+REQ56L,Carmix,Chicago,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Petrol,2024,6000,76034,150,2019-11-26,Un Sold,1970-01-01,0,Preeti,4,0,1
+RF1WKL,Zupps,Detroit,Plato,Prazo,Convertible,White,Automatic,2,2,Diesel,2020,9000,25650,250,2020-01-21,Un Sold,1970-01-01,0,Piyush,2,0,1
+RFDFS5,Ahg,California,Hilux,Toyota,Truck,Blue,Automatic,4,2,Electric,2020,8900,6592,200,2020-04-26,Un Sold,1970-01-01,0,Swapna,1,0,0
+RFTU6L,Cars24,Oklahoma,Etriga,Maruti,Hatchback,Gray,Manual,4,5,Petrol,2017,6700,73582,103,2023-04-07,Un Sold,1970-01-01,0,Piyush,3,0,1
+RH3GL6,Carmudi,Oklahoma,Seltos,Kia,Hatchback,Red,Manual,5,5,Diesel,2024,6100,9537,150,2016-10-15,Un Sold,1970-01-01,0,Dhruv,4,0,1
+RJPJ86,Carmudi,Madison,Yodha,Tata,Truck,Black,Manual,3,2,Petrol,2019,7500,39717,100,2018-02-05,Un Sold,1970-01-01,0,Shailaja,1,0,1
+RNAKEO,Automart,California,Etriga,Maruti,Hatchback,Red,Manual,4,5,Petrol,2019,6500,58100,103,2019-10-30,Un Sold,1970-01-01,0,Dhruv,4,0,1
+RU6F3Y,Automart,Portland,Scorpio,Mahindra,SUV,White,Automatic,5,5,Electric,2019,9500,38177,120,2015-10-12,Un Sold,1970-01-01,0,Supriya,2,0,1
+RVGFIK,Trivett,Detroit,Scorpio,Mahindra,SUV,Black,Manual,5,5,Diesel,2024,7600,36809,120,2024-08-18,Un Sold,1970-01-01,0,Narayan,1,0,1
+RVKOHD,Trust,Texas,Seltos,Kia,Hatchback,White,Manual,5,5,Electric,2020,7900,64711,150,2024-08-05,Un Sold,1970-01-01,0,Sweta,4,0,1
+RVSFS9,APE,Oklahoma,Hilux,Toyota,Truck,Gray,Manual,4,2,Diesel,2017,7800,14909,200,2016-07-08,Un Sold,1970-01-01,0,Ram,3,0,1
+RW6ZYQ,Carro,Oklahoma,i20,Hyundai,Hatchback,Red,Automatic,4,5,Diesel,2022,6300,98075,120,2022-04-06,Un Sold,1970-01-01,0,Ram,3,0,1
+RWZUA8,Carmix,Denver,Yodha,Tata,Truck,Red,Manual,3,2,Electric,2023,8600,18534,100,2023-12-02,Un Sold,1970-01-01,0,Pavan,1,0,1
+RYXAV7,Olx,California,Thar,Mahindra,SUV,Black,Automatic,5,3,Hybrid,2022,8700,16380,130,2022-03-24,Un Sold,1970-01-01,0,Hariom,4,0,0
+S0CJJK,Knox,Detroit,Kags,Renault,SUV,Blue,Manual,7,5,Hybrid,2017,9200,60011,175,2023-03-04,Sold,2023-12-21,7202,Aarush,1,0,1
+S0WJQY,Automart,North Carolina,Seltos,Kia,Hatchback,Blue,Manual,5,5,Diesel,2019,6600,19546,150,2018-08-13,Un Sold,1970-01-01,0,Rithvik,1,0,0
+S1HZWY,Trust,Philadelphia,Seltos,Kia,Hatchback,Black,Automatic,5,5,Hybrid,2016,7800,50184,150,2017-09-07,Un Sold,1970-01-01,0,Arjuna,4,0,1
+S1T6WC,Skipper,Detroit,i20,Hyundai,Hatchback,White,Manual,4,5,Petrol,2018,6600,64048,120,2019-02-04,Un Sold,1970-01-01,0,Bhavani,3,0,1
+S2IK3U,Ahg,Madison,Dzire,Maruti,Sedan,Red,Manual,5,5,Electric,2019,8500,96389,100,2023-10-13,Un Sold,1970-01-01,0,Sai,1,0,1
+S67AMS,Zupps,Florida,Dzire,Maruti,Sedan,Blue,Manual,5,5,Petrol,2019,7000,33240,100,2024-08-29,Sold,2024-07-02,5759,Preeti,1,0,1
+S69Q2E,Cars24,Tucson,Etriga,Maruti,Hatchback,Gray,Automatic,4,5,Petrol,2021,6300,8564,103,2017-11-21,Un Sold,1970-01-01,0,Shruthi,1,0,1
+S70FV3,Olx,North Carolina,Seltos,Kia,Hatchback,Blue,Manual,5,5,Hybrid,2021,7300,92581,150,2024-08-22,Un Sold,1970-01-01,0,Sai,4,0,1
+S7G9W2,Kamkar,Tucson,Plato,Prazo,Convertible,Red,Manual,2,2,Hybrid,2017,10200,3942,250,2016-09-11,Un Sold,1970-01-01,0,Shiva,1,0,1
+S9IT7G,Automart,Tennessee,Creta,Hyundai,Hatchback,Black,Manual,5,5,Electric,2018,8100,33624,113,2017-03-28,Un Sold,1970-01-01,0,Shilpa,4,0,1
+SCRCLO,Olx,Oklahoma,Swift,Maruti,Sedan,Red,Automatic,5,4,Diesel,2016,7400,91851,115,2020-05-07,Un Sold,1970-01-01,0,Aditya,3,0,1
+SCSARF,Carmix,Oklahoma,Plato,Prazo,Convertible,Blue,Automatic,2,2,Electric,2018,10600,69238,250,2019-02-13,Un Sold,1970-01-01,0,Swapna,3,0,1
+SDE8QZ,Carsome,Philadelphia,Kags,Renault,SUV,Gray,Automatic,7,5,Hybrid,2017,9200,82084,175,2019-07-11,Sold,2020-01-08,9273,Dhruv,1,120,1
+SEPIXW,Zupps,Texas,Dzire,Maruti,Sedan,Black,Automatic,5,5,Petrol,2023,6600,1155,100,2018-07-27,Un Sold,1970-01-01,0,Aditya,4,0,1
+SFV3AT,Cars24,Florida,Seltos,Kia,Hatchback,Red,Automatic,5,5,Hybrid,2018,7600,6131,150,2023-11-09,Sold,2024-02-07,7024,Krishna,3,83,1
+SGP4F4,Nufor,North Carolina,Seltos,Kia,Hatchback,White,Automatic,5,5,Hybrid,2015,7900,63746,150,2019-08-09,Un Sold,1970-01-01,0,Shruthi,4,0,1
+SHU4SA,Nufor,Columbus,Fortuner,Toyota,SUV,Black,Automatic,8,5,Hybrid,2015,9400,89138,200,2019-12-05,Un Sold,1970-01-01,0,Hariom,1,0,1
+SIB30O,Carmix,San Jose,Yodha,Tata,Truck,Blue,Manual,3,2,Diesel,2016,7900,70287,100,2019-11-11,Un Sold,1970-01-01,0,Swapna,1,0,1
+SJSKEN,Ahg,Tennessee,Etriga,Maruti,Hatchback,Blue,Automatic,4,5,Diesel,2020,6500,28905,103,2017-11-21,Un Sold,1970-01-01,0,Rithvik,5,0,1
+SL7PE8,Zupps,New York,Creta,Hyundai,Hatchback,White,Automatic,5,5,Electric,2022,7700,90945,113,2022-06-18,Un Sold,1970-01-01,0,Bhavani,1,0,1
+SL9CBZ,Carro,Columbus,Swift,Maruti,Sedan,Gray,Manual,5,4,Petrol,2020,6900,61739,115,2018-12-08,Sold,2019-05-23,5010,Pranav,3,0,1
+SRP04F,Sobri,Tucson,Scorpio,Mahindra,SUV,Red,Automatic,5,5,Diesel,2020,8000,19172,120,2019-07-07,Un Sold,1970-01-01,0,Preeti,5,0,1
+SU1DZT,Carro,Tucson,Thar,Mahindra,SUV,Blue,Manual,5,3,Electric,2018,9600,94069,130,2022-07-04,Un Sold,1970-01-01,0,Piyush,2,0,1
+SV8D27,APE,Madison,Fortuner,Toyota,SUV,Blue,Automatic,8,5,Diesel,2024,7600,96263,200,2019-03-19,Un Sold,1970-01-01,0,Shailaja,1,0,1
+SV8QOQ,Olx,Utah,Seltos,Kia,Hatchback,Gray,Automatic,5,5,Diesel,2017,6800,42284,150,2015-12-19,Un Sold,1970-01-01,0,Krishna,3,0,1
+T0N950,Nufor,San Jose,Hilux,Toyota,Truck,Blue,Manual,4,2,Hybrid,2019,8500,68677,200,2024-11-25,Un Sold,1970-01-01,0,Dhruv,5,0,1
+T2HKBN,Ahg,San Jose,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Petrol,2024,6000,69733,120,2017-01-18,Un Sold,1970-01-01,0,Piyush,2,0,1
+T3UCS9,Trust,Philadelphia,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Petrol,2019,8000,92829,120,2022-12-23,Sold,2023-10-14,7281,Anushka,4,239,1
+T4OG2P,Knox,Denver,Thar,Mahindra,SUV,Gray,Manual,5,3,Diesel,2015,8500,74226,130,2022-02-28,Sold,2023-02-10,6977,Ram,2,0,1
+T5JBQR,Oto,Madison,Thar,Mahindra,SUV,Gray,Automatic,5,3,Diesel,2024,7600,11404,130,2019-08-04,Sold,2020-02-22,6861,Hariom,2,0,1
+T6AWEF,Zupps,New York,Fortuner,Toyota,SUV,Red,Automatic,8,5,Electric,2020,9400,52251,200,2022-02-01,Un Sold,1970-01-01,0,Anushka,2,0,1
+T6DP5K,Oto,California,Fortuner,Toyota,SUV,Red,Automatic,8,5,Petrol,2015,8400,31042,200,2023-12-18,Sold,2023-03-28,8828,Vishwajeet,2,259,1
+T8JXI1,Carsome,Oklahoma,i20,Hyundai,Hatchback,Blue,Automatic,4,5,Diesel,2018,6700,60249,120,2018-06-12,Un Sold,1970-01-01,0,Swapna,1,0,1
+T9DKHB,Carmix,Detroit,Scorpio,Mahindra,SUV,White,Automatic,5,5,Diesel,2021,7900,61598,120,2016-10-07,Un Sold,1970-01-01,0,Karan,5,0,1
+TAS3UP,Carmix,Florida,Creta,Hyundai,Hatchback,Black,Automatic,5,5,Hybrid,2018,7600,63802,113,2016-12-30,Un Sold,1970-01-01,0,Piyush,3,0,1
+TC81YN,Automart,Tennessee,Swift,Maruti,Sedan,Blue,Automatic,5,4,Petrol,2023,6600,43621,115,2022-12-02,Sold,2023-07-10,4859,Pranav,2,0,1
+TFKX5K,Ahg,Oklahoma,Dzire,Maruti,Sedan,White,Manual,5,5,Diesel,2015,7500,23842,100,2024-07-19,Un Sold,1970-01-01,0,Shruthi,4,0,1
+TIAQ2N,Trust,Denver,Kags,Renault,SUV,Red,Manual,7,5,Hybrid,2021,8800,21208,175,2016-07-20,Sold,2017-01-20,6854,Krishna,1,0,0
+TJL56Z,Carousell,Texas,Hilux,Toyota,Truck,White,Automatic,4,2,Diesel,2023,7200,97666,200,2024-07-28,Sold,2024-09-29,5816,Karan,3,104,1
+TOZPQ0,Ahg,Tucson,Creta,Hyundai,Hatchback,White,Automatic,5,5,Hybrid,2024,7000,30514,113,2022-11-13,Un Sold,1970-01-01,0,Arjuna,3,0,1
+TQ5JA8,Automart,Philadelphia,Swift,Maruti,Sedan,Red,Manual,5,4,Petrol,2017,7200,25866,115,2023-12-31,Un Sold,1970-01-01,0,Krishna,4,0,1
+TQARZQ,Trivett,Denver,Etriga,Maruti,Hatchback,White,Manual,4,5,Electric,2020,7900,21399,103,2017-02-28,Un Sold,1970-01-01,0,Arjuna,4,0,1
+TRBS60,Carro,Denver,i20,Hyundai,Hatchback,Black,Automatic,4,5,Electric,2017,8200,8443,120,2022-06-01,Un Sold,1970-01-01,0,Krishna,4,0,0
+TTWEB3,Sobri,Tennessee,Yodha,Tata,Truck,Black,Manual,3,2,Electric,2016,9300,48796,100,2015-09-03,Un Sold,1970-01-01,0,Rithvik,1,0,1
+TU0TCZ,Marchi,Madison,Scorpio,Mahindra,SUV,Gray,Automatic,5,5,Diesel,2022,7800,67991,120,2016-01-27,Un Sold,1970-01-01,0,Swapna,3,0,1
+TW7E5Q,Skipper,Florida,Thar,Mahindra,SUV,Black,Manual,5,3,Diesel,2023,7700,58199,130,2020-12-27,Un Sold,1970-01-01,0,Shailaja,2,0,1
+TX6S7S,Cars24,New York,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Petrol,2024,6000,44789,150,2022-08-02,Un Sold,1970-01-01,0,Shailaja,2,0,1
+U07ATB,Carmix,Chicago,Creta,Hyundai,Hatchback,Red,Automatic,5,5,Hybrid,2015,7900,49900,113,2020-08-02,Sold,2020-07-22,7294,Ram,1,62,0
+U0CX57,Carousell,Tennessee,Creta,Hyundai,Hatchback,Gray,Manual,5,5,Electric,2020,7900,13023,113,2023-08-09,Un Sold,1970-01-01,0,Aditya,2,0,1
+U3ZO1X,Carmix,Texas,Creta,Hyundai,Hatchback,Gray,Manual,5,5,Petrol,2021,6300,34660,113,2017-02-07,Sold,2022-01-11,5808,Swathi,1,19,1
+U4O3MK,Nufor,New York,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Electric,2022,9200,45832,120,2018-04-10,Sold,2023-09-08,9608,Sweta,4,291,1
+U4PBER,Trust,Columbus,Dzire,Maruti,Sedan,Blue,Manual,5,5,Diesel,2023,6700,66116,100,2020-02-07,Un Sold,1970-01-01,0,Pranav,1,0,1
+U9TW3D,Trivett,Chicago,Creta,Hyundai,Hatchback,Gray,Manual,5,5,Diesel,2021,6400,31707,113,2022-02-20,Un Sold,1970-01-01,0,Ram,1,0,1
+UBE75W,Kamkar,Portland,Kags,Renault,SUV,Red,Manual,7,5,Hybrid,2024,8500,11131,175,2018-08-15,Un Sold,1970-01-01,0,Hariom,4,0,1
+UD1UFY,Carro,California,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Petrol,2023,6100,33030,150,2020-11-16,Un Sold,1970-01-01,0,Sai,2,0,1
+UEZ9Y3,Carro,Florida,Thar,Mahindra,SUV,Black,Manual,5,3,Diesel,2024,7600,40144,130,2019-12-26,Sold,2024-12-30,4698,Bhavani,1,0,1
+UGZ9JT,Zupps,Tucson,Thar,Mahindra,SUV,Black,Automatic,5,3,Diesel,2018,8200,32919,130,2016-09-16,Un Sold,1970-01-01,0,Arjuna,1,0,1
+UHHQQP,Motor,North Carolina,Yodha,Tata,Truck,White,Manual,3,2,Hybrid,2016,8800,46375,100,2023-11-15,Un Sold,1970-01-01,0,Vishwajeet,3,0,1
+UMNJ2P,Oto,Columbus,Hilux,Toyota,Truck,Black,Automatic,4,2,Diesel,2023,7200,14764,200,2023-04-29,Un Sold,1970-01-01,0,Aarush,3,0,1
+UP08TR,Carmix,Philadelphia,Yodha,Tata,Truck,Blue,Automatic,3,2,Diesel,2020,7500,89438,100,2015-02-26,Un Sold,1970-01-01,0,Rithvik,4,0,1
+UP9L6E,Zupps,Oklahoma,Plato,Prazo,Convertible,Black,Automatic,2,2,Hybrid,2020,9900,62094,250,2021-01-26,Sold,2021-08-01,8715,Narayan,1,38,1
+UPNOHA,Oto,North Carolina,Etriga,Maruti,Hatchback,Blue,Automatic,4,5,Hybrid,2018,7600,94418,103,2019-03-29,Un Sold,1970-01-01,0,Rithvik,4,0,1
+UX5AII,Knox,Columbus,Thar,Mahindra,SUV,Red,Manual,5,3,Petrol,2018,8100,75443,130,2018-02-25,Un Sold,1970-01-01,0,Ram,1,0,1
+UY6DCJ,Nufor,San Jose,Yodha,Tata,Truck,Blue,Manual,3,2,Hybrid,2020,8400,20872,100,2021-01-12,Un Sold,1970-01-01,0,Hariom,3,0,1
+UYIS5D,Carro,North Carolina,Thar,Mahindra,SUV,Blue,Automatic,5,3,Diesel,2024,7600,18410,130,2020-01-07,Un Sold,1970-01-01,0,Aditya,3,0,1
+UYO1HX,Carousell,San Jose,Seltos,Kia,Hatchback,Red,Manual,5,5,Electric,2023,7600,10685,150,2015-11-10,Un Sold,1970-01-01,0,Sweta,4,0,1
+V25CT5,Carmix,California,Thar,Mahindra,SUV,Black,Manual,5,3,Diesel,2015,8500,21833,130,2021-02-05,Un Sold,1970-01-01,0,Swathi,1,0,0
+V39YOD,Olx,Texas,Fortuner,Toyota,SUV,Red,Automatic,8,5,Diesel,2020,8000,36451,200,2020-05-19,Un Sold,1970-01-01,0,Piyush,1,0,1
+V3ASIF,Carousell,North Carolina,Fortuner,Toyota,SUV,Blue,Manual,8,5,Petrol,2015,8400,37064,200,2016-07-26,Un Sold,1970-01-01,0,Aarush,5,0,1
+V3MBEU,Marchi,Utah,Swift,Maruti,Sedan,Blue,Manual,5,4,Hybrid,2022,7700,4589,115,2018-02-18,Un Sold,1970-01-01,0,Karan,4,0,1
+V6U728,Olx,Detroit,Kags,Renault,SUV,Red,Automatic,7,5,Hybrid,2015,9400,6262,175,2017-07-25,Un Sold,1970-01-01,0,Swathi,5,0,1
+V6ZLIT,Ahg,Detroit,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Electric,2019,9500,11588,120,2018-05-12,Un Sold,1970-01-01,0,Anushka,1,0,1
+V7EJJ9,APE,North Carolina,Creta,Hyundai,Hatchback,Gray,Manual,5,5,Hybrid,2017,7700,9335,113,2024-03-02,Sold,2024-11-01,5754,Dhruv,1,0,1
+VBHWTS,Trivett,North Carolina,Seltos,Kia,Hatchback,Black,Automatic,5,5,Diesel,2017,6800,17434,150,2018-09-03,Un Sold,1970-01-01,0,Sweta,3,0,1
+VCCY8S,Trust,Denver,Dzire,Maruti,Sedan,Black,Automatic,5,5,Electric,2016,8800,41951,100,2021-06-22,Un Sold,1970-01-01,0,Anushka,4,0,1
+VCS8Y6,Automart,North Carolina,Plato,Prazo,Convertible,Red,Automatic,2,2,Electric,2020,10400,38948,250,2021-04-21,Sold,2021-05-10,8510,Supriya,4,0,1
+VDEGL0,Carsome,Madison,Hilux,Toyota,Truck,Gray,Manual,4,2,Electric,2015,9400,79254,200,2020-08-15,Un Sold,1970-01-01,0,Swapna,5,0,1
+VFACE5,Carousell,Oklahoma,Yodha,Tata,Truck,Black,Manual,3,2,Diesel,2017,7800,52399,100,2018-01-13,Un Sold,1970-01-01,0,Aditya,2,0,1
+VGQ4UE,Carousell,Detroit,Dzire,Maruti,Sedan,Red,Automatic,5,5,Electric,2017,8700,69075,100,2021-06-28,Un Sold,1970-01-01,0,Piyush,2,0,1
+VJKE3F,Marchi,Denver,Yodha,Tata,Truck,Black,Manual,3,2,Diesel,2020,7500,46597,100,2019-10-19,Sold,2022-03-13,8041,Karan,1,219,1
+VKMY5U,Marchi,Tucson,Creta,Hyundai,Hatchback,Blue,Manual,5,5,Hybrid,2018,7600,44391,113,2020-04-05,Sold,2021-10-25,7666,Pavan,5,273,1
+VN6RR7,Ahg,Madison,Creta,Hyundai,Hatchback,White,Manual,5,5,Petrol,2016,6800,72818,113,2018-02-18,Un Sold,1970-01-01,0,Swathi,3,0,1
+VNTJ6F,Carousell,Chicago,Kags,Renault,SUV,White,Manual,7,5,Hybrid,2017,9200,47764,175,2018-09-27,Un Sold,1970-01-01,0,Dhruv,2,0,0
+VODDIB,Carsome,Columbus,Seltos,Kia,Hatchback,White,Manual,5,5,Petrol,2022,6200,37456,150,2017-04-16,Un Sold,1970-01-01,0,Piyush,4,0,0
+VRXL7D,APE,Denver,Swift,Maruti,Sedan,Blue,Manual,5,4,Diesel,2018,7200,86963,115,2023-07-29,Un Sold,1970-01-01,0,Supriya,2,0,1
+VRYCKV,Marchi,North Carolina,Seltos,Kia,Hatchback,Blue,Manual,5,5,Diesel,2022,6300,75322,150,2024-07-08,Un Sold,1970-01-01,0,Shiva,5,0,1
+VTI1ET,Carsome,Florida,i20,Hyundai,Hatchback,Black,Automatic,4,5,Hybrid,2024,7000,5855,120,2015-12-14,Un Sold,1970-01-01,0,Pavan,2,0,1
+VVCP00,APE,Detroit,Etriga,Maruti,Hatchback,Red,Automatic,4,5,Electric,2022,7700,38560,103,2019-02-01,Un Sold,1970-01-01,0,Hariom,5,0,1
+VVYT8M,Ahg,Chicago,Etriga,Maruti,Hatchback,Gray,Automatic,4,5,Hybrid,2015,7900,63003,103,2023-02-27,Un Sold,1970-01-01,0,Karan,5,0,1
+VX388B,Carsome,Columbus,Hilux,Toyota,Truck,Red,Automatic,4,2,Electric,2023,8600,48811,200,2018-12-11,Un Sold,1970-01-01,0,Ram,2,0,1
+VXPG8J,Cars24,California,Yodha,Tata,Truck,Blue,Automatic,3,2,Hybrid,2022,8200,32971,100,2024-03-17,Sold,2024-04-01,8103,Shiva,3,131,1
+VY0NGP,Oto,Utah,Etriga,Maruti,Hatchback,Blue,Automatic,4,5,Electric,2016,8300,6152,103,2024-03-23,Sold,2024-11-05,5834,Krishna,5,0,1
+VZ5MUR,Automart,Portland,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Hybrid,2021,8800,48354,120,2015-09-25,Un Sold,1970-01-01,0,Shruthi,5,0,1
+W1144T,Marchi,Philadelphia,Scorpio,Mahindra,SUV,Gray,Automatic,5,5,Electric,2023,9100,79920,120,2019-01-26,Un Sold,1970-01-01,0,Ram,4,0,1
+W3GB0X,Carmudi,San Jose,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Electric,2019,9500,88632,120,2015-10-19,Un Sold,1970-01-01,0,Shilpa,4,0,1
+W3V4S5,Carousell,North Carolina,Hilux,Toyota,Truck,Blue,Automatic,4,2,Hybrid,2020,8400,57232,200,2015-06-09,Un Sold,1970-01-01,0,Bhavani,2,0,1
+W4E52J,Ahg,Detroit,Kags,Renault,SUV,Gray,Manual,7,5,Hybrid,2016,9300,74049,175,2023-06-19,Sold,2024-03-20,8658,Bhavani,1,123,1
+W4KYBO,Carmudi,North Carolina,Kags,Renault,SUV,Red,Automatic,7,5,Hybrid,2019,9000,80480,175,2022-02-20,Sold,2023-07-07,7368,Arjuna,2,44,0
+W4ZAFQ,Marchi,California,Fortuner,Toyota,SUV,Red,Manual,8,5,Diesel,2021,7900,9415,200,2016-07-24,Sold,2024-04-30,6055,Dhruv,1,21,1
+W5S462,Skipper,Oklahoma,Kags,Renault,SUV,Gray,Automatic,7,5,Diesel,2019,8100,95143,175,2019-06-02,Un Sold,1970-01-01,0,Dhruv,4,0,0
+W9EKYP,Marchi,North Carolina,Scorpio,Mahindra,SUV,Red,Automatic,5,5,Electric,2023,9100,32512,120,2021-02-15,Un Sold,1970-01-01,0,Sweta,2,0,1
+W9M7H7,Carro,Detroit,Thar,Mahindra,SUV,Blue,Manual,5,3,Petrol,2016,8300,35080,130,2017-01-23,Un Sold,1970-01-01,0,Rithvik,4,0,1
+WCR6NG,Trivett,Tucson,i20,Hyundai,Hatchback,Black,Automatic,4,5,Petrol,2018,6600,12516,120,2022-04-01,Un Sold,1970-01-01,0,Bhavani,2,0,1
+WEQVNX,Knox,Texas,Seltos,Kia,Hatchback,Black,Manual,5,5,Diesel,2021,6400,18999,150,2016-01-01,Un Sold,1970-01-01,0,Supriya,4,0,1
+WF1HPN,Marchi,Philadelphia,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Hybrid,2022,8700,71275,120,2018-06-08,Un Sold,1970-01-01,0,Rithvik,5,0,1
+WF65ZI,Carro,Tucson,Dzire,Maruti,Sedan,White,Automatic,5,5,Electric,2018,8600,76841,100,2022-02-05,Un Sold,1970-01-01,0,Aditya,5,0,1
+WFTLRP,Sobri,Tennessee,i20,Hyundai,Hatchback,Black,Automatic,4,5,Petrol,2015,6900,58267,120,2018-04-28,Un Sold,1970-01-01,0,Supriya,5,0,1
+WHDHJ2,Cars24,Chicago,Etriga,Maruti,Hatchback,White,Manual,4,5,Electric,2021,7800,80716,103,2024-03-20,Un Sold,1970-01-01,0,Aditya,2,0,1
+WHM0L7,Motor,North Carolina,Scorpio,Mahindra,SUV,Black,Manual,5,5,Diesel,2021,7900,5112,120,2020-05-09,Un Sold,1970-01-01,0,Piyush,3,0,1
+WI3SHR,Zupps,Florida,Creta,Hyundai,Hatchback,Black,Manual,5,5,Petrol,2018,6600,86218,113,2023-03-21,Sold,2024-09-09,5259,Swapna,2,0,1
+WJCPUG,Knox,Denver,Hilux,Toyota,Truck,Blue,Manual,4,2,Hybrid,2022,8200,21772,200,2023-09-29,Un Sold,1970-01-01,0,Aditya,1,0,1
+WKBGHX,Motor,Denver,Dzire,Maruti,Sedan,Red,Manual,5,5,Hybrid,2022,7700,40662,100,2015-05-08,Un Sold,1970-01-01,0,Karan,5,0,0
+WKYUQT,Trivett,Chicago,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Diesel,2022,7800,29408,120,2015-06-14,Un Sold,1970-01-01,0,Bhavani,4,0,1
+WM6AIJ,Zupps,Tennessee,Fortuner,Toyota,SUV,Blue,Automatic,8,5,Diesel,2024,7600,24668,200,2021-11-06,Sold,2023-05-12,6491,Aarush,5,39,1
+WMF3K1,Trivett,Denver,i20,Hyundai,Hatchback,White,Automatic,4,5,Hybrid,2017,7700,67255,120,2020-08-28,Un Sold,1970-01-01,0,Preeti,1,0,1
+WNEPUQ,Trust,Utah,Swift,Maruti,Sedan,Blue,Automatic,5,4,Diesel,2016,7400,53283,115,2015-05-29,Sold,2020-08-13,6740,Arjuna,3,5,0
+WNND5Y,Trust,Tucson,Dzire,Maruti,Sedan,Red,Automatic,5,5,Diesel,2018,7200,22895,100,2020-08-27,Un Sold,1970-01-01,0,Dhruv,5,0,1
+WOIAH5,Trivett,Madison,Plato,Prazo,Convertible,Red,Automatic,2,2,Diesel,2022,8800,25780,250,2018-10-26,Un Sold,1970-01-01,0,Krishna,3,0,1
+WQSR34,Zupps,San Jose,Fortuner,Toyota,SUV,Red,Automatic,8,5,Hybrid,2021,8800,26441,200,2019-11-12,Un Sold,1970-01-01,0,Hariom,5,0,1
+WRCS36,Olx,Detroit,Scorpio,Mahindra,SUV,White,Automatic,5,5,Diesel,2019,8100,10459,120,2023-04-08,Sold,2023-03-17,8947,Pavan,4,285,1
+WSE2WO,Ahg,Chicago,Etriga,Maruti,Hatchback,Gray,Automatic,4,5,Hybrid,2015,7900,33302,103,2021-06-30,Un Sold,1970-01-01,0,Piyush,4,0,1
+WUQHW3,Knox,San Jose,Thar,Mahindra,SUV,Gray,Manual,5,3,Diesel,2020,8000,91506,130,2017-08-11,Un Sold,1970-01-01,0,Karan,5,0,1
+WVDTOC,Cars24,Texas,Hilux,Toyota,Truck,Red,Automatic,4,2,Petrol,2017,7700,60639,200,2017-11-11,Un Sold,1970-01-01,0,Preeti,5,0,1
+WWJWJ2,Carmix,Chicago,Kags,Renault,SUV,Blue,Automatic,7,5,Electric,2021,9300,4178,175,2022-08-21,Un Sold,1970-01-01,0,Swathi,1,0,0
+WZIYP9,Knox,Utah,Swift,Maruti,Sedan,Gray,Manual,5,4,Hybrid,2020,7900,3014,115,2019-06-25,Sold,2024-08-19,5994,Arjuna,2,0,1
+X0H8NF,Automart,New York,Plato,Prazo,Convertible,Black,Manual,2,2,Electric,2019,10500,15523,250,2017-01-03,Un Sold,1970-01-01,0,Shiva,2,0,1
+X11SGA,Carmix,Denver,Plato,Prazo,Convertible,Blue,Manual,2,2,Diesel,2015,9500,93968,250,2017-09-20,Un Sold,1970-01-01,0,Bhavani,2,0,1
+X2HV12,Olx,Detroit,Dzire,Maruti,Sedan,Gray,Manual,5,5,Hybrid,2023,7600,76340,100,2023-12-03,Un Sold,1970-01-01,0,Anushka,5,0,1
+X74HL5,Cars24,Utah,i20,Hyundai,Hatchback,White,Automatic,4,5,Hybrid,2019,7500,5137,120,2022-01-14,Un Sold,1970-01-01,0,Pavan,4,0,1
+X816DC,Carro,Tucson,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Hybrid,2022,8700,83061,120,2016-08-18,Sold,2017-10-14,9087,Karan,3,186,1
+X8IS8S,APE,Denver,Kags,Renault,SUV,White,Manual,7,5,Diesel,2019,8100,2562,175,2019-01-27,Un Sold,1970-01-01,0,Dhruv,4,0,1
+X941M7,Knox,New York,Kags,Renault,SUV,Blue,Automatic,7,5,Electric,2019,9500,62706,175,2024-11-13,Un Sold,1970-01-01,0,Krishna,2,0,1
+XAL9H4,Trust,North Carolina,Seltos,Kia,Hatchback,Gray,Automatic,5,5,Electric,2019,8000,34099,150,2017-06-03,Un Sold,1970-01-01,0,Sweta,2,0,1
+XARGJ3,Oto,Utah,Plato,Prazo,Convertible,Black,Automatic,2,2,Petrol,2022,8700,41013,250,2021-04-30,Un Sold,1970-01-01,0,Rithvik,5,0,0
+XC284N,Zupps,Columbus,Fortuner,Toyota,SUV,Red,Manual,8,5,Hybrid,2021,8800,62647,200,2024-04-17,Un Sold,1970-01-01,0,Shruthi,5,0,1
+XF63ON,Motor,Columbus,Seltos,Kia,Hatchback,Gray,Manual,5,5,Electric,2021,7800,9897,150,2022-01-10,Un Sold,1970-01-01,0,Arjuna,4,0,1
+XFKZHT,Zupps,Oklahoma,Etriga,Maruti,Hatchback,Black,Automatic,4,5,Diesel,2017,6800,60779,103,2020-02-03,Sold,2022-12-01,4901,Pavan,4,4,1
+XFXVJT,Automart,Denver,Creta,Hyundai,Hatchback,White,Automatic,5,5,Diesel,2021,6400,76752,113,2018-08-09,Un Sold,1970-01-01,0,Aditya,1,0,1
+XH2FG2,Carmudi,Texas,Yodha,Tata,Truck,Gray,Manual,3,2,Petrol,2019,7500,21808,100,2023-04-19,Un Sold,1970-01-01,0,Anushka,4,0,1
+XJ26M9,Nufor,North Carolina,Creta,Hyundai,Hatchback,Black,Automatic,5,5,Electric,2021,7800,93025,113,2018-03-07,Un Sold,1970-01-01,0,Shailaja,5,0,1
+XJHBUN,APE,North Carolina,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Diesel,2023,7700,99568,120,2015-05-12,Un Sold,1970-01-01,0,Hariom,5,0,1
+XMGCRI,Automart,Detroit,Etriga,Maruti,Hatchback,Blue,Manual,4,5,Hybrid,2016,7800,26003,103,2018-01-12,Un Sold,1970-01-01,0,Shilpa,2,0,1
+XNBTIB,Olx,North Carolina,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Hybrid,2017,9200,72315,120,2018-11-19,Un Sold,1970-01-01,0,Supriya,3,0,1
+XOV9CJ,Carmix,Tucson,Dzire,Maruti,Sedan,Blue,Automatic,5,5,Hybrid,2017,8200,96843,100,2016-08-06,Un Sold,1970-01-01,0,Shruthi,1,0,1
+XR8AZ9,Cars24,Madison,Seltos,Kia,Hatchback,Gray,Manual,5,5,Electric,2023,7600,13797,150,2023-07-08,Un Sold,1970-01-01,0,Pavan,3,0,1
+XSFR1Y,Trust,Denver,Hilux,Toyota,Truck,Blue,Manual,4,2,Electric,2023,8600,70883,200,2022-02-26,Un Sold,1970-01-01,0,Hariom,2,0,1
+XSKO7I,Cars24,Detroit,Dzire,Maruti,Sedan,Red,Automatic,5,5,Hybrid,2018,8100,62273,100,2015-06-11,Sold,2020-12-07,7524,Bhavani,3,126,0
+XT4FH1,Kamkar,Detroit,Dzire,Maruti,Sedan,Gray,Manual,5,5,Diesel,2020,7000,71165,100,2024-04-15,Un Sold,1970-01-01,0,Sweta,2,0,1
+XTEY8T,Carsome,Portland,Etriga,Maruti,Hatchback,Black,Automatic,4,5,Hybrid,2023,7100,88456,103,2019-05-25,Sold,2023-02-27,7235,Dhruv,3,263,1
+XUTDRT,Trivett,North Carolina,Fortuner,Toyota,SUV,Black,Manual,8,5,Petrol,2016,8300,99331,200,2016-06-01,Un Sold,1970-01-01,0,Swapna,2,0,1
+XVAVYY,Carmix,Chicago,Scorpio,Mahindra,SUV,Blue,Automatic,5,5,Electric,2023,9100,52828,120,2016-01-24,Un Sold,1970-01-01,0,Shiva,3,0,1
+XVJFZL,Carro,Utah,Creta,Hyundai,Hatchback,Black,Automatic,5,5,Petrol,2017,6700,95664,113,2018-12-17,Un Sold,1970-01-01,0,Narayan,2,0,1
+XW92X2,Automart,Texas,Yodha,Tata,Truck,White,Automatic,3,2,Hybrid,2021,8300,51454,100,2016-05-24,Un Sold,1970-01-01,0,Dhruv,1,0,0
+XX12FE,Carro,California,Fortuner,Toyota,SUV,Red,Automatic,8,5,Petrol,2016,8300,44747,200,2020-05-18,Un Sold,1970-01-01,0,Anushka,2,0,1
+XX43UP,Ahg,Tucson,Swift,Maruti,Sedan,Red,Automatic,5,4,Petrol,2016,7300,51328,115,2021-04-02,Un Sold,1970-01-01,0,Supriya,5,0,1
+XXUDJS,Oto,North Carolina,Etriga,Maruti,Hatchback,Gray,Manual,4,5,Electric,2015,8400,44047,103,2022-09-14,Un Sold,1970-01-01,0,Pranav,1,0,1
+XYH2G6,Carmudi,Chicago,Creta,Hyundai,Hatchback,Red,Manual,5,5,Diesel,2016,6900,12631,113,2021-11-19,Un Sold,1970-01-01,0,Bhavani,4,0,1
+XZ7EG2,Motor,Texas,i20,Hyundai,Hatchback,White,Manual,4,5,Petrol,2019,6500,6241,120,2024-07-14,Sold,2024-07-30,5732,Piyush,4,0,1
+XZDU2S,Olx,Detroit,Creta,Hyundai,Hatchback,White,Manual,5,5,Diesel,2018,6700,45162,113,2024-01-21,Un Sold,1970-01-01,0,Anushka,3,0,1
+Y1S606,Olx,Chicago,Seltos,Kia,Hatchback,Black,Automatic,5,5,Electric,2024,7500,72402,150,2017-07-27,Sold,2021-12-20,5974,Aarush,5,1,1
+Y1Z493,Trivett,California,Creta,Hyundai,Hatchback,Blue,Automatic,5,5,Petrol,2020,6400,91032,113,2021-02-21,Un Sold,1970-01-01,0,Rithvik,3,0,1
+Y53AIG,Carmix,Columbus,Creta,Hyundai,Hatchback,Gray,Automatic,5,5,Electric,2020,7900,25224,113,2023-11-25,Un Sold,1970-01-01,0,Supriya,2,0,1
+Y5HD5G,Zupps,Columbus,Kags,Renault,SUV,Black,Automatic,7,5,Hybrid,2018,9100,17488,175,2017-09-24,Un Sold,1970-01-01,0,Aditya,2,0,1
+Y73U0J,Ahg,Oklahoma,i20,Hyundai,Hatchback,Gray,Automatic,4,5,Petrol,2015,6900,73220,120,2018-08-01,Un Sold,1970-01-01,0,Dhruv,1,0,1
+Y770YM,Carsome,Oklahoma,Seltos,Kia,Hatchback,Black,Automatic,5,5,Petrol,2023,6100,76810,150,2018-04-27,Sold,2020-07-11,4636,Sweta,4,81,1
+Y8IEX9,Sobri,North Carolina,Hilux,Toyota,Truck,Black,Automatic,4,2,Hybrid,2016,8800,67535,200,2019-12-12,Un Sold,1970-01-01,0,Karan,2,0,1
+Y9Q53R,APE,Detroit,Hilux,Toyota,Truck,Blue,Manual,4,2,Hybrid,2015,8900,93450,200,2022-06-19,Un Sold,1970-01-01,0,Shiva,1,0,1
+YAF6CZ,Carsome,San Jose,Plato,Prazo,Convertible,Gray,Automatic,2,2,Diesel,2019,9100,90613,250,2021-07-31,Un Sold,1970-01-01,0,Arjuna,5,0,1
+YB8JEC,Sobri,Madison,Hilux,Toyota,Truck,Red,Automatic,4,2,Electric,2019,9000,28537,200,2022-04-27,Un Sold,1970-01-01,0,Hariom,4,0,1
+YB94AF,Trivett,North Carolina,Thar,Mahindra,SUV,Black,Manual,5,3,Electric,2023,9100,63224,130,2024-05-19,Un Sold,1970-01-01,0,Hariom,1,0,1
+YDISX4,Knox,San Jose,Seltos,Kia,Hatchback,Red,Automatic,5,5,Electric,2017,8200,83436,150,2018-12-01,Un Sold,1970-01-01,0,Supriya,5,0,1
+YDJVPH,Carsome,Florida,i20,Hyundai,Hatchback,Black,Manual,4,5,Petrol,2024,6000,90245,120,2022-10-02,Un Sold,1970-01-01,0,Dhruv,2,0,1
+YDVQAT,Oto,North Carolina,Seltos,Kia,Hatchback,White,Automatic,5,5,Hybrid,2019,7500,65246,150,2023-05-05,Un Sold,1970-01-01,0,Supriya,2,0,1
+YF0UYB,Carmudi,San Jose,Fortuner,Toyota,SUV,Red,Automatic,8,5,Hybrid,2021,8800,48658,200,2022-05-12,Un Sold,1970-01-01,0,Pranav,1,0,1
+YFSQM4,Trivett,Florida,Seltos,Kia,Hatchback,White,Manual,5,5,Petrol,2015,6900,33973,150,2021-09-27,Un Sold,1970-01-01,0,Shruthi,3,0,1
+YFYPSO,Nufor,Tennessee,Dzire,Maruti,Sedan,Red,Manual,5,5,Hybrid,2017,8200,76513,100,2016-05-21,Sold,2022-12-27,7412,Krishna,3,92,1
+YJF3YB,Carmudi,Denver,Etriga,Maruti,Hatchback,Black,Manual,4,5,Petrol,2017,6700,23458,103,2016-03-25,Un Sold,1970-01-01,0,Preeti,1,0,1
+YKU9FS,Ahg,Philadelphia,Plato,Prazo,Convertible,Blue,Manual,2,2,Diesel,2022,8800,68043,250,2016-01-19,Un Sold,1970-01-01,0,Pavan,1,0,1
+YLN6YY,Trivett,Oklahoma,Fortuner,Toyota,SUV,Red,Automatic,8,5,Electric,2015,9900,5882,200,2017-07-21,Un Sold,1970-01-01,0,Krishna,3,0,1
+YND1RR,Kamkar,Florida,Scorpio,Mahindra,SUV,Black,Automatic,5,5,Diesel,2017,8300,55789,120,2015-12-31,Sold,2019-08-27,6919,Rithvik,1,18,1
+YNQ1VP,Ahg,Columbus,Creta,Hyundai,Hatchback,Blue,Manual,5,5,Diesel,2020,6500,22522,113,2015-12-11,Un Sold,1970-01-01,0,Narayan,2,0,1
+YOIYBB,Olx,North Carolina,Kags,Renault,SUV,Gray,Manual,7,5,Hybrid,2024,8500,9633,175,2018-04-08,Sold,2022-03-20,6848,Pranav,5,0,1
+YQZKXA,Automart,North Carolina,Scorpio,Mahindra,SUV,Red,Manual,5,5,Hybrid,2020,8900,32575,120,2024-12-08,Un Sold,1970-01-01,0,Dhruv,4,0,1
+YRW408,Motor,Portland,Scorpio,Mahindra,SUV,Red,Manual,5,5,Hybrid,2019,9000,44116,120,2017-02-02,Un Sold,1970-01-01,0,Ram,4,0,0
+YS3L58,Ahg,Tucson,Etriga,Maruti,Hatchback,White,Automatic,4,5,Hybrid,2024,7000,54765,103,2018-03-27,Un Sold,1970-01-01,0,Shruthi,2,0,1
+YTBGCL,Ahg,North Carolina,Dzire,Maruti,Sedan,Black,Manual,5,5,Petrol,2023,6600,60777,100,2019-01-25,Un Sold,1970-01-01,0,Vishwajeet,4,0,1
+YVPEPC,Trust,Portland,Scorpio,Mahindra,SUV,White,Manual,5,5,Petrol,2024,7500,14479,120,2023-02-05,Un Sold,1970-01-01,0,Ram,5,0,1
+YWPQN6,Zupps,Denver,Thar,Mahindra,SUV,Blue,Manual,5,3,Hybrid,2023,8600,63224,130,2015-06-04,Un Sold,1970-01-01,0,Shruthi,5,0,1
+YWZNUY,Carsome,Tucson,Hilux,Toyota,Truck,Black,Automatic,4,2,Diesel,2023,7200,61584,200,2021-11-27,Un Sold,1970-01-01,0,Sai,1,0,0
+YXD28C,Zupps,Tennessee,Creta,Hyundai,Hatchback,Gray,Manual,5,5,Hybrid,2017,7700,41560,113,2023-01-01,Un Sold,1970-01-01,0,Krishna,3,0,1
+YXRMF9,Marchi,Columbus,Fortuner,Toyota,SUV,Red,Manual,8,5,Electric,2023,9100,2780,200,2018-12-02,Un Sold,1970-01-01,0,Shiva,5,0,1
+YYRBAD,Oto,North Carolina,Creta,Hyundai,Hatchback,White,Manual,5,5,Electric,2015,8400,43832,113,2019-03-06,Un Sold,1970-01-01,0,Swathi,5,0,1
+Z0BA7N,Oto,Madison,Seltos,Kia,Hatchback,Gray,Automatic,5,5,Electric,2017,8200,19998,150,2023-08-13,Sold,2024-09-10,7921,Sweta,1,266,1
+Z2N1OR,Motor,Florida,Swift,Maruti,Sedan,Red,Manual,5,4,Petrol,2023,6600,40043,115,2015-02-07,Sold,2015-09-24,5362,Pavan,2,139,1
+Z4GXMF,Sobri,California,Yodha,Tata,Truck,Gray,Manual,3,2,Petrol,2021,7300,55588,100,2016-08-20,Sold,2017-12-05,7533,Ram,4,291,0
+Z5HTOV,APE,Chicago,Scorpio,Mahindra,SUV,Blue,Manual,5,5,Petrol,2017,8200,43135,120,2024-06-28,Un Sold,1970-01-01,0,Pavan,4,0,1
+Z5YUVP,Zupps,Detroit,Etriga,Maruti,Hatchback,Black,Automatic,4,5,Electric,2021,7800,71808,103,2022-09-07,Un Sold,1970-01-01,0,Shailaja,5,0,1
+Z6JX5Y,Carsome,Portland,Plato,Prazo,Convertible,Black,Manual,2,2,Diesel,2019,9100,64475,250,2021-02-15,Un Sold,1970-01-01,0,Aditya,4,0,1
+Z7B3A2,Carousell,Florida,Hilux,Toyota,Truck,White,Manual,4,2,Electric,2024,8500,20819,200,2024-12-27,Un Sold,1970-01-01,0,Shilpa,2,0,1
+Z916Q7,Carmudi,North Carolina,Thar,Mahindra,SUV,Gray,Automatic,5,3,Electric,2017,9700,9538,130,2022-10-16,Un Sold,1970-01-01,0,Pavan,1,0,1
+Z9E86H,Trust,Philadelphia,Plato,Prazo,Convertible,Blue,Automatic,2,2,Electric,2022,10200,91559,250,2021-02-12,Un Sold,1970-01-01,0,Swapna,4,0,1
+ZA4ZYP,Kamkar,North Carolina,Plato,Prazo,Convertible,Red,Manual,2,2,Electric,2015,10900,71999,250,2021-04-28,Un Sold,1970-01-01,0,Preeti,2,0,1
+ZB366E,Sobri,Madison,Kags,Renault,SUV,White,Automatic,7,5,Electric,2021,9300,29596,175,2020-07-09,Un Sold,1970-01-01,0,Swathi,1,0,1
+ZDVK1Q,Trust,Utah,Swift,Maruti,Sedan,Black,Manual,5,4,Electric,2021,8300,82148,115,2018-11-28,Un Sold,1970-01-01,0,Anushka,3,0,1
+ZFAHG9,Olx,San Jose,Fortuner,Toyota,SUV,White,Automatic,8,5,Diesel,2023,7700,33766,200,2021-03-15,Sold,2023-11-02,6753,Piyush,5,73,0
+ZGIP3E,Trust,San Jose,Seltos,Kia,Hatchback,Red,Manual,5,5,Diesel,2015,7000,43748,150,2020-01-08,Un Sold,1970-01-01,0,Swathi,5,0,1
+ZGIS1P,Carmix,Texas,Seltos,Kia,Hatchback,Blue,Automatic,5,5,Diesel,2021,6400,70826,150,2015-05-31,Un Sold,1970-01-01,0,Rithvik,2,0,1
+ZGV2XS,Motor,California,Dzire,Maruti,Sedan,Red,Manual,5,5,Petrol,2021,6800,62316,100,2016-01-06,Sold,2018-08-17,7045,Dhruv,1,307,1
+ZI8WPH,Cars24,Madison,Hilux,Toyota,Truck,Gray,Manual,4,2,Hybrid,2015,8900,41516,200,2017-12-10,Sold,2018-09-02,9113,Piyush,4,184,1
+ZISIJ2,Skipper,San Jose,Hilux,Toyota,Truck,Red,Manual,4,2,Petrol,2019,7500,8308,200,2020-05-12,Sold,2023-11-20,6934,Aditya,1,20,1
+ZLVWRS,Oto,Madison,Hilux,Toyota,Truck,Gray,Automatic,4,2,Diesel,2017,7800,38502,200,2021-08-28,Un Sold,1970-01-01,0,Preeti,4,0,1
+ZMNNPY,Trivett,California,Kags,Renault,SUV,Blue,Manual,7,5,Electric,2020,9400,65670,175,2019-10-11,Un Sold,1970-01-01,0,Narayan,2,0,1
+ZNO9N3,Oto,Columbus,Seltos,Kia,Hatchback,Red,Manual,5,5,Electric,2024,7500,20371,150,2018-03-15,Sold,2020-01-27,6595,Piyush,4,72,1
+ZPPK07,Oto,Philadelphia,Etriga,Maruti,Hatchback,White,Manual,4,5,Petrol,2022,6200,25445,103,2016-12-10,Un Sold,1970-01-01,0,Dhruv,1,0,1
+ZR4797,Carousell,Portland,Fortuner,Toyota,SUV,Black,Automatic,8,5,Hybrid,2016,9300,89579,200,2021-02-06,Un Sold,1970-01-01,0,Krishna,1,0,1
+ZSD3SU,Kamkar,New York,Thar,Mahindra,SUV,Red,Automatic,5,3,Petrol,2022,7700,5179,130,2021-03-24,Sold,2023-12-19,7563,Piyush,2,205,1
+ZSGZ28,Nufor,Chicago,Thar,Mahindra,SUV,White,Manual,5,3,Diesel,2024,7600,94751,130,2020-10-08,Sold,2022-06-10,6149,Shailaja,1,0,0
+ZSWOTY,Kamkar,Chicago,Hilux,Toyota,Truck,White,Automatic,4,2,Hybrid,2018,8600,5954,200,2023-01-19,Un Sold,1970-01-01,0,Dhruv,3,0,1
+ZU4ZRC,Olx,Columbus,Kags,Renault,SUV,White,Manual,7,5,Hybrid,2022,8700,97612,175,2019-12-16,Un Sold,1970-01-01,0,Rithvik,5,0,1
+ZU9R9M,Nufor,Chicago,Etriga,Maruti,Hatchback,Red,Automatic,4,5,Hybrid,2018,7600,22671,103,2020-11-01,Un Sold,1970-01-01,0,Swapna,4,0,1
+ZYF8RX,Carro,New York,Thar,Mahindra,SUV,Blue,Manual,5,3,Diesel,2024,7600,35452,130,2019-04-03,Un Sold,1970-01-01,0,Shruthi,2,0,1
+ZZRFAP,Trust,Philadelphia,i20,Hyundai,Hatchback,Black,Manual,4,5,Electric,2023,7600,14043,120,2017-03-10,Sold,2018-05-19,4715,Piyush,1,0,1
