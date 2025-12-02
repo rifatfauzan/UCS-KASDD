@@ -1,6 +1,6 @@
 # Used Car Sales Analysis
 
-Machine learning project for analyzing used car sales data using classification, regression, and clustering techniques.
+Machine learning project for analyzing used car sales data using classification, regression, and clustering techniques, created for the Intro to AI and Data Science class.
 
 ## Project Structure
 
@@ -11,8 +11,8 @@ TK/
 │   ├── UCS_cla_x.csv # Classification dataset
 │   └── UCS_reg_x.csv # Regression dataset
 ├── Notebooks/
-│   ├── Kasbobby_EDA.ipynb # EDA
-│   └── RifatFauzan_2206082184.ipynb # Main notebook
+│   ├── EDA.ipynb # EDA
+│   └── Notebook.ipynb # Main notebook
 ├── Prediction Results/
 │   ├── car_feedback_submission_RF.csv # Classification result
 │   └── car_price_prediction_LR.csv # Regression result
@@ -28,7 +28,7 @@ TK/
 
 ## Notebooks
 
-### Kasbobby_EDA.ipynb
+### EDA.ipynb
 
 Exploratory Data Analysis notebook covering:
 - Data loading and basic information
@@ -43,7 +43,7 @@ Exploratory Data Analysis notebook covering:
   - Highest profit manufacturers
   - Price impact on sales duration
 
-### RifatFauzan_2206082184.ipynb
+### Notebook.ipynb
 
 Machine learning implementation notebook with three main sections:
 
